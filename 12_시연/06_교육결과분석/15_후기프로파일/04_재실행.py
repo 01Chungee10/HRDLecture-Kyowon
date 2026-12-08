@@ -172,8 +172,10 @@ def main():
     output.mkdir(exist_ok=True, parents=True)
     language = (ROOT / "00_읽기안내.md").read_text(encoding="utf-8")
     prompt = re.search(r"```text\n(.+?)\n```", language, flags=re.S).group(1)
-    command = re.search(r"```sh\n(.+?)\n```", language, flags=re.S).group(1)
-    powershell = re.search(r"```powershell\n(.+?)\n```", language, flags=re.S).group(1)
+    powershell_match = re.search(r"```powershell\n(.+?)\n```", language, flags=re.S)
+    if powershell_match is None:
+        raise ValueError("00_읽기안내.md에 PowerShell 재실행 명령이 없습니다.")
+    powershell = powershell_match.group(1)
     renderer = import_module("08_화면생성")
     survey_href = "../02_준비자료/02_교육후_설문.csv"
     if output.resolve() != ROOT:
@@ -195,7 +197,7 @@ def main():
     snippet = import_module("09_임베딩군집_스니펫")
     visualization = snippet.build_visualization(feat["embeddings"], by_text, groups, distances, cluster["silhouette"])
     (output / "16_후기군집_미리보기.svg").write_text(snippet.cluster_plot_svg(visualization), encoding="utf-8")
-    report = renderer.render(summary, feat, by_text, prompt, command, powershell, survey_href,
+    report = renderer.render(summary, feat, by_text, prompt, powershell, survey_href,
                              visualization, snippet.response_label)
     dump_json(output / "02_분석요약.json", summary)
     if args.recompute:

@@ -46,7 +46,7 @@ document.addEventListener('click',async(event)=>{
     try{copied=document.execCommand('copy');}catch{}
     if(copied)selection.removeAllRanges();
   }
-  status.textContent=copied?'복사 완료':'선택한 내용을 Ctrl+C 또는 ⌘C로 복사하세요.';
+  status.textContent=copied?'복사 완료':'선택한 내용을 Ctrl+C로 복사하세요.';
 });
 """
 
@@ -72,12 +72,12 @@ def code_panel(key, filename, label):
 
 
 def terminal_commands(key, filename, option=""):
-    script = f'"./{filename}"{option}'
-    return (copy_panel(key + "-mac", "macOS 명령 복사", "python3 " + script)
-            + copy_panel(key + "-win", "Windows PowerShell 명령 복사", "python " + script))
+    script = f'"12_시연/06_교육결과분석/15_후기프로파일/{filename}"{option}'
+    return copy_panel(key + "-win", "Windows PowerShell 명령 복사",
+                      r'.\.venv-ax\Scripts\python.exe ' + script)
 
 
-def render(s, features, by_text, prompt, command, powershell, survey_href, visualization, response_label):
+def render(s, features, by_text, prompt, powershell, survey_href, visualization, response_label):
     # Keep source text literal in the JSON script without allowing an HTML closing tag.
     preview = json.dumps(visualization, ensure_ascii=False, allow_nan=False, separators=(",", ":")).replace("<", "\\u003c")
     chart_css = (SOURCE / "14_군집시각화.css").read_text(encoding="utf-8")
@@ -143,7 +143,7 @@ def render(s, features, by_text, prompt, command, powershell, survey_href, visua
 VS Code에서는 <code>.py</code> 파일에 붙여넣어 저장하고 <strong>Run Python File</strong>을 누릅니다. Python 3.10 이상, 표준 라이브러리 사용.</li>
 <li>출력에서 군집 수·실루엣·대표 문장을 확인합니다. <code>후기군집실습/</code>의 <code>군집도.svg</code>를 열어 문장 분포를 보고, <code>문장별_군집.csv</code>에서 원문을 골라 다음 요청문에 첨부합니다. Python 노트북에서는 셀 출력에도 군집도가 표시됩니다.
 저장소에서 실행하면 <code>08_실습산출물/05_AX시연/</code> 아래에 저장합니다.</li></ol>
-<p>파일로 실행하려면 내려받은 Python·CSV·JSON 파일이 있는 폴더에서 터미널을 열고, 운영체제에 맞는 명령을 복사합니다.</p>
+<p>복제한 저장소 루트에서 PowerShell을 열고 아래 명령을 실행합니다. 개별로 내려받은 파일은 위의 VS Code 실행 방법을 따릅니다.</p>
 {terminal_commands("cluster-file", CLUSTER_FILE)}</details>
 </section><section><h2>비슷한 후기의 업무 조건</h2>
 <p>384차원 E5 문장 벡터에 코사인 거리와 평균연결법을 적용해 {cluster['k']}개 묶음을 얻었습니다. 군집들이 얼마나 잘 나뉘었는지를 나타내는 실루엣 값은 {cluster['silhouette']:.3f}으로 낮습니다. 아래 대표 후기와 같은 묶음의 다른 후기를 읽고, 제안한 지원이 어느 문장에 들어맞는지 살펴보세요.</p>
@@ -158,7 +158,7 @@ VS Code에서는 <code>.py</code> 파일에 붙여넣어 저장하고 <strong>Ru
 <p>로컬 Python 환경에서 torch·transformers를 준비합니다. 이번 시연 환경은 Python {escape(str(p['python']))}, torch {escape(str(p['versions']['torch']))}, transformers {escape(str(p['versions']['transformers']))}입니다.
 복제한 저장소의 루트 또는 설문 CSV가 있는 폴더에서 실행합니다. 모델이 로컬에 있으면 그대로 실행하고, 처음 받을 때는 노트북의 <code>allow_download</code>를 <code>True</code>로 바꾸거나 실행 명령 끝에 <code>--download-model</code>을 붙입니다.
 15개 문장 × 384차원 출력 후 <a href="#run-clusters">군집 코드</a>를 같은 환경에서 실행합니다.</p>
-<p>Python 파일과 CSV를 같은 폴더에 둡니다. 모델을 처음 받을 때는 아래 명령을 실행하세요.</p>
+<p>복제한 저장소 루트의 PowerShell에서 실행합니다. 모델을 처음 받을 때는 아래 명령을 실행하세요.</p>
 {terminal_commands("first-e5", EMBED_FILE, " --download-model")}
 <p>모델을 이미 받아 두었다면 다음 명령을 사용하세요.</p>
 {terminal_commands("cached-e5", EMBED_FILE)}</details>
@@ -167,8 +167,7 @@ VS Code에서는 <code>.py</code> 파일에 붙여넣어 저장하고 <strong>Ru
 <p><a href="02_분석요약.json" download>분석요약 JSON</a>　<a href="03_후기별결과.csv" download>후기별 근거 CSV</a></p>
 {copy_panel('next-prompt','후속 요청문 복사',prompt)}
 <details><summary>강사용 군집 재실행</summary><p>저장소의 첫 폴더에서 아래 명령을 실행하면 보관된 모델 출력으로 군집과 후기별 결과를 다시 계산합니다.</p>
-{copy_panel('run-command','macOS 명령 복사',command)}
-<p>Windows에서는 Python 환경을 활성화한 뒤 PowerShell에서 실행하세요.</p>
+<p>HRDLecture-Kyowon 저장소 루트에서 PowerShell을 열고 준비한 .venv-ax의 Python으로 실행하세요.</p>
 {copy_panel('run-powershell','Windows PowerShell 명령 복사',powershell)}</details></section>
 <footer><p>모델 출처　<a href="https://huggingface.co/{s['kote_model']}/tree/{p['kote_revision']}">KOTE 분류기</a> ·
 <a href="https://huggingface.co/{s['embedding_model']}/tree/{p['embedding_revision']}">multilingual-e5-small</a> · <a href="12_Pyodide/LICENSE-Pyodide">Pyodide 0.27.7 라이선스</a></p></footer>

@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source_repository": "https://github.com/01Chungee10/HRDLecture",
-  "source_revision": "b7271aa84b9e12e156e8891fca5c0e94cf89efb6",
+  "source_revision": "c65f214ebe396acdd3dec6025889fa6c8c256a5c",
   "source_worktree_modified": false,
   "course": "교원그룹 인재개발팀 · HRD 업무 수행과정에서 생성형 인공지능 활용하기",
   "canonical_entry": "12_시연/00_강의안내/02_시연따라보기.html",
@@ -2207,8 +2207,8 @@
     },
     {
       "path": "12_시연/06_교육결과분석/15_후기프로파일/01_후기프로파일.html",
-      "sha256": "5a810c36d2b1a5c6d7a9868b7a1af98186b3d2b8d1a78841ce0d4566d203be4f",
-      "bytes": 73525
+      "sha256": "d25c3995d38aac6b1918c6e61174faf2d4bac6fe9a1663ce402df4ec054c43b4",
+      "bytes": 72927
     },
     {
       "path": "12_시연/06_교육결과분석/15_후기프로파일/02_분석요약.json",
@@ -2222,8 +2222,8 @@
     },
     {
       "path": "12_시연/06_교육결과분석/15_후기프로파일/04_재실행.py",
-      "sha256": "7d34ce24a14d733b5486028817c87c2d699b40bc74725a3e30a0071112b09353",
-      "bytes": 11950
+      "sha256": "db9d17c7c62069a871016abf7efc4295c5628154d4802586a64562c33be4b9bb",
+      "bytes": 12032
     },
     {
       "path": "12_시연/06_교육결과분석/15_후기프로파일/05_문장별모델값.json",
@@ -2242,8 +2242,8 @@
     },
     {
       "path": "12_시연/06_교육결과분석/15_후기프로파일/08_화면생성.py",
-      "sha256": "ee1be7478bbffb95cae2b804fa68cf0c44dbc56c91b45ee1d215da5ea9adcd7b",
-      "bytes": 16698
+      "sha256": "3394d9a4cc0119de04da4b0b0f4f475d47429ee6cd359e648498132959f2b0db",
+      "bytes": 16682
     },
     {
       "path": "12_시연/06_교육결과분석/15_후기프로파일/09_임베딩군집_스니펫.py",
