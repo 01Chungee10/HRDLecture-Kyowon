@@ -1,0 +1,1082 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>후기에서 현업 적용 조건 읽기</title><style>
+*{box-sizing:border-box}body{margin:0;color:#252525;background:white;font:17px/1.75 'Noto Sans KR','Apple SD Gothic Neo',sans-serif;overflow-wrap:anywhere}
+main{width:min(960px,calc(100% - 36px));margin:auto;padding-bottom:60px}
+header{padding:40px 0 22px}h1,h2,h3{line-height:1.36;letter-spacing:-.035em;color:#202020}
+h1{font-size:clamp(30px,5vw,48px);margin:10px 0}h2{font-size:clamp(24px,3vw,31px);margin:0 0 12px}
+h3{font-size:21px;margin:0 0 8px}section{border-top:1px solid #ddd;padding:28px 0}
+.kicker,.accent{color:#903800;font-weight:700}.kicker{font-size:14px}.meta,.note,dt{color:#525252;font-size:15px}
+blockquote{border-left:4px solid #ef6b13;margin:18px 0;padding:12px 18px;background:#fff5ec;font-weight:600}
+figure{margin:16px 0}figcaption{font-weight:700;margin-bottom:6px}.wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;vertical-align:top;border-bottom:1px solid #ddd;padding:8px}
+th{background:#f5f5f3}.profiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+article,details{border:1px solid #ddd;border-radius:12px;padding:17px}article blockquote{font-size:16px}article strong{font-weight:700}
+dl{margin:10px 0}dd{margin:1px 0 12px}summary{cursor:pointer;font-weight:650}details{margin:14px 0}
+button,a{font:inherit}button{padding:8px 14px;cursor:pointer;background:#fff;border:1px solid #a64300;border-radius:6px;color:#842f00;font-weight:650}
+a{color:#873300;text-underline-offset:4px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f6f6f4;padding:16px;border-radius:8px;font:15px/1.7 'SFMono-Regular',Consolas,monospace}
+.status{display:inline-block;margin-left:10px;font-size:14px}footer{font-size:14px;color:#555}p{margin:10px 0}
+.code-actions{display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px;margin:14px 0 4px}.code-actions .status{margin-left:0}
+.source-code{max-height:27em;overflow:auto;tab-size:4}.run-zone{margin:18px 0 8px}.run-zone button{background:#8b3d08;color:#fff}
+#cluster-run-status:empty{display:none}section[id]{scroll-margin-top:16px}
+#cluster-visual-status{color:#75421e;font-size:.94rem;font-weight:650;margin:20px 0 2px}
+.cluster-downloads a{display:inline-block;margin-right:18px}.cluster-downloads a[hidden]{display:none}
+#cluster-visual[hidden]{display:none}.cluster-static-preview img{display:block;max-width:100%;height:auto}
+@media(max-width:520px){body{font-size:16px}header{padding-top:22px}th,td{padding:7px 4px}table{font-size:14px}}
+
+#cluster-visual {
+  padding: 0;
+  margin: 14px 0 24px;
+  border: 0;
+}
+#cluster-visual .cv-body {
+  padding: clamp(14px, 3vw, 28px);
+  background: #fff;
+  border: 1px solid #d4d7da;
+  border-radius: 12px;
+}
+#cluster-visual .cv-title { margin: 0; font-size: clamp(21px, 3vw, 26px); }
+#cluster-visual .cv-instruction,
+#cluster-visual .cv-caption { color: #4d555b; line-height: 1.6; }
+#cluster-visual .cv-instruction { margin: 5px 0 14px; font-size: 15px; }
+#cluster-visual .cv-legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 5px 20px;
+  margin: 0 0 16px;
+  padding: 0 0 12px;
+  border-bottom: 1px solid #e0e3e5;
+  list-style: none;
+  font-size: 14px;
+  line-height: 1.6;
+}
+#cluster-visual .cv-key,
+#cluster-visual .cv-review-meta { display: flex; align-items: center; gap: 6px; }
+#cluster-visual .cv-key b { color: #222c31; }
+#cluster-visual .cv-key svg, #cluster-visual .cv-review-meta svg { width: 15px; height: 15px; flex: none; }
+#cluster-visual .cv-symbol-key { color: #485058; }
+#cluster-visual .cv-layout {
+  display: grid;
+  grid-template-columns: minmax(0,1.4fr) minmax(235px,1fr);
+  gap: clamp(16px,3vw,32px);
+  align-items: start;
+}
+#cluster-visual .cv-figure { min-width: 0; margin: 0; }
+#cluster-visual .cv-axis-name { color: #4d555b; font-size: 13px; font-weight: 600; }
+#cluster-visual .cv-map {
+  position: relative;
+  isolation: isolate;
+  aspect-ratio: 1 / 1;
+  margin: 9px 12px 0 38px;
+  border: 1px solid #b5bec3;
+  background: #f6f8f9;
+  font-variant-numeric: tabular-nums;
+}
+#cluster-visual .cv-grid { position: absolute; pointer-events: none; color: #505a60; }
+#cluster-visual .cv-grid-x { inset-block: 0; width: 0; border-left: 1px dashed #cbd3d7; }
+#cluster-visual .cv-grid-y { inset-inline: 0; height: 0; border-bottom: 1px dashed #cbd3d7; }
+#cluster-visual .cv-grid.cv-zero { border-color: #929da4; border-style: solid; border-width: 0; }
+#cluster-visual .cv-grid-x.cv-zero { border-left-width: 1px; }
+#cluster-visual .cv-grid-y.cv-zero { border-bottom-width: 1px; }
+#cluster-visual .cv-tick { position: absolute; font-size: 12px; line-height: 1; white-space: nowrap; }
+#cluster-visual .cv-grid-x .cv-tick { top: 100%; padding-top: 7px; transform: translateX(-50%); }
+#cluster-visual .cv-grid-y .cv-tick { right: 100%; padding-right: 6px; transform: translateY(-50%); }
+#cluster-visual .cv-axis-x { margin: 24px 12px 0 38px; text-align: center; }
+#cluster-visual .cv-caption { margin: 8px 0 0; font-size: 13px; }
+#cluster-visual .cv-point {
+  position: absolute;
+  width: min(28px, max(10px, var(--cv-point-space)));
+  height: auto;
+  aspect-ratio: 1 / 1;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: #1e2930;
+  display: grid;
+  place-items: center;
+  transform: translate(-50%, 50%);
+  cursor: pointer;
+}
+#cluster-visual .cv-point svg { display: block; width: 70%; height: 70%; filter: drop-shadow(0 0 1px white); }
+#cluster-visual .cv-point[data-medoid="true"] svg { width: 83%; height: 83%; }
+#cluster-visual .cv-point:hover,
+#cluster-visual .cv-point[aria-pressed="true"] { outline: 1.5px dashed #34444e; outline-offset: 0; z-index: 1; }
+#cluster-visual .cv-point:focus-visible, #cluster-visual .cv-review-select:focus-visible {
+  outline: 3px solid #1d506a;
+  outline-offset: 2px;
+}
+#cluster-visual .cv-point:focus-visible { z-index: 2; }
+#cluster-visual .cv-detail {
+  --cv-accent: #21618c;
+  min-width: 0;
+  padding: clamp(14px, 2.5vw, 22px);
+  background: #f7f7f5;
+  border-radius: 9px;
+  border-top: 3px solid var(--cv-accent);
+}
+#cluster-visual .cv-label { display: block; color: #455158; font-size: 14px; font-weight: 600; }
+#cluster-visual .cv-review-select {
+  display: block;
+  width: 100%;
+  margin: 6px 0 18px;
+  padding: 8px;
+  min-height: 40px;
+  color: #233039;
+  background: #fff;
+  border: 1px solid #a7b0b6;
+  border-radius: 5px;
+  font: inherit;
+  font-size: 15px;
+}
+#cluster-visual .cv-review-meta { color: var(--cv-accent); font-size: 14px; }
+#cluster-visual .cv-review-text {
+  position: static;
+  padding: 0;
+  margin: 8px 0 16px;
+  border: none;
+  background: none;
+  font-size: clamp(17px,2.2vw,20px);
+  font-weight: 600;
+  color: #1e262a;
+  line-height: 1.65;
+  word-break: keep-all;
+}
+#cluster-visual .cv-review-count { font-size: 14px; margin: 0 0 6px; color: #4a5359; }
+#cluster-visual .cv-response-ids { display: flex; flex-wrap: wrap; gap: 4px 8px; }
+#cluster-visual .cv-response-ids span { font: 13px/1.5 ui-monospace, Consolas, monospace; color: #323f46; }
+@media (max-width: 680px) {
+  #cluster-visual .cv-layout { grid-template-columns: minmax(0,1fr); gap: 14px; }
+  #cluster-visual .cv-detail { padding: 14px; }
+  #cluster-visual .cv-legend { column-gap: 12px; margin-bottom: 12px; }
+  #cluster-visual .cv-map { margin-left: 32px; }
+  #cluster-visual .cv-review-select { margin-bottom: 12px; }
+}
+@media (forced-colors: active) {
+  #cluster-visual .cv-point svg, #cluster-visual .cv-key svg, #cluster-visual .cv-review-meta svg { forced-color-adjust: none; }
+}
+@media print {
+  #cluster-visual .cv-layout { grid-template-columns: 1.25fr 1fr; }
+  #cluster-visual .cv-body { break-inside: avoid; }
+}
+</style></head><body><main>
+<header><p class="kicker">2027년 팀장 교육</p><h1>후기에서 현업 적용 조건 읽기</h1>
+<p>실습용 데이터입니다. 설문 72건 중 주관식 답변은 68건이고 4건은 빈칸입니다. 반복된 문장을 한 번씩만 세면 15개입니다.</p></header>
+<section><h2>한 문장에 담긴 두 가지 평가</h2><blockquote>연습은 유용했지만 화면 전환이 빨라 다시 확인할 시간이 부족했습니다.</blockquote><p class="meta">응답 4번 · 임계값 이상 안타까움/실망 0.958 · 불평/불만 0.891 · 당황/난처 0.672</p><p>이 응답자는 연습이 유용했다고 했습니다. 부족했던 건 다음 화면으로 넘어가기 전에 결과를 다시 볼 시간입니다. 다음 기수에서는 같은 연습을 두고 화면을 넘기는 시점을 바꿔 볼 수 있습니다.</p>
+<details><summary>KOTE 집계와 임계값별 변화</summary>
+<p>KOTE는 감정 44개에 각각 점수(sigmoid)를 매깁니다. 0.4점 이상을 후보로 잡으면 한 후기에 두 개 이상이 표시되는 경우가 68건입니다. ‘없음’도 독립된 후보이므로 다른 감정과 함께 나올 수 있습니다. 응답 건수에는 같은 문장이 나온 횟수도 포함합니다.</p>
+<div class="wrap"><table><thead><tr><th scope="col">시연 임계값 이상 라벨</th><th scope="col">응답 건수</th><th scope="col">고유 문장 수</th></tr></thead><tbody><tr><td>안타까움/실망</td><td>45</td><td>10</td></tr><tr><td>기대감</td><td>41</td><td>9</td></tr><tr><td>없음</td><td>34</td><td>7</td></tr><tr><td>당황/난처</td><td>32</td><td>7</td></tr><tr><td>불평/불만</td><td>26</td><td>6</td></tr></tbody></table></div><figure><figcaption>임계값 민감도 · 유효 후기 68건 기준</figcaption><div class="wrap"><table><thead><tr><th scope="col">임계값</th><th scope="col">기준을 넘은 감정 없음</th><th scope="col">복수 라벨</th><th scope="col">‘없음’과 다른 감정 동시</th><th scope="col">안타까움/실망</th></tr></thead><tbody><tr><td>0.4</td><td>0</td><td>68</td><td>34</td><td>45</td></tr><tr><td>0.5</td><td>0</td><td>68</td><td>29</td><td>40</td></tr><tr><td>0.6</td><td>0</td><td>53</td><td>10</td><td>35</td></tr></tbody></table></div></figure>
+<p class="note">이 모델은 한국어 온라인 댓글로 학습했습니다. 교육 후기에서의 정확도는 검증되지 않았으므로, 점수가 높게 나온 문장을 골라 원문을 다시 읽는 데 사용합니다.</p></details></section>
+<section id="run-clusters"><h2>문장 임베딩으로 후기 군집 직접 계산</h2>
+<p>아래 버튼을 눌러 보세요. Python이 E5 문장 벡터 사이의 코사인 거리를 구하고, 평균연결법으로 가까운 문장부터 묶습니다. 군집도의 점을 누르면 그 후기가 몇 번 나왔는지 알 수 있습니다.</p>
+<div class="run-zone"><button id="run-python-cluster" type="button" data-runtime-url="12_Pyodide/">이 페이지에서 Python 실행</button>
+<p id="cluster-run-status" role="status"></p>
+<div class="cluster-downloads"><a id="cluster-run-download" hidden download="01_후기문장별_군집.csv">결과 CSV 저장</a>
+<a id="cluster-svg-download" hidden download="02_후기군집도.svg">군집도 SVG 저장</a></div></div>
+<p id="cluster-visual-status" hidden></p><section id="cluster-visual" hidden aria-label="군집 계산 시각화"></section>
+<noscript><figure class="cluster-static-preview"><figcaption>사전 계산 결과 · 후기 문장 분포</figcaption>
+<img src="16_후기군집_미리보기.svg" alt="두 주성분에 투영한 후기 군집도. 군집별 대표 문장은 아래 원문 표에서 확인할 수 있습니다."></figure></noscript>
+<details id="cluster-run-log" hidden><summary>Python 실행 기록</summary><pre id="cluster-run-output"></pre></details>
+<div class="code-actions"><button type="button" data-copy="cluster-python">군집분석 코드 복사</button><span role="status" class="status"></span><a href="09_임베딩군집_스니펫.py" download>Python 파일 내려받기</a></div><details><summary>Python 소스 펼치기</summary><pre id="cluster-python" class="source-code" tabindex="0" data-cluster-python>&quot;&quot;&quot;후기 CSV와 문장 임베딩 JSON에서 군집을 직접 계산합니다.&quot;&quot;&quot;
+
+# HRD_KOREAN_TABLE_IO_BEGIN
+import csv as _hrd_csv
+_HRD_INTERNAL = {&#x27;응답번호&#x27;: &#x27;response_id&#x27;, &#x27;주관식의견&#x27;: &#x27;comment&#x27;}
+
+def _hrd_dict_reader(*args, **kwargs):
+    reader = _hrd_csv.DictReader(*args, **kwargs)
+    reader.fieldnames = [_HRD_INTERNAL.get(k, k) for k in (reader.fieldnames or [])]
+    return reader
+
+# HRD_KOREAN_TABLE_IO_END
+
+import csv
+import json
+import re
+from collections import defaultdict
+from itertools import combinations
+from math import atan2, cos, isfinite, sin, sqrt
+from pathlib import Path
+from statistics import mean
+
+
+def response_label(response_id):
+    match = re.fullmatch(r&quot;AX_S([0-9]{3})&quot;, response_id)
+    return f&quot;응답 {int(match[1])}번&quot; if match else response_id
+
+
+def cosine_distances(vectors):
+    rows = []
+    for row in vectors:
+        norm = sqrt(sum(x * x for x in row))
+        if not isfinite(norm) or norm == 0:
+            raise ValueError(&quot;코사인 거리를 계산하려면 유한한 0 이외의 벡터가 필요합니다.&quot;)
+        rows.append([x / norm for x in row])
+    return [[max(0.0, 1.0 - sum(a * b for a, b in zip(left, right)))
+             for right in rows] for left in rows]
+
+
+def average_linkage(ids, distances, min_k, merges=None):
+    &quot;&quot;&quot;동거리 병합 시 고유 문장의 첫 등장 순서 사용.&quot;&quot;&quot;
+    groups = [(i,) for i in ids]
+    node_ids = {group: group[0] for group in groups}
+    partitions = {len(groups): list(groups)}
+    while len(groups) &gt; min_k:
+        def between(pair):
+            left, right = pair
+            return (mean(distances[i][j] for i in left for j in right), left, right)
+        height, left, right = min(between(pair) for pair in combinations(groups, 2))
+        joined = tuple(sorted(left + right))
+        if merges is not None:
+            node_ids[joined] = len(distances) + len(merges)
+            merges.append(dict(id=node_ids[joined], left=node_ids[left], right=node_ids[right],
+                               height=height, size=len(joined)))
+        groups = [group for group in groups if group != left and group != right]
+        groups.append(joined)
+        groups.sort()
+        partitions[len(groups)] = list(groups)
+    return partitions
+
+
+def silhouette(groups, distances):
+    scores = []
+    for group in groups:
+        for i in group:
+            if len(group) == 1:
+                scores.append(0.0)
+                continue
+            within = mean(distances[i][j] for j in group if j != i)
+            nearest = min(mean(distances[i][j] for j in other)
+                          for other in groups if other != group)
+            largest = max(within, nearest)
+            scores.append((nearest - within) / largest if largest else 0.0)
+    return mean(scores)
+
+
+def rank_partitions(fits, distances):
+    candidates = []
+    n = len(distances)
+    for k in range(2, min(5, n - 2) + 1):
+        groups = fits[k]
+        candidates.append(dict(k=k, min_unique=min(map(len, groups)),
+                               silhouette=silhouette(groups, distances)))
+    eligible = [row for row in candidates if row[&quot;min_unique&quot;] &gt;= 2] or candidates
+    best = max(eligible, key=lambda row: (row[&quot;silhouette&quot;], -row[&quot;k&quot;]))
+    return candidates, best
+
+
+def pca_map(vectors):
+    &quot;&quot;&quot;중심화한 문장 간 내적 행렬을 Jacobi 회전으로 대각화해 PC1·PC2 산출.&quot;&quot;&quot;
+    n = len(vectors)
+    center = [mean(column) for column in zip(*vectors)]
+    centered = [[x - m for x, m in zip(row, center)] for row in vectors]
+    gram = [[sum(x * y for x, y in zip(left, right)) for right in centered]
+            for left in centered]
+    axes = [[float(i == j) for j in range(n)] for i in range(n)]
+    total = sum(gram[i][i] for i in range(n))
+    tolerance = total * 1e-14
+    for _ in range(50):
+        changed = False
+        for p, q in combinations(range(n), 2):
+            cross = gram[p][q]
+            if abs(cross) &lt;= tolerance:
+                continue
+            changed = True
+            a, b = gram[p][p], gram[q][q]
+            angle = atan2(2 * cross, a - b) / 2
+            c, s = cos(angle), sin(angle)
+            for i in range(n):
+                if i != p and i != q:
+                    u, v = gram[i][p], gram[i][q]
+                    gram[i][p] = gram[p][i] = c * u + s * v
+                    gram[i][q] = gram[q][i] = -s * u + c * v
+                u, v = axes[i][p], axes[i][q]
+                axes[i][p], axes[i][q] = c * u + s * v, -s * u + c * v
+            gram[p][p] = c * c * a + 2 * c * s * cross + s * s * b
+            gram[q][q] = s * s * a - 2 * c * s * cross + c * c * b
+            gram[p][q] = gram[q][p] = 0.0
+        if not changed:
+            break
+    else:
+        raise ArithmeticError(&quot;주성분 계산이 수렴하지 않았습니다.&quot;)
+
+    coordinates, ratios = [], []
+    for j in sorted(range(n), key=lambda i: -gram[i][i])[:2]:
+        eigenvalue = gram[j][j] if gram[j][j] &gt; tolerance else 0.0
+        scores = [axes[i][j] * sqrt(eigenvalue) for i in range(n)]
+        # 절댓값이 가장 큰 문장을 양의 방향에 두어 축 방향을 고정합니다.
+        if max(scores, key=abs) &lt; 0:
+            scores = [-value for value in scores]
+        coordinates.append(scores)
+        ratios.append(min(1.0, eigenvalue / total) if total else 0.0)
+    return list(zip(*coordinates)), ratios
+
+
+def medoid_index(group, distances):
+    return min(group, key=lambda i: sum(distances[i][j] for j in group if i != j))
+
+
+def build_visualization(vectors, responses, groups, distances, score, merges=None):
+    coordinates, ratios = pca_map(vectors)
+    if merges is None:
+        merges = []
+        average_linkage(range(len(vectors)), distances, min_k=1, merges=merges)
+    texts = list(responses)
+    points = []
+    for number, group in enumerate(groups, start=1):
+        medoid = medoid_index(group, distances)
+        for i in group:
+            x, y = coordinates[i]
+            ids = responses[texts[i]]
+            points.append(dict(index=i, x=x, y=y, cluster=f&quot;G{number}&quot;, text=texts[i],
+                               response_ids=ids, n_responses=len(ids), is_medoid=i == medoid))
+    return dict(version=1, n_unique=len(vectors), n_responses=sum(map(len, responses.values())),
+                selected_k=len(groups), silhouette=score,
+                projection=dict(method=&quot;PCA&quot;, dimensions=len(vectors[0]), explained_variance_ratio=ratios),
+                points=sorted(points, key=lambda point: point[&quot;index&quot;]), merges=merges)
+
+
+def cluster_plot_svg(payload):
+    &quot;&quot;&quot;PCA 좌표와 군집 배정을 독립적으로 열 수 있는 SVG 그림으로 만듭니다.&quot;&quot;&quot;
+    from html import escape
+    from math import floor, log10
+
+    points = payload[&quot;points&quot;]
+    ratios = payload[&quot;projection&quot;][&quot;explained_variance_ratio&quot;]
+    xs, ys = ([p[axis] for p in points] for axis in (&quot;x&quot;, &quot;y&quot;))
+    middle_x, middle_y = (min(xs) + max(xs)) / 2, (min(ys) + max(ys)) / 2
+    span = 1.18 * max(max(xs) - min(xs), max(ys) - min(ys)) or 1.0
+    left, top, side = 49, 45, 235
+    groups = sorted({p[&quot;cluster&quot;] for p in points})
+    colors = (&quot;#21618c&quot;, &quot;#a54b10&quot;, &quot;#504ca1&quot;, &quot;#865176&quot;, &quot;#446529&quot;)
+    height = max(342, 125 + 64 * len(groups))
+    svg = [f&#x27;&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; width=&quot;530&quot; height=&quot;{height}&quot; viewBox=&quot;0 0 530 {height}&quot; role=&quot;img&quot; &#x27;
+           &#x27;aria-label=&quot;고유 후기 문장의 PCA 군집도&quot; font-family=&quot;Noto Sans KR, Malgun Gothic, sans-serif&quot; fill=&quot;#222&quot;&gt;&#x27;,
+           &#x27;&lt;title&gt;후기 문장 군집도&lt;/title&gt;&#x27;, &#x27;&lt;rect width=&quot;100%&quot; height=&quot;100%&quot; fill=&quot;white&quot;/&gt;&#x27;]
+
+    def label(x, y, value, size=12, anchor=&quot;start&quot;, color=&quot;#36404a&quot;):
+        svg.append(f&#x27;&lt;text x=&quot;{x:.1f}&quot; y=&quot;{y:.1f}&quot; font-size=&quot;{size}&quot; text-anchor=&quot;{anchor}&quot; &#x27;
+                   f&#x27;fill=&quot;{color}&quot;&gt;{escape(str(value))}&lt;/text&gt;&#x27;)
+
+    def marker(x, y, group_index, medoid):
+        color = colors[group_index % len(colors)]
+        if group_index == 1:
+            svg.append(f&#x27;&lt;path d=&quot;M{x:.2f},{y-6:.2f} l6,6 -6,6 -6,-6 Z&quot; fill=&quot;{color}&quot;/&gt;&#x27;)
+        elif group_index == 2:
+            svg.append(f&#x27;&lt;rect x=&quot;{x-5:.2f}&quot; y=&quot;{y-5:.2f}&quot; width=&quot;10&quot; height=&quot;10&quot; fill=&quot;{color}&quot;/&gt;&#x27;)
+        elif group_index == 3:
+            svg.append(f&#x27;&lt;path d=&quot;M{x:.2f},{y-6:.2f} l6,10 h-12 Z&quot; fill=&quot;{color}&quot;/&gt;&#x27;)
+        elif group_index == 4:
+            svg.append(f&#x27;&lt;path d=&quot;M{x-3:.2f},{y-5:.2f} h6 l3,5 -3,5 h-6 l-3,-5 Z&quot; fill=&quot;{color}&quot;/&gt;&#x27;)
+        else:
+            svg.append(f&#x27;&lt;circle cx=&quot;{x:.2f}&quot; cy=&quot;{y:.2f}&quot; r=&quot;5.7&quot; fill=&quot;{color}&quot;/&gt;&#x27;)
+        if medoid:
+            svg.append(f&#x27;&lt;circle cx=&quot;{x:.2f}&quot; cy=&quot;{y:.2f}&quot; r=&quot;2.6&quot; fill=&quot;none&quot; stroke=&quot;white&quot; stroke-width=&quot;1.4&quot;/&gt;&#x27;)
+
+    label(left, 27, f&#x27;주성분 2 ({ratios[1]:.1%})&#x27;, 14)
+    ideal_step = span / 4
+    magnitude = 10 ** floor(log10(ideal_step))
+    step = min((magnitude * n for n in (1, 2, 2.5, 5, 10)), key=lambda v: abs(v - ideal_step))
+    for axis, middle in ((&quot;x&quot;, middle_x), (&quot;y&quot;, middle_y)):
+        low = middle - span / 2
+        for tick_index in range(floor(low / step), floor((low + span) / step) + 1):
+            value = tick_index * step
+            if value &lt; low:
+                continue
+            position = (value - low) * side / span
+            x, y = left + position, top + side - position
+            endpoints = (x, top, x, top + side) if axis == &quot;x&quot; else (left, y, left + side, y)
+            x1, y1, x2, y2 = endpoints
+            stroke = &quot;#a9b7bf&quot; if tick_index == 0 else &quot;#e4e9ed&quot;
+            svg.append(f&#x27;&lt;line x1=&quot;{x1:.2f}&quot; y1=&quot;{y1:.2f}&quot; x2=&quot;{x2:.2f}&quot; y2=&quot;{y2:.2f}&quot; stroke=&quot;{stroke}&quot;/&gt;&#x27;)
+            if axis == &quot;x&quot;:
+                label(x, top + side + 16, f&quot;{value:.2g}&quot;, 11, &quot;middle&quot;)
+            else:
+                label(left - 5, y + 4, f&quot;{value:.2g}&quot;, 11, &quot;end&quot;)
+    label(left + side / 2, top + side + 36, f&#x27;주성분 1 ({ratios[0]:.1%})&#x27;, 14, &quot;middle&quot;)
+    for p in points:
+        x = left + side * (0.5 + (p[&quot;x&quot;] - middle_x) / span)
+        y = top + side * (0.5 - (p[&quot;y&quot;] - middle_y) / span)
+        group = escape(p[&quot;cluster&quot;])
+        response_id = p[&quot;response_ids&quot;][0]
+        svg.append(f&#x27;&lt;g data-leaf=&quot;{p[&quot;index&quot;]}&quot; data-cluster=&quot;{group}&quot; &#x27;
+                   f&#x27;data-response-id=&quot;{escape(response_id)}&quot; data-n-responses=&quot;{p[&quot;n_responses&quot;]}&quot;&gt;&#x27;
+                   f&#x27;&lt;title&gt;{group} · {escape(response_label(response_id))} · &#x27;
+                   f&#x27;{p[&quot;n_responses&quot;]}건 · {escape(p[&quot;text&quot;])}&lt;/title&gt;&#x27;)
+        marker(x, y, groups.index(p[&quot;cluster&quot;]), p[&quot;is_medoid&quot;])
+        svg.append(&#x27;&lt;/g&gt;&#x27;)
+    label(310, 54, &quot;군집별 문장과 응답&quot;, 17)
+    for i, group in enumerate(groups):
+        members = [p for p in points if p[&quot;cluster&quot;] == group]
+        representative = next(p for p in members if p[&quot;is_medoid&quot;])
+        y = 88 + i * 64
+        marker(317, y - 5, i, False)
+        label(330, y, f&#x27;{group} · {len(members)}문장 / {sum(p[&quot;n_responses&quot;] for p in members)}건&#x27;, 15)
+        label(330, y + 21, f&#x27;대표 문장 · {response_label(representative[&quot;response_ids&quot;][0])}&#x27;, 13)
+    label(310, 103 + 64 * len(groups), &quot;흰 고리 = 대표 문장&quot;, 12)
+    label(20, height - 8, f&#x27;점 하나 = 고유 문장 하나 · 두 축의 설명 분산 {sum(ratios):.1%}&#x27;, 13)
+    return &quot;&quot;.join(svg) + &quot;&lt;/svg&gt;&quot;
+
+
+def save_cluster_plot(payload, output):
+    path = output / &quot;군집도.svg&quot;
+    path.write_text(cluster_plot_svg(payload), encoding=&quot;utf-8&quot;)
+    print(f&quot;그림 {path}&quot;)
+    try:
+        shell = get_ipython()
+    except NameError:
+        return
+    if getattr(shell, &quot;kernel&quot;, None) is not None:
+        from IPython.display import SVG, display
+        display(SVG(filename=str(path)))
+
+
+def main():
+    # 저장소에서 실행하거나 CSV와 JSON을 현재 작업 폴더에 둡니다.
+    here = Path.cwd()
+    evaluation = Path(&quot;12_시연/06_교육결과분석&quot;)
+    survey_name = &quot;02_교육후_설문.csv&quot;
+    prepared = evaluation / &quot;02_준비자료&quot; / survey_name
+    root = next((p for p in (here, *here.parents) if (p / prepared).is_file()), None)
+    survey = root / prepared if root else here / survey_name
+    vectors_folder = root / evaluation / &quot;15_후기프로파일&quot; if root else here
+    output = (root / &quot;08_실습산출물/05_AX시연&quot; if root else here) / &quot;후기군집실습&quot;
+    vectors_file = output / &quot;내_문장임베딩.json&quot;
+    if not vectors_file.exists():
+        vectors_file = vectors_folder / &quot;05_문장별모델값.json&quot;
+    model = json.loads(vectors_file.read_text(encoding=&quot;utf-8&quot;))
+
+    # 고유 문장마다 한 번만 군집을 계산하고, 응답 ID로 반복 건수를 복원합니다.
+    responses = defaultdict(list)
+    with survey.open(encoding=&quot;utf-8-sig&quot;, newline=&quot;&quot;) as file:
+        for row in _hrd_dict_reader(file):
+            text = row[&quot;comment&quot;].strip()
+            if text:
+                responses[text].append(row[&quot;response_id&quot;])
+    texts = list(responses)
+    vectors = model[&quot;embeddings&quot;]
+    if texts != model[&quot;texts&quot;] or len(vectors) != len(texts):
+        raise ValueError(&quot;입력 CSV의 고유 문장과 JSON의 벡터 순서를 확인하세요.&quot;)
+    if len(texts) &lt; 5 or any(len(vector) != 384 for vector in vectors):
+        raise ValueError(&quot;이 실습에는 고유 문장 5개 이상과 384차원 E5 벡터가 필요합니다.&quot;)
+
+    distances = cosine_distances(vectors)
+    merges = []
+    partitions = average_linkage(range(len(texts)), distances, min_k=1, merges=merges)
+    candidates, best = rank_partitions(partitions, distances)
+    print(f&quot;입력 {vectors_file.name} · 유효 후기 {sum(map(len, responses.values()))}건 · 고유 {len(texts)}문장&quot;)
+    for row in candidates:
+        print(f&quot;  k={row[&#x27;k&#x27;]}  실루엣 {row[&#x27;silhouette&#x27;]:.3f}  최소 {row[&#x27;min_unique&#x27;]}문장&quot;)
+    print(f&quot;선정 k={best[&#x27;k&#x27;]} · 실루엣 {best[&#x27;silhouette&#x27;]:.3f}&quot;)
+
+    output.mkdir(parents=True, exist_ok=True)
+    destination = output / &quot;문장별_군집.csv&quot;
+    groups = partitions[best[&#x27;k&#x27;]]
+    with destination.open(&quot;w&quot;, encoding=&quot;utf-8-sig&quot;, newline=&quot;&quot;) as file:
+        writer = csv.writer(file)
+        writer.writerow([&quot;군집&quot;, &quot;원문&quot;, &quot;응답수&quot;, &quot;응답ID&quot;, &quot;대표문장&quot;])
+        for number, group in enumerate(groups, start=1):
+            center = medoid_index(group, distances)
+            count = sum(len(responses[texts[i]]) for i in group)
+            representative = response_label(responses[texts[center]][0])
+            print(f&quot;G{number} · {len(group)}문장 · {count}건 · {representative} {texts[center]}&quot;)
+            for i in group:
+                ids = responses[texts[i]]
+                writer.writerow([f&quot;G{number}&quot;, texts[i], len(ids), &quot;|&quot;.join(ids), int(i == center)])
+    print(f&quot;저장 {destination}&quot;)
+    payload = build_visualization(vectors, responses, groups, distances, best[&quot;silhouette&quot;], merges)
+    (output / &quot;군집시각화.json&quot;).write_text(json.dumps(payload, ensure_ascii=False, allow_nan=False),
+                                       encoding=&quot;utf-8&quot;)
+    save_cluster_plot(payload, output)
+
+
+if __name__ == &quot;__main__&quot;:
+    main()
+</pre></details>
+<details><summary>VS Code·노트북에서 같은 코드 실행</summary>
+<ol><li>복제한 저장소의 루트 폴더를 VS Code에서 엽니다. 개별 다운로드 시에는 <a data-survey-input href="../02_준비자료/02_교육후_설문.csv" download>반응설문 CSV</a>와
+<a data-embedding-input href="05_문장별모델값.json" download>문장 임베딩 JSON</a>을 같은 작업 폴더에 둡니다.</li>
+<li>Python 노트북 셀에 복사한 코드를 붙여넣고 <kbd>Shift</kbd> + <kbd>Enter</kbd>로 실행합니다.
+VS Code에서는 <code>.py</code> 파일에 붙여넣어 저장하고 <strong>Run Python File</strong>을 누릅니다. Python 3.10 이상, 표준 라이브러리 사용.</li>
+<li>출력에서 군집 수·실루엣·대표 문장을 확인합니다. <code>후기군집실습/</code>의 <code>군집도.svg</code>를 열어 문장 분포를 보고, <code>문장별_군집.csv</code>에서 원문을 골라 다음 요청문에 첨부합니다. Python 노트북에서는 셀 출력에도 군집도가 표시됩니다.
+저장소에서 실행하면 <code>08_실습산출물/05_AX시연/</code> 아래에 저장합니다.</li></ol>
+<p>파일로 실행하려면 내려받은 Python·CSV·JSON 파일이 있는 폴더에서 터미널을 열고, 운영체제에 맞는 명령을 복사합니다.</p>
+<button type="button" data-copy="cluster-file-mac">macOS 명령 복사</button><span role="status" class="status"></span><pre id="cluster-file-mac">python3 &quot;./09_임베딩군집_스니펫.py&quot;</pre><button type="button" data-copy="cluster-file-win">Windows PowerShell 명령 복사</button><span role="status" class="status"></span><pre id="cluster-file-win">python &quot;./09_임베딩군집_스니펫.py&quot;</pre></details>
+</section><section><h2>비슷한 후기의 업무 조건</h2>
+<p>384차원 E5 문장 벡터에 코사인 거리와 평균연결법을 적용해 2개 묶음을 얻었습니다. 군집들이 얼마나 잘 나뉘었는지를 나타내는 실루엣 값은 0.086으로 낮습니다. 아래 대표 후기와 같은 묶음의 다른 후기를 읽고, 제안한 지원이 어느 문장에 들어맞는지 살펴보세요.</p>
+<div class="profiles"><article><p class="kicker">G1 · 고유 3문장 · 15건</p>
+<h3>업무 절차·양식 확인</h3><blockquote>자료를 취합하는 순서를 나누니 시작할 업무가 분명해졌습니다.</blockquote>
+<p class="meta">군집 안의 다른 후기들과 평균 거리가 가장 짧은 문장 · 응답 1번</p><p>자료를 모으는 순서와 초안을 원본에 대조하는 법을 짚은 후기입니다. 양식을 확인했다고만 답한 사람도 있어 실제로 써 보았는지는 따로 확인해야 합니다.</p>
+<dl><dt>개선 후보</dt><dd>후속 과제에 원본과 초안을 대조한 예시, 작업 순서표 제공</dd><dt>담당 역할</dt><dd>과정설계 담당</dd>
+<dt>30일 뒤에 확인할 지표</dt><dd>30일 후 제출 과제 가운데 원본 대조 기록이 있는 과제의 비율</dd></dl><details><summary>이 군집의 모든 고유 문장</summary><div class="wrap"><table><thead><tr><th scope="col">응답 예시</th><th scope="col">고유 원문</th><th scope="col">응답 건수</th></tr></thead><tbody><tr><td>응답 1번</td><td>자료를 취합하는 순서를 나누니 시작할 업무가 분명해졌습니다.</td><td>5</td></tr><tr><td>응답 2번</td><td>원본 수치와 초안을 대조하는 기준이 도움이 되었습니다.</td><td>5</td></tr><tr><td>응답 7번</td><td>교육을 들었고 제공된 양식을 확인했습니다.</td><td>5</td></tr></tbody></table></div></details></article><article><p class="kicker">G2 · 고유 12문장 · 53건</p>
+<h3>실습·현업 적용에 대한 기대와 제약</h3><blockquote>보고 초안은 빨리 만들 수 있었지만 오류 검토는 더 연습해야겠습니다.</blockquote>
+<p class="meta">군집 안의 다른 후기들과 평균 거리가 가장 짧은 문장 · 응답 6번</p><p>초안 작성과 측정 기준에 기대를 보인 후기도 있고, 오류 검토 연습이나 자료 접근, 시험할 시간을 요청한 후기도 있습니다. 같은 묶음 안에서도 필요한 지원은 의견마다 다릅니다.</p>
+<dl><dt>개선 후보</dt><dd>실습 중 초안 오류를 확인할 시간 배정, 팀별 시험 일정과 자료 접근 권한 사전 협의</dd><dt>담당 역할</dt><dd>운영 담당·현업 팀장</dd>
+<dt>30일 뒤에 확인할 지표</dt><dd>30일 후 실험 예정 팀 가운데 시험 시간과 자료 접근 권한을 모두 확보한 팀의 비율</dd></dl><details><summary>이 군집의 모든 고유 문장</summary><div class="wrap"><table><thead><tr><th scope="col">응답 예시</th><th scope="col">고유 원문</th><th scope="col">응답 건수</th></tr></thead><tbody><tr><td>응답 3번</td><td>예시는 이해했지만 우리 팀 자료에 적용하려면 접근권한이 필요합니다.</td><td>5</td></tr><tr><td>응답 4번</td><td>연습은 유용했지만 화면 전환이 빨라 다시 확인할 시간이 부족했습니다.</td><td>5</td></tr><tr><td>응답 5번</td><td>팀 업무 후보를 비교했지만 다음 달 실험 시간은 아직 정하지 못했습니다.</td><td>5</td></tr><tr><td>응답 6번</td><td>보고 초안은 빨리 만들 수 있었지만 오류 검토는 더 연습해야겠습니다.</td><td>5</td></tr><tr><td>응답 8번</td><td>현재 방식과 새 방식을 비교할 자료가 아직 부족합니다.</td><td>5</td></tr><tr><td>응답 9번</td><td>기초 설명이 짧아 실습의 첫 단계를 따라가기 어려웠습니다.</td><td>4</td></tr><tr><td>응답 10번</td><td>좋다는 평가는 들었지만 우리 업무에서 효과가 있을지는 모르겠습니다.</td><td>4</td></tr><tr><td>응답 11번</td><td>관리자와 측정 기준을 합의할 수 있을 것 같아 기대됩니다.</td><td>4</td></tr><tr><td>응답 12번</td><td>권한과 표준 양식이 해결되지 않아 현업 적용이 걱정됩니다.</td><td>4</td></tr><tr><td>응답 13번</td><td>시간만 줄이지 않고 오류율도 함께 확인하겠다는 점이 좋았습니다.</td><td>4</td></tr><tr><td>응답 14번</td><td>과제 도출은 쉬워졌지만 월말 일정 때문에 적용은 어렵습니다.</td><td>4</td></tr><tr><td>응답 15번</td><td>만족한다고만 답하기는 어렵습니다. 예시는 좋았지만 검토 기준은 더 필요합니다.</td><td>4</td></tr></tbody></table></div></details></article></div>
+<details><summary>군집 수 선정과 민감도</summary><div class="wrap"><table><thead><tr><th scope="col">군집 수</th><th scope="col">최소 군집 크기(고유 문장)</th><th scope="col">평균 실루엣</th></tr></thead><tbody><tr><td>2</td><td>3</td><td>0.086</td></tr><tr><td>3</td><td>1</td><td>0.052</td></tr><tr><td>4</td><td>1</td><td>0.044</td></tr><tr><td>5</td><td>1</td><td>0.074</td></tr></tbody></table></div>
+<p>각 군집 고유 2문장 이상인 분할 중 실루엣 최대. 전부 단일문장 군집 포함 시 모든 후보 비교. 동률 시 작은 k. 문장을 하나씩 빼고 같은 수의 군집으로 다시 묶었습니다. 남은 문장이 기존과 얼마나 비슷하게 묶였는지 나타내는 조정 랜드지수(ARI)는 평균 0.888, 범위 0.344~1.000입니다.</p>
+<p class="note">ARI가 1이면 남은 문장이 처음과 똑같이 묶였다는 뜻입니다. 어떤 후기를 뺐느냐에 따라 구성이 바뀌므로 군집 이름은 참고용으로 읽으세요.</p></details></section>
+<section id="embed-text"><h2>원문에서 문장 임베딩 재생성</h2>
+<p>설문에서 빈칸과 중복 문장을 빼고 multilingual-e5-small로 문장 벡터를 만듭니다. 새로 저장한 <code>내_문장임베딩.json</code>을 위 군집 코드가 우선 읽습니다.</p>
+<div class="code-actions"><button type="button" data-copy="embedding-python">E5 임베딩 코드 복사</button><span role="status" class="status"></span><a href="10_문장임베딩_스니펫.py" download>Python 파일 내려받기</a></div><details><summary>Python 소스 펼치기</summary><pre id="embedding-python" class="source-code" tabindex="0">&quot;&quot;&quot;반응설문 CSV에서 한국어 후기의 E5 문장 임베딩을 계산합니다.&quot;&quot;&quot;
+
+# HRD_KOREAN_TABLE_IO_BEGIN
+import csv as _hrd_csv
+_HRD_INTERNAL = {&#x27;응답번호&#x27;: &#x27;response_id&#x27;, &#x27;주관식의견&#x27;: &#x27;comment&#x27;}
+
+def _hrd_dict_reader(*args, **kwargs):
+    reader = _hrd_csv.DictReader(*args, **kwargs)
+    reader.fieldnames = [_HRD_INTERNAL.get(k, k) for k in (reader.fieldnames or [])]
+    return reader
+
+# HRD_KOREAN_TABLE_IO_END
+
+import csv
+import hashlib
+import json
+import sys
+from pathlib import Path
+from tempfile import NamedTemporaryFile
+
+import torch
+from torch.nn import functional as F
+from transformers import AutoModel, AutoTokenizer
+
+model_id = &quot;intfloat/multilingual-e5-small&quot;
+revision = &quot;614241f622f53c4eeff9890bdc4f31cfecc418b3&quot;
+# 처음 모델을 받을 때 터미널은 --download-model 추가, 노트북은 아래 값을 True로 변경.
+allow_download = &quot;--download-model&quot; in sys.argv[1:]
+
+# 저장소에서 실행하거나, 설문 CSV를 노트북·터미널의 작업 폴더에 둡니다.
+here = Path.cwd()
+survey_name = &quot;02_교육후_설문.csv&quot;
+relative_survey = Path(&quot;12_시연/06_교육결과분석/02_준비자료&quot;) / survey_name
+root = next((p for p in (here, *here.parents) if (p / relative_survey).is_file()), None)
+survey = root / relative_survey if root else here / survey_name
+output = (root / &quot;08_실습산출물/05_AX시연&quot; if root else here) / &quot;후기군집실습&quot;
+with survey.open(encoding=&quot;utf-8-sig&quot;, newline=&quot;&quot;) as f:
+    comments = [row[&quot;comment&quot;].strip() for row in _hrd_dict_reader(f)]
+texts = list(dict.fromkeys(comment for comment in comments if comment))
+if not texts:
+    raise ValueError(&quot;임베딩할 후기 문장이 없습니다.&quot;)
+
+# 모델은 로컬 CPU에서 실행합니다. 각 문장에 query: 접두사를 붙입니다.
+options = dict(revision=revision, local_files_only=not allow_download)
+tokenizer = AutoTokenizer.from_pretrained(model_id, **options)
+model = AutoModel.from_pretrained(model_id, **options).to(&quot;cpu&quot;).float().eval()
+torch.set_num_threads(2)
+embeddings = []
+with torch.inference_mode():
+    for start in range(0, len(texts), 16):
+        batch = [&quot;query: &quot; + text for text in texts[start:start + 16]]
+        tokens = tokenizer(batch, padding=True, truncation=True, max_length=512, return_tensors=&quot;pt&quot;)
+        hidden = model(**tokens).last_hidden_state
+        mask = tokens[&quot;attention_mask&quot;]
+        summed = hidden.masked_fill(~mask[..., None].bool(), 0.0).sum(dim=1)
+        averaged = summed / mask.sum(dim=1, keepdim=True)
+        embeddings.extend(F.normalize(averaged, p=2, dim=1).tolist())
+
+# 군집 스니펫이 읽을 JSON을 저장합니다.
+result = {
+    &quot;texts&quot;: texts, &quot;embeddings&quot;: embeddings, &quot;embedding_model&quot;: model_id,
+    &quot;provenance&quot;: {&quot;embedding_revision&quot;: revision,
+                   &quot;source_sha256&quot;: hashlib.sha256(survey.read_bytes()).hexdigest()},
+}
+output.mkdir(parents=True, exist_ok=True)
+destination = output / &quot;내_문장임베딩.json&quot;
+with NamedTemporaryFile(mode=&quot;w&quot;, encoding=&quot;utf-8&quot;, dir=output, delete=False) as temp:
+    json.dump(result, temp, ensure_ascii=False, allow_nan=False)
+Path(temp.name).replace(destination)
+print(f&quot;고유 {len(texts)}문장 × {len(embeddings[0])}차원 → {destination}&quot;)
+</pre></details>
+<details><summary>모델 준비와 실행 방법</summary>
+<p>로컬 Python 환경에서 torch·transformers를 준비합니다. 이번 시연 환경은 Python 3.12.13, torch 2.15.0, transformers 4.57.6입니다.
+복제한 저장소의 루트 또는 설문 CSV가 있는 폴더에서 실행합니다. 모델이 로컬에 있으면 그대로 실행하고, 처음 받을 때는 노트북의 <code>allow_download</code>를 <code>True</code>로 바꾸거나 실행 명령 끝에 <code>--download-model</code>을 붙입니다.
+15개 문장 × 384차원 출력 후 <a href="#run-clusters">군집 코드</a>를 같은 환경에서 실행합니다.</p>
+<p>Python 파일과 CSV를 같은 폴더에 둡니다. 모델을 처음 받을 때는 아래 명령을 실행하세요.</p>
+<button type="button" data-copy="first-e5-mac">macOS 명령 복사</button><span role="status" class="status"></span><pre id="first-e5-mac">python3 &quot;./10_문장임베딩_스니펫.py&quot; --download-model</pre><button type="button" data-copy="first-e5-win">Windows PowerShell 명령 복사</button><span role="status" class="status"></span><pre id="first-e5-win">python &quot;./10_문장임베딩_스니펫.py&quot; --download-model</pre>
+<p>모델을 이미 받아 두었다면 다음 명령을 사용하세요.</p>
+<button type="button" data-copy="cached-e5-mac">macOS 명령 복사</button><span role="status" class="status"></span><pre id="cached-e5-mac">python3 &quot;./10_문장임베딩_스니펫.py&quot;</pre><button type="button" data-copy="cached-e5-win">Windows PowerShell 명령 복사</button><span role="status" class="status"></span><pre id="cached-e5-win">python &quot;./10_문장임베딩_스니펫.py&quot;</pre></details>
+</section><section><h2>최종보고서로 넘길 개선안</h2>
+<p>아래 두 파일과 직접 계산한 문장별 군집 CSV를 내려받으세요. 앞 단계의 운영일지와 설계안도 첨부한 뒤 후속 요청문을 입력합니다. 바꾸기로 한 일은 누가 맡고, 30일 뒤 무엇을 확인할지 평가 메모에 적습니다.</p>
+<p><a href="02_분석요약.json" download>분석요약 JSON</a>　<a href="03_후기별결과.csv" download>후기별 근거 CSV</a></p>
+<button type="button" data-copy="next-prompt">후속 요청문 복사</button><span role="status" class="status"></span><pre id="next-prompt">다음 기수의 실습 방식과 현업 지원을 정하려 합니다. 첨부한 AX 후기 분석요약·후기별 결과, 운영일지, 설계안을 읽고 개선 후보를 두 개 이내로 골라 주세요. 문장별_군집.csv가 있으면 대표문장 표시와 응답 ID로 해당 후기를 찾으세요.
+
+후보마다 대표 원문과 같은 군집의 다른 원문을 대조하세요. 무엇이 유용했고 어디서 막혔는지 나눠 읽고, 그 해석을 뒷받침하는 운영 장면이나 활동지 항목을 찾아 주세요. 같은 문장이 여러 번 나왔다면 서로 다른 문장 수와 응답 건수를 함께 쓰세요. 인용문은 원문 그대로 옮기세요.
+
+표에는 근거 응답 ID와 원문, 운영·설계 근거, 바꿀 일, 맡을 역할, 30일 후 확인할 지표, 현업에 더 물을 점을 넣어 주세요. 이미 확인한 사실과 다음 회차의 제안을 구분하세요. 해석은 후기에서 확인되는 학습 경험과 업무 조건으로 한정하고, 최종보고서에 옮길 개선안은 짧은 명사형으로 써 주세요.</pre>
+<details><summary>강사용 군집 재실행</summary><p>저장소의 첫 폴더에서 아래 명령을 실행하면 보관된 모델 출력으로 군집과 후기별 결과를 다시 계산합니다.</p>
+<button type="button" data-copy="run-command">macOS 명령 복사</button><span role="status" class="status"></span><pre id="run-command">python3 &#x27;12_시연/06_교육결과분석/15_후기프로파일/04_재실행.py&#x27; --output &#x27;08_실습산출물/05_AX시연/후기프로파일&#x27;</pre>
+<p>Windows에서는 Python 환경을 활성화한 뒤 PowerShell에서 실행하세요.</p>
+<button type="button" data-copy="run-powershell">Windows PowerShell 명령 복사</button><span role="status" class="status"></span><pre id="run-powershell">python &quot;12_시연/06_교육결과분석/15_후기프로파일/04_재실행.py&quot; --output &quot;08_실습산출물/05_AX시연/후기프로파일&quot;</pre></details></section>
+<footer><p>모델 출처　<a href="https://huggingface.co/searle-j/kote_for_easygoing_people/tree/0d493bc0cbd30923751a1ae7aa34ccfbee08b88d">KOTE 분류기</a> ·
+<a href="https://huggingface.co/intfloat/multilingual-e5-small/tree/614241f622f53c4eeff9890bdc4f31cfecc418b3">multilingual-e5-small</a> · <a href="12_Pyodide/LICENSE-Pyodide">Pyodide 0.27.7 라이선스</a></p></footer>
+</main><script id="cluster-preview-data" type="application/json">{"version":1,"n_unique":15,"n_responses":68,"selected_k":2,"silhouette":0.08560063847179039,"projection":{"method":"PCA","dimensions":384,"explained_variance_ratio":[0.1284305219257329,0.11414508039618955]},"points":[{"index":0,"x":0.1377809750214795,"y":0.011824719304758369,"cluster":"G1","text":"자료를 취합하는 순서를 나누니 시작할 업무가 분명해졌습니다.","response_ids":["AX_S001","AX_S017","AX_S033","AX_S049","AX_S065"],"n_responses":5,"is_medoid":true},{"index":1,"x":0.22047775243687726,"y":0.07658429197788579,"cluster":"G1","text":"원본 수치와 초안을 대조하는 기준이 도움이 되었습니다.","response_ids":["AX_S002","AX_S018","AX_S034","AX_S050","AX_S066"],"n_responses":5,"is_medoid":false},{"index":2,"x":-0.00612381236734376,"y":-0.05395704404971984,"cluster":"G2","text":"예시는 이해했지만 우리 팀 자료에 적용하려면 접근권한이 필요합니다.","response_ids":["AX_S003","AX_S019","AX_S035","AX_S051","AX_S067"],"n_responses":5,"is_medoid":false},{"index":3,"x":-0.16845455518011027,"y":0.13514953142672934,"cluster":"G2","text":"연습은 유용했지만 화면 전환이 빨라 다시 확인할 시간이 부족했습니다.","response_ids":["AX_S004","AX_S020","AX_S036","AX_S052","AX_S068"],"n_responses":5,"is_medoid":false},{"index":4,"x":-0.19252592268319668,"y":-0.09421918337707082,"cluster":"G2","text":"팀 업무 후보를 비교했지만 다음 달 실험 시간은 아직 정하지 못했습니다.","response_ids":["AX_S005","AX_S021","AX_S037","AX_S053","AX_S069"],"n_responses":5,"is_medoid":false},{"index":5,"x":-0.010757295483299763,"y":0.06682480391269022,"cluster":"G2","text":"보고 초안은 빨리 만들 수 있었지만 오류 검토는 더 연습해야겠습니다.","response_ids":["AX_S006","AX_S022","AX_S038","AX_S054","AX_S070"],"n_responses":5,"is_medoid":true},{"index":6,"x":0.1560372801184452,"y":0.05664468425465684,"cluster":"G1","text":"교육을 들었고 제공된 양식을 확인했습니다.","response_ids":["AX_S007","AX_S023","AX_S039","AX_S055","AX_S071"],"n_responses":5,"is_medoid":false},{"index":7,"x":-0.06698273401195166,"y":0.045972101517758025,"cluster":"G2","text":"현재 방식과 새 방식을 비교할 자료가 아직 부족합니다.","response_ids":["AX_S008","AX_S024","AX_S040","AX_S056","AX_S072"],"n_responses":5,"is_medoid":false},{"index":8,"x":0.04150951880983941,"y":0.22413461707148313,"cluster":"G2","text":"기초 설명이 짧아 실습의 첫 단계를 따라가기 어려웠습니다.","response_ids":["AX_S009","AX_S025","AX_S041","AX_S057"],"n_responses":4,"is_medoid":false},{"index":9,"x":-0.029167395705133724,"y":-0.20709386682559633,"cluster":"G2","text":"좋다는 평가는 들었지만 우리 업무에서 효과가 있을지는 모르겠습니다.","response_ids":["AX_S010","AX_S026","AX_S042","AX_S058"],"n_responses":4,"is_medoid":false},{"index":10,"x":0.10690060483511493,"y":-0.18196225473277583,"cluster":"G2","text":"관리자와 측정 기준을 합의할 수 있을 것 같아 기대됩니다.","response_ids":["AX_S011","AX_S027","AX_S043","AX_S059"],"n_responses":4,"is_medoid":false},{"index":11,"x":0.012356948758118961,"y":0.007966751502190417,"cluster":"G2","text":"권한과 표준 양식이 해결되지 않아 현업 적용이 걱정됩니다.","response_ids":["AX_S012","AX_S028","AX_S044","AX_S060"],"n_responses":4,"is_medoid":false},{"index":12,"x":0.015621957828262563,"y":-0.05617219675624323,"cluster":"G2","text":"시간만 줄이지 않고 오류율도 함께 확인하겠다는 점이 좋았습니다.","response_ids":["AX_S013","AX_S029","AX_S045","AX_S061"],"n_responses":4,"is_medoid":false},{"index":13,"x":-0.20286044095030717,"y":0.07833655274692829,"cluster":"G2","text":"과제 도출은 쉬워졌지만 월말 일정 때문에 적용은 어렵습니다.","response_ids":["AX_S014","AX_S030","AX_S046","AX_S062"],"n_responses":4,"is_medoid":false},{"index":14,"x":-0.013812881426794994,"y":-0.11003350797367449,"cluster":"G2","text":"만족한다고만 답하기는 어렵습니다. 예시는 좋았지만 검토 기준은 더 필요합니다.","response_ids":["AX_S015","AX_S031","AX_S047","AX_S063"],"n_responses":4,"is_medoid":false}],"merges":[{"id":15,"left":5,"right":12,"height":0.08634368074753229,"size":2},{"id":16,"left":10,"right":14,"height":0.08942245484753342,"size":2},{"id":17,"left":3,"right":15,"height":0.09428673702897139,"size":3},{"id":18,"left":9,"right":16,"height":0.096023864054818,"size":3},{"id":19,"left":4,"right":13,"height":0.10363013938455734,"size":2},{"id":20,"left":17,"right":8,"height":0.10681002434258553,"size":4},{"id":21,"left":2,"right":11,"height":0.1080329821170849,"size":2},{"id":22,"left":20,"right":19,"height":0.11607877829790765,"size":6},{"id":23,"left":0,"right":6,"height":0.11608882236502793,"size":2},{"id":24,"left":21,"right":7,"height":0.11759363059920597,"size":3},{"id":25,"left":22,"right":18,"height":0.1188208849288307,"size":9},{"id":26,"left":24,"right":25,"height":0.12281996181038173,"size":12},{"id":27,"left":23,"right":1,"height":0.12326845160936056,"size":3},{"id":28,"left":27,"right":26,"height":0.12908678379661204,"size":15}]}</script>
+<script>
+document.addEventListener('click',async(event)=>{
+  const button=event.target.closest('button[data-copy]');
+  if(!button)return;
+  const source=document.getElementById(button.dataset.copy);
+  const status=button.nextElementSibling;
+  let copied=false;
+  try{await navigator.clipboard.writeText(source.textContent);copied=true;}catch{
+    const panel=source.closest('details'); if(panel)panel.open=true;
+    const range=document.createRange();range.selectNodeContents(source);
+    const selection=window.getSelection();selection.removeAllRanges();selection.addRange(range);
+    try{copied=document.execCommand('copy');}catch{}
+    if(copied)selection.removeAllRanges();
+  }
+  status.textContent=copied?'복사 완료':'선택한 내용을 Ctrl+C 또는 ⌘C로 복사하세요.';
+});
+</script><script>// Draw the merge distances returned by the Python average-linkage calculation.
+(() => {
+  const rowHeight = 22;
+  const rowStart = 40;
+  const colors = ["#21618c", "#a54b10", "#614d8b", "#527237", "#805963"];
+  const css = `
+.cv-tree {margin:20px 0 0; min-width:0; color:#222}
+.cv-tree summary {cursor:pointer; font-weight:650}
+.cv-tree .tree-hint, .cv-tree .tree-cut {margin:12px 0; font-size:14px; line-height:1.6; color:#454a48}
+.cv-tree .tree-stage {display:flex; flex-wrap:wrap; align-items:center; gap:6px 16px; margin:14px 0 6px; font-size:15px; font-weight:650}
+.cv-tree input[type=range] {width:clamp(120px,36%,270px); accent-color:#343c44}
+.cv-tree output {display:block; font-size:14px; line-height:1.6; overflow-wrap:anywhere; min-height:2.2em}
+.cv-tree .tree-labels {display:grid; align-content:start; margin:0; padding:0; list-style:none; white-space:nowrap; line-height:22px}
+.cv-tree .tree-labels li {margin:0; padding:0; display:flex; align-items:center; gap:5px; font:12px/22px system-ui,sans-serif}
+.cv-tree .tree-labels strong {font-size:10px}
+.cv-tree .tree-canvas {display:grid; grid-template-columns:max-content minmax(0,1fr); align-items:start; gap:2px; margin-top:8px}
+.cv-tree .tree-canvas svg {display:block; width:100%; min-width:0}
+.cv-tree .tree-canvas text {fill:#515858; font:11px system-ui,sans-serif}
+.cv-tree [data-merge-id] line {stroke-width:1.4}
+.cv-tree [data-merge-id][data-active] line {stroke-width:3}
+.cv-tree [data-merge-id][data-active] circle {stroke:#18252a; stroke-width:1.6}
+.cv-tree [data-merge-id] {cursor:pointer}
+.cv-tree .tree-axis {margin:0 0 0 6.5em; color:#545858; font-size:12px}
+@media (max-width:490px){.cv-tree{padding-inline:9px}.cv-tree .tree-hint{font-size:13px}.cv-tree .tree-labels li{gap:2px;font-size:11px}}
+`;
+
+  function html(tag, text, className) {
+    const element = document.createElement(tag);
+    if (text !== undefined) element.textContent = text;
+    if (className) element.className = className;
+    return element;
+  }
+
+  function svg(tag, attributes) {
+    const element = document.createElementNS("http://www.w3.org/2000/svg", tag);
+    for (const [key, value] of Object.entries(attributes)) element.setAttribute(key, value);
+    return element;
+  }
+
+  function line(parent, x1, y1, x2, y2, extra = {}) {
+    const element = svg("line", {x1, y1, x2, y2, ...extra});
+    parent.append(element);
+    return element;
+  }
+
+  window.makeClusterTree = function (data, responseLabel) {
+    const {points, merges, selected_k: k} = data;
+    const details = html("details", undefined, "cv-tree");
+    details.append(html("style", css), html("summary", "어떤 문장부터 합쳐졌나요?"));
+    if (!merges.length) return details;
+    details.append(html("p", "왼쪽의 각 행은 고유 문장 한 개입니다. 두 묶음의 선이 만나는 가로 위치가 평균 코사인 거리입니다. 왼쪽에서 만날수록 두 묶음의 문장이 서로 가깝습니다.", "tree-hint"));
+
+    const nodes = new Map(points.map(p => [p.index, {
+      id:p.index, height:0, cluster:p.cluster, leaves:[p], point:p
+    }]));
+    for (const merge of merges) {
+      const left = nodes.get(merge.left);
+      const right = nodes.get(merge.right);
+      nodes.set(merge.id, {
+        ...merge, left, right, leaves:[...left.leaves, ...right.leaves],
+        cluster:left.cluster === right.cluster ? left.cluster : null
+      });
+    }
+    const root = nodes.get(merges[merges.length - 1].id);
+    const paint = group => colors[(Number(group.slice(1)) - 1) % colors.length] || "#505960";
+    const labels = html("ol", undefined, "tree-labels");
+    labels.style.paddingTop = (rowStart - rowHeight / 2) + "px";
+    root.leaves.forEach((p, order) => {
+      nodes.get(p.index).y = rowStart + order * rowHeight;
+      const label = html("li");
+      const group = html("strong", p.cluster);
+      group.style.color = paint(p.cluster);
+      label.title = p.text;
+      label.append(group, document.createTextNode(responseLabel(p.response_ids[0])));
+      labels.append(label);
+    });
+
+    const plotHeight = rowStart + rowHeight * (points.length - 1) + 15;
+    const plot = svg("svg", {
+      height:plotHeight, "data-tree-plot":"", role:"img",
+      "aria-label":"고유 문장 " + points.length + "개의 평균연결 군집도. 단계 선택으로 병합 대상을 읽을 수 있습니다."
+    });
+    const maxHeight = root.height || 1;
+    const pos = height => (4 + 90 * height / maxHeight) + "%";
+    const fixed = value => value.toFixed(3);
+    for (let i = 0; i <= 3; i++) {
+      const value = maxHeight * i / 3;
+      line(plot, pos(value), 28, pos(value), plotHeight - 4, {stroke:"#d9dddc"});
+      const tick = svg("text", {x:pos(value), y:20, "text-anchor":i === 0 ? "start" : i === 3 ? "end" : "middle"});
+      tick.textContent = i ? fixed(value) : "0";
+      plot.append(tick);
+    }
+    const groups = [];
+    for (const [i, merge] of merges.entries()) {
+      const node = nodes.get(merge.id);
+      const {left,right,height} = node;
+      node.y = (left.y + right.y) / 2;
+      const ink = node.cluster ? paint(node.cluster) : "#5b6167";
+      const branch = svg("g", {
+        "data-merge-id":node.id, "data-height":height, "data-size":merge.size, stroke:ink
+      });
+      const title = svg("title", {});
+      title.textContent = (i + 1) + "단계 · " + merge.size + "문장 · 거리 " + fixed(height);
+      branch.append(title);
+      line(branch, pos(left.height), left.y, pos(height), left.y);
+      line(branch, pos(right.height), right.y, pos(height), right.y);
+      line(branch, pos(height), left.y, pos(height), right.y);
+      branch.append(svg("circle", {cx:pos(height),cy:node.y,r:2.8,fill:ink}));
+      plot.append(branch);
+      groups.push(branch);
+    }
+    const stage = html("label", "병합 단계", "tree-stage");
+    const slider = html("input");
+    slider.type = "range";
+    slider.min = 1;
+    slider.max = merges.length;
+    slider.value = 1;
+    slider.setAttribute("data-tree-step", "");
+    stage.append(slider);
+    const reading = html("output");
+    reading.setAttribute("data-tree-reading", "");
+    reading.setAttribute("aria-live", "polite");
+    const labelsFor = node => node.leaves.map(p => responseLabel(p.response_ids[0])).join(", ");
+    function select(step) {
+      slider.value = step;
+      const node = nodes.get(merges[step - 1].id);
+      groups.forEach((g, i) => g.toggleAttribute("data-active", i === step - 1));
+      slider.setAttribute("aria-valuetext", step + "단계, 평균 거리 " + fixed(node.height));
+      reading.textContent = step + " / " + merges.length + "단계 · 거리 " + fixed(node.height) +
+        " · " + node.size + "문장으로 병합 · [" + labelsFor(node.left) + "] + [" + labelsFor(node.right) + "]";
+    }
+    slider.addEventListener("input", () => select(Number(slider.value)));
+    groups.forEach((g, i) => g.addEventListener("click", () => select(i + 1)));
+    select(1);
+    const canvas = html("div", undefined, "tree-canvas");
+    canvas.append(labels, plot);
+    details.append(stage, reading, html("p", "가로축 · 평균 코사인 거리", "tree-axis"), canvas);
+
+    const kept = points.length - k;
+    if (kept > 0 && kept < merges.length) {
+      const lower = merges[kept - 1].height;
+      const upper = merges[kept].height;
+      const note = html("p", undefined, "tree-cut");
+      if (upper > lower) {
+        const cut = (lower + upper) / 2;
+        line(plot, pos(cut), 28, pos(cut), plotHeight - 4, {
+          "data-tree-cut":cut, stroke:"#404b50", "stroke-dasharray":"4 4", "pointer-events":"none"
+        });
+        note.textContent = "점선(거리 " + fixed(cut) + ")에서 자르면 " + kept + "회의 병합을 마친 " + k + "개 군집이 남습니다.";
+      } else {
+        note.textContent = "같은 거리에서 연속된 병합 중 " + kept + "단계에서 멈추면 " + k + "개 군집이 남습니다.";
+      }
+      details.append(note);
+    }
+    return details;
+  };
+})();
+
+// Display the PCA coordinates and cluster assignments calculated by the Python snippet.
+(() => {
+  const svgNamespace = "http://www.w3.org/2000/svg";
+  const colors = ["#21618c", "#a54b10", "#504ca1", "#865176", "#446529"];
+  const shapes = [
+    "M12 2a10 10 0 1 1 0 20 10 10 0 1 1 0-20",
+    "M12 1 23 12 12 23 1 12Z",
+    "M3 3h18v18H3Z",
+    "M12 1 23 21H1Z",
+    "M7 2h10l6 10-6 10H7L1 12Z"
+  ];
+  const percent = value => (100 * value).toFixed(1) + "%";
+
+  function responseLabel(id) {
+    const match = /^AX_S([0-9]{3})$/.exec(id);
+    return match ? "응답 " + Number(match[1]) + "번" : id;
+  }
+
+  function element(tag, className, text) {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text !== undefined) node.textContent = text;
+    return node;
+  }
+
+  function marker(groupIndex, medoid = false) {
+    const svg = document.createElementNS(svgNamespace, "svg");
+    svg.setAttribute("viewBox", "0 0 24 24");
+    svg.setAttribute("aria-hidden", "true");
+    svg.setAttribute("focusable", "false");
+    const shape = document.createElementNS(svgNamespace, "path");
+    shape.setAttribute("d", shapes[groupIndex % shapes.length]);
+    shape.setAttribute("fill", colors[groupIndex % colors.length]);
+    svg.append(shape);
+    if (medoid) {
+      const ring = document.createElementNS(svgNamespace, "circle");
+      ring.setAttribute("cx", "12");
+      ring.setAttribute("cy", "12");
+      ring.setAttribute("r", "4");
+      ring.setAttribute("fill", "none");
+      ring.setAttribute("stroke", "#fff");
+      ring.setAttribute("stroke-width", "2.2");
+      svg.append(ring);
+    }
+    return svg;
+  }
+
+  function mapScale(points) {
+    const xs = points.map(p => p.x);
+    const ys = points.map(p => p.y);
+    const xMin = Math.min(...xs), xMax = Math.max(...xs);
+    const yMin = Math.min(...ys), yMax = Math.max(...ys);
+    const span = Math.max(xMax - xMin, yMax - yMin) * 1.18 || 1;
+    const unit = 10 ** Math.floor(Math.log10(span / 4));
+    const step = [1, 2, 2.5, 5, 10].map(x => x * unit).reduce((a, b) =>
+      Math.abs(a - span / 4) <= Math.abs(b - span / 4) ? a : b);
+    return {x: (xMin + xMax - span) / 2, y: (yMin + yMax - span) / 2, span, step};
+  }
+
+  function drawTicks(plot, scale, axis) {
+    const min = scale[axis];
+    const lo = Math.ceil(min / scale.step);
+    const hi = Math.floor((min + scale.span) / scale.step);
+    for (let i = lo; i <= hi; i++) {
+      const tick = i * scale.step;
+      const line = element("span", "cv-grid cv-grid-" + axis + (i === 0 ? " cv-zero" : ""));
+      line.setAttribute("aria-hidden", "true");
+      line.style[axis === "x" ? "left" : "bottom"] = (100 * (tick - min) / scale.span) + "%";
+      line.append(element("span", "cv-tick", String(Number(tick.toPrecision(3)))));
+      plot.append(line);
+    }
+  }
+
+  window.renderClusterVisual = function renderClusterVisual(host, data) {
+    const {points, projection} = data;
+    const variance = projection.explained_variance_ratio;
+    if (!points.length || points.some(p => !Number.isFinite(p.x) || !Number.isFinite(p.y))) {
+      throw new Error("후기 문장의 PCA 좌표를 확인하세요.");
+    }
+    const groups = [...new Set(points.map(p => p.cluster))].sort();
+    const body = element("div", "cv-body");
+    const heading = element("h3", "cv-title", "후기 문장 분포");
+    const note = element("p", "cv-instruction", "점 하나는 서로 다른 후기 한 문장입니다. 점을 선택하면 원문과 같은 문장을 남긴 응답 번호가 나옵니다. 응답 번호는 설문 CSV의 식별자 끝에 붙은 숫자입니다.");
+    const legend = element("ul", "cv-legend");
+    legend.setAttribute("aria-label", "군집별 문장과 응답 수");
+    for (const [index, group] of groups.entries()) {
+      const members = points.filter(p => p.cluster === group);
+      const n = members.reduce((total, p) => total + p.n_responses, 0);
+      const item = element("li", "cv-key");
+      item.append(marker(index), element("b", "", group), element("span", "", members.length + "문장 · " + n + "건"));
+      legend.append(item);
+    }
+    const symbolKey = element("li", "cv-symbol-key", "가운데 흰 고리 = 대표 문장");
+    legend.append(symbolKey);
+
+    const layout = element("div", "cv-layout");
+    const figure = element("figure", "cv-figure");
+    const yName = element("div", "cv-axis-name", "세로축 · 주성분 2 (" + percent(variance[1]) + ")");
+    const plot = element("div", "cv-map");
+    plot.setAttribute("role", "group");
+    plot.setAttribute("aria-label", "후기 분포도. 점을 선택하거나 Tab 키로 이동하세요.");
+    const scale = mapScale(points);
+    drawTicks(plot, scale, "x");
+    drawTicks(plot, scale, "y");
+    const xName = element("div", "cv-axis-name cv-axis-x", "가로축 · 주성분 1 (" + percent(variance[0]) + ")");
+    const caption = element("figcaption", "cv-caption",
+      projection.dimensions + "차원 E5 벡터로 군집을 계산했습니다. 두 축이 설명하는 전체 변동은 " +
+      percent(variance[0] + variance[1]) + "로, 평면에서 서로 다른 군집의 점이 가까이 보일 수 있습니다.");
+    figure.append(yName, plot, xName, caption);
+
+    const detail = element("div", "cv-detail");
+    const label = element("label", "cv-label", "확인할 후기");
+    const select = element("select", "cv-review-select");
+    for (const point of points) {
+      const option = element("option", "", responseLabel(point.response_ids[0]) + " · " + point.cluster + (point.is_medoid ? " · 대표" : ""));
+      option.value = String(point.index);
+      select.append(option);
+    }
+    label.append(select);
+    const live = element("div", "cv-live");
+    live.setAttribute("aria-live", "polite");
+    live.setAttribute("aria-atomic", "true");
+    const meta = element("div", "cv-review-meta");
+    const text = element("blockquote", "cv-review-text");
+    const count = element("p", "cv-review-count");
+    const ids = element("div", "cv-response-ids");
+    live.append(meta, text, count, ids);
+    detail.append(label, live);
+
+    const pointButtons = new Map();
+    function selectPoint(point) {
+      const groupIndex = groups.indexOf(point.cluster);
+      select.value = String(point.index);
+      detail.dataset.selectedId = point.response_ids[0];
+      detail.style.setProperty("--cv-accent", colors[groupIndex % colors.length]);
+      for (const [index, button] of pointButtons) {
+        button.setAttribute("aria-pressed", String(index === point.index));
+      }
+      meta.replaceChildren(marker(groupIndex, point.is_medoid), element("b", "", point.cluster + (point.is_medoid ? " · 대표 문장" : " · 후기 문장")));
+      text.textContent = point.text;
+      count.textContent = "같은 문장을 남긴 응답 " + point.n_responses + "건";
+      ids.replaceChildren(...point.response_ids.map(id => element("span", "", responseLabel(id))));
+    }
+
+    for (const point of points) {
+      const button = element("button", "cv-point");
+      button.type = "button";
+      button.dataset.index = String(point.index);
+      button.dataset.cluster = point.cluster;
+      button.dataset.medoid = String(point.is_medoid);
+      const description = responseLabel(point.response_ids[0]) + " · " + point.cluster + (point.is_medoid ? " 대표 문장" : "") + " · " + point.n_responses + "건 · " + point.text;
+      button.title = description;
+      button.setAttribute("aria-label", description);
+      // Keep the centers of nearby points independently clickable at narrow widths.
+      const nearest = Math.min(...points.filter(p => p !== point).map(p =>
+        Math.max(Math.abs(p.x - point.x), Math.abs(p.y - point.y))));
+      button.style.setProperty("--cv-point-space", (150 * nearest / scale.span) + "%");
+      button.style.left = (100 * (point.x - scale.x) / scale.span) + "%";
+      button.style.bottom = (100 * (point.y - scale.y) / scale.span) + "%";
+      button.append(marker(groups.indexOf(point.cluster), point.is_medoid));
+      button.addEventListener("click", () => selectPoint(point));
+      pointButtons.set(point.index, button);
+      plot.append(button);
+    }
+    select.addEventListener("change", () => selectPoint(points.find(p => String(p.index) === select.value)));
+    selectPoint(points.find(p => p.is_medoid) || points[0]);
+    layout.append(figure, detail);
+    body.append(heading, note, legend, layout, window.makeClusterTree(data, responseLabel));
+    host.replaceChildren(body);
+  };
+})();
+
+// Execute the displayed clustering snippet against the two downloadable inputs.
+(() => {
+  const button = document.getElementById("run-python-cluster");
+  const status = document.getElementById("cluster-run-status");
+  const output = document.getElementById("cluster-run-output");
+  const log = document.getElementById("cluster-run-log");
+  const csvDownload = document.getElementById("cluster-run-download");
+  const svgDownload = document.getElementById("cluster-svg-download");
+  const visual = document.getElementById("cluster-visual");
+  const visualStatus = document.getElementById("cluster-visual-status");
+  const runtimeBase = new URL(button.dataset.runtimeUrl || "12_Pyodide/", document.baseURI).href;
+  let runtime;
+
+  function displayVisual(data, mode) {
+    window.renderClusterVisual(visual, data);
+    visual.dataset.source = mode;
+    visual.hidden = false;
+    visualStatus.textContent = mode === "live" ? "방금 실행한 결과" : "사전 계산 결과";
+    visualStatus.hidden = false;
+  }
+
+  function clearVisual() {
+    visual.replaceChildren();
+    visual.hidden = true;
+    delete visual.dataset.source;
+    visualStatus.hidden = true;
+    visualStatus.textContent = "";
+    for (const link of [csvDownload, svgDownload]) {
+      if (link.hasAttribute("href")) URL.revokeObjectURL(link.href);
+      link.removeAttribute("href");
+      link.hidden = true;
+    }
+  }
+
+  function makeDownload(link, bytes, type) {
+    link.href = URL.createObjectURL(new Blob([bytes], { type }));
+    link.hidden = false;
+  }
+
+  displayVisual(JSON.parse(document.getElementById("cluster-preview-data").textContent), "preview");
+
+  async function initializePython() {
+    if (typeof window.loadPyodide !== "function") {
+      await new Promise((resolve, reject) => {
+        const script = document.createElement("script");
+        script.src = runtimeBase + "pyodide.js";
+        script.onload = resolve;
+        script.onerror = () => {
+          script.remove();
+          reject(new Error("Python 실행 환경을 내려받을 수 없습니다."));
+        };
+        document.head.append(script);
+      });
+    }
+    return window.loadPyodide({ indexURL: runtimeBase });
+  }
+
+  async function readInput(selector) {
+    const url = document.querySelector(selector).href;
+    const filename = decodeURIComponent(new URL(url).pathname.split("/").pop());
+    const response = await fetch(url, { mode: "same-origin" });
+    if (!response.ok) throw new Error(filename + " 읽기 실패 (HTTP " + response.status + ")");
+    return { filename, bytes: new Uint8Array(await response.arrayBuffer()) };
+  }
+
+  button.addEventListener("click", async () => {
+    if (location.protocol === "file:") {
+      status.textContent = "로컬 HTML에서는 아래의 Python 코드와 입력 파일 두 개를 같은 폴더에 저장해 실행하세요. 공개 강의 페이지에서는 바로 실행할 수 있습니다.";
+      return;
+    }
+    button.disabled = true;
+    clearVisual();
+    log.hidden = true;
+    log.open = false;
+    output.textContent = "";
+    try {
+      if (!runtime) {
+        status.textContent = "브라우저용 Python 환경을 내려받는 중…";
+        runtime = await initializePython();
+      }
+      status.textContent = "반응설문과 문장 임베딩을 읽는 중…";
+      const inputs = await Promise.all([readInput("[data-survey-input]"), readInput("[data-embedding-input]")]);
+      for (const { filename, bytes } of inputs) runtime.FS.writeFile(filename, bytes);
+      status.textContent = "Python으로 군집을 계산하는 중…";
+      const lines = [];
+      runtime.setStdout({ batched: line => lines.push(line) });
+      runtime.setStderr({ batched: line => lines.push(line) });
+      const resultDirectory = "후기군집실습/";
+      const results = {csv: resultDirectory + "문장별_군집.csv", svg: resultDirectory + "군집도.svg",
+                       data: resultDirectory + "군집시각화.json"};
+      for (const path of Object.values(results)) {
+        if (runtime.FS.analyzePath(path).exists) runtime.FS.unlink(path);
+      }
+      const scope = runtime.runPython("dict(__name__='__main__')");
+      try {
+        await runtime.runPythonAsync(document.getElementById("cluster-python").textContent, { globals: scope });
+      } finally {
+        scope.destroy();
+        output.textContent = lines.join("\n");
+      }
+      const csv = runtime.FS.readFile(results.csv);
+      const svg = runtime.FS.readFile(results.svg);
+      const data = JSON.parse(runtime.FS.readFile(results.data, { encoding: "utf8" }));
+      displayVisual(data, "live");
+      makeDownload(csvDownload, csv, "text/csv;charset=utf-8");
+      makeDownload(svgDownload, svg, "image/svg+xml;charset=utf-8");
+      log.hidden = false;
+      status.textContent = "계산 완료. 점을 선택해 원문과 군집을 확인하세요.";
+    } catch (error) {
+      output.textContent += (output.textContent ? "\n" : "") + String(error);
+      clearVisual();
+      log.hidden = false;
+      log.open = true;
+      status.textContent = "실행을 마치지 못했습니다. 다시 누르거나 아래의 코드와 입력 파일로 로컬 Python에서 실행하세요.";
+    } finally {
+      button.disabled = false;
+    }
+  });
+})();
+</script></body></html>

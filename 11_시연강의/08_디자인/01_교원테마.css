@@ -1,0 +1,59 @@
+/* Kyowon website reference: Noto Sans KR, orange #FF7200, black and white.
+   Course adaptation; not an official corporate design-system distribution. */
+@font-face {
+  font-family: 'Noto Sans KR';
+  src: url('02_NotoSansKR.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+:root {
+  --kyowon-orange: #ff7200;
+  --kyowon-black: #1a1818;
+  --kyowon-ink: #24211f;
+  --kyowon-muted: #625c56;
+  --kyowon-border: #dedbd6;
+  --kyowon-paper: #ffffff;
+  --kyowon-soft: #f7f7f5;
+  --kyowon-orange-soft: #fff3e8;
+  --kyowon-link: #934000;
+  --font-family-body: 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif;
+  --font-family-heading: 'Noto Sans KR', 'Malgun Gothic', 'Segoe UI', sans-serif;
+  --font-family-code: Consolas, 'Cascadia Code', ui-monospace, monospace;
+  --color-background-body: #ffffff;
+  --color-background-surface: #ffffff;
+  --color-background-card: #ffffff;
+  --color-background-popover: #ffffff;
+  --color-background-muted: #f7f7f5;
+  --color-text-primary: #24211f;
+  --color-text-secondary: #625c56;
+  --color-text-tertiary: #625c56;
+  --color-text-accent: #934000;
+  --color-accent: #ff7200;
+  --color-accent-muted: #fff3e8;
+  --color-on-accent: #1a1818;
+  --color-border: #dedbd6;
+  --color-border-emphasized: #8f857c;
+  --color-focus: #934000;
+  color-scheme: light;
+}
+/* Legacy HTML uses the same semantic aliases as the built Astryx theme. */
+[data-astryx-theme='kyowon-hrd'] {
+  --kyowon-orange: var(--color-accent);
+  --kyowon-black: var(--color-on-accent);
+  --kyowon-ink: var(--color-text-primary);
+  --kyowon-muted: var(--color-text-secondary);
+  --kyowon-border: var(--color-border);
+  --kyowon-paper: var(--color-background-body);
+  --kyowon-soft: var(--color-background-muted);
+  --kyowon-orange-soft: var(--color-accent-muted);
+  --kyowon-link: var(--color-text-accent);
+}
+html, body { background: var(--kyowon-paper); color: var(--kyowon-ink); }
+body, button, input, select, textarea { font-family: var(--font-family-body); }
+h1, h2, h3, h4, h5, h6 { font-family: var(--font-family-heading); }
+button, input, select, textarea { font-size: inherit; }
+.astryx-button:disabled { opacity: .45; cursor: default; }
+.astryx-button[hidden], [data-astryx-engine][hidden] { display: none !important; }
+:focus-visible { outline: 2px solid var(--kyowon-link); outline-offset: 3px; }
+@media print { html, body { background: #fff !important; color: #000; } }

@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>월간 보고를 수업 자료로 만드는 법</title>
+<style>
+:root{color-scheme:light;--ink:#1f292d;--muted:#526068;--fog:#f4f6f5;--line:#dbe1df;--accent:#a33d12;--active:#f5e6dd;--paper:#fff}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:17px/1.65 'Noto Sans KR','Malgun Gothic','Apple SD Gothic Neo',sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+main,nav{width:min(100% - 36px,960px);margin:auto}
+h1,h2,h3{line-height:1.28;letter-spacing:-.025em}h1{font-size:clamp(2rem,5.5vw,3.25rem);margin:8px 0 16px}h2{font-size:clamp(1.55rem,4vw,2.15rem);margin:0 0 12px}h3{font-size:1.12rem;margin:0 0 8px}
+p{margin:0 0 12px}a{color:var(--accent);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}
+header{padding:46px 0 24px}.kicker{font-size:.87rem;font-weight:700;color:var(--accent)}
+nav{display:flex;gap:6px 22px;flex-wrap:wrap;padding:14px 0;border-block:1px solid var(--line);font-weight:700}
+nav a{padding:5px 0}section{padding:33px 0;border-bottom:1px solid var(--line);scroll-margin-top:16px}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;margin:24px 0 16px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.metrics div{padding:12px;background:var(--fog);min-width:0}.metrics dt{font-size:.88rem;color:var(--muted)}.metrics dd{margin:0;font-size:clamp(1.1rem,4.1vw,1.8rem);font-weight:750}
+.layout{display:grid;grid-template-columns:minmax(0,1.13fr) minmax(0,1fr);gap:16px;align-items:start}
+.card,.scene{padding:18px;border:1px solid var(--line);border-radius:12px;min-width:0}
+.card{background:var(--fog)}.scene{background:#20383b;color:white;min-height:220px;display:grid;grid-template-rows:1fr auto}
+.scene h3{font-size:clamp(1.35rem,4vw,2rem);margin:.5rem 0}.scene p{margin:0}.scene .caption{border-top:1px solid #6b8383;margin-top:12px;padding-top:12px;color:#eef8f7}.scene-list{display:flex;flex-wrap:wrap;gap:6px;margin:9px 0 12px}
+.evidence{margin:12px 0}.evidence img{max-width:min(100%,350px);height:auto;display:block;background:white;border:1px solid var(--line);border-radius:6px}.scene-visual{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.scene-visual span{background:#fff;color:#1f292d;font-size:.94rem;border-radius:6px;padding:4px 8px}.scene-visual span:last-child{background:#ffd2ad;font-weight:750}.scene.active{animation:appear .22s ease-out}@keyframes appear{from{opacity:.55;transform:translateY(3px)}to{opacity:1;transform:none}}
+table{border-collapse:collapse;width:100%;font-size:.9rem}th,td{border-bottom:1px solid var(--line);text-align:left;vertical-align:top;padding:8px 3px}th:last-child,td:last-child{padding-left:8px}
+.note,.status,.caption{font-size:.88rem}.note,.status{color:var(--muted)}.status{min-height:1.3em;margin:3px 0}
+.actions{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px;margin:10px 0}
+button{background:white;border:1px solid #acb8b3;border-radius:7px;padding:8px 11px;color:var(--ink);font:inherit;line-height:1.35;cursor:pointer}button:hover,button[aria-pressed=true]{background:var(--active);border-color:#a6684f}
+button.primary{background:#8e3615;color:white;border-color:#8e3615}button.primary:hover{background:#713017}
+button:focus-visible,a:focus-visible{outline:3px solid #1b716e;outline-offset:3px}pre{margin:8px 0 10px;background:var(--fog);border:1px solid var(--line);padding:12px;border-radius:7px;white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.6 Consolas,monospace}summary{cursor:pointer;font-weight:700}ol{margin:0 0 12px;padding-left:1.4em}
+footer{padding:20px 0 40px;font-size:.88rem}
+@media(max-width:620px){header{padding-top:25px}.layout{grid-template-columns:1fr}.metrics div{padding:8px}.metrics dt{font-size:.79rem}}
+@media(prefers-reduced-motion:reduce){.scene.active{animation:none}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<p class="kicker">개발 · 교육자료 제작</p>
+<h1>월간 보고를 수업 자료로 만드는 법</h1>
+<p>7월 처리 건수 18건을 원본에서 찾고, 가려진 반품 건수는 보류합니다. 같은 연습을 이미지, 영상, 오디오, 활동지에 담아 봅니다.</p>
+<dl class="metrics">
+<div><dt>월간 보고</dt><dd>20건</dd></div>
+<div><dt>전체 작업</dt><dd>44시간</dd></div>
+<div><dt>자료 취합</dt><dd>24시간</dd></div>
+</dl>
+<p class="note">실습용 업무기록입니다. 아래 18건은 수치 대조에 쓰는 7월 처리 실적으로, 월간 보고서 수와 집계 대상이 다릅니다.</p>
+</header>
+<nav aria-label="제작 시연 순서" style="width:100%">
+<a href="#image">이미지</a><a href="#video">영상</a><a href="#notebooklm">NotebookLM</a><a href="#speech">음성 생성·전사</a>
+</nav>
+
+<section id="image">
+<h2>이미지 안내서에는 확인 순서를 담습니다</h2>
+<div class="layout">
+<div class="card">
+<h3>7월 보고 전 점검</h3>
+<table><thead><tr><th>볼 곳</th><th>표에 남길 내용</th></tr></thead><tbody>
+<tr><td>7월 행의 기간</td><td>월말 승인본 18건, 중간회의 16건은 중간 누계로 제외</td></tr>
+<tr><td>수치와 단위</td><td>18건 · 승인집계 PDF 1쪽 7월 행</td></tr>
+<tr><td>가려진 숫자</td><td>반품 건수의 값은 빈칸 · 상태 ‘보류’</td></tr>
+</tbody></table>
+<figure class="evidence"><img loading="lazy" src="../07_혼합문서시연/04_반품접수.png" alt="반품 접수 화면에서 수치 칸 일부가 가려져 있습니다."><figcaption class="note">반품 접수 원본 · Count 칸</figcaption></figure>
+<p>반품 건수의 숫자가 보이지 않습니다. 표에 어떻게 남길까요?</p>
+<div class="actions"><button type="button" data-answer="zero">0건 입력</button><button type="button" data-answer="hold">빈칸으로 두고 보류 표시</button></div>
+<p id="exercise-result" class="status" aria-live="polite"></p>
+</div>
+<div>
+<p><strong>AI에 맡길 일.</strong> 기간 확인, 수치 대조, 빈칸 보류를 각각 보여 주는 세 컷의 배경을 만듭니다.</p>
+<p><strong>교육 담당자가 할 일.</strong> 원본에서 숫자·단위·위치를 읽고, 아래 지시문으로 얻은 그림 위에 직접 입력합니다.</p>
+<div class="actions"><a href="../07_혼합문서시연/01_승인집계.pdf">승인집계 PDF</a><a href="../07_혼합문서시연/04_반품접수.png">반품 접수 이미지</a><a href="../04_완성자료/02_AX과제선정_학습활동.html">전체 HTML 활동지</a></div>
+</div>
+</div>
+<div class="actions"><button type="button" data-copy="image-prompt">이미지 제작 요청문 복사</button></div>
+<pre id="image-prompt">신임 팀장 교육에 쓸 16:9 안내서용 사진 세 컷을 만들어 주세요. ① 승인 PDF와 중간 회의 자료의 날짜를 나란히 대조하는 손, ② 원본 표의 수치 칸을 가리키고 옆 작업표에 옮겨 적는 손, ③ 숫자가 가려진 접수 이미지를 보고 작업표 빈칸 옆에 메모지를 붙이는 손입니다. 한국 사무실의 책상과 모니터를 자연광으로 촬영한 느낌으로 통일하세요. 각 컷 아래에 설명을 넣을 공간을 남겨 주세요. 실제 화면 수치·문구와 출처 위치는 편집 단계에서 원본을 확인해 넣겠습니다.</pre>
+</section>
+
+<section id="video">
+<h2>짧은 영상으로 판단하는 순간을 보여 줍니다</h2>
+<p>화면과 자막을 먼저 확인합니다. 각 장면은 손이 움직이는 곳과 강사가 설명하는 곳이 일치해야 합니다.</p>
+<div id="scene" class="scene">
+<div><p id="scene-time">00:00–00:10</p><h3 id="scene-title">한 달 작업시간 44시간</h3><p id="scene-detail">월간 보고서 20건의 업무시간</p><div id="scene-visual" class="scene-visual"><span>초안 12시간</span><span>검토 8시간</span><span>자료 취합 24시간</span></div></div>
+<p id="scene-caption" class="caption">운영지원팀은 매달 보고서 스무 건을 만드는 데 마흔네 시간을 씁니다. 그중 스물네 시간은 여러 부서의 자료를 모으는 데 들어갑니다.</p>
+</div>
+<div class="scene-list" aria-label="장면 선택">
+<button type="button" data-scene="0" aria-pressed="true">00:00 업무기록</button>
+<button type="button" data-scene="1" aria-pressed="false">00:10 승인본 대조</button>
+<button type="button" data-scene="2" aria-pressed="false">00:23 반품 건수 보류</button>
+</div>
+<div class="actions">
+<button id="play" type="button" class="primary">장면 재생</button>
+<button id="speak" type="button">현재 장면 한국어로 듣기</button>
+<a href="02_월간보고_낭독대본.txt" download>낭독 대본 내려받기</a>
+</div>
+<p id="motion-status" class="status" role="status"></p>
+<p class="note">35초 영상의 장면·자막을 확인하는 미리보기입니다. 음성 버튼은 기기에 설치된 한국어 음성을 사용합니다.</p>
+<details>
+<summary>장면표와 영상 제작 요청문</summary>
+<table><thead><tr><th>시간</th><th>화면에서 보여 줄 일</th><th>검토할 내용</th></tr></thead><tbody>
+<tr><td>0–10초</td><td>보고 20건, 전체 44시간, 취합 24시간을 차례로 표시</td><td>취합 시간이 전체에 포함됨</td></tr>
+<tr><td>10–23초</td><td>16건의 집계 기간을 먼저 짚고 승인본 18건과 원본 위치를 표에 기록</td><td>수치와 PDF 1쪽의 7월 행 연결</td></tr>
+<tr><td>23–35초</td><td>가려진 반품 칸을 확대하고 작업표의 상태에 ‘보류’ 표시</td><td>반품 수치 칸은 빈칸</td></tr>
+</tbody></table>
+<div class="actions"><button type="button" data-copy="motion-prompt">영상 제작 요청문 복사</button></div>
+<pre id="motion-prompt">script-to-motion으로 첨부한 낭독 대본과 장면표를 35초 분량의 교육 영상 프로젝트로 구성해 주세요. 이미지 안내서, 승인집계 PDF와 반품 접수 이미지를 화면 근거로 사용합니다. 먼저 대본과 장면표를 확정한 다음, 브라우저에서 장면을 재생할 타임라인을 작성하고 수치·출처·내레이션 전환 시점을 확인합니다. ‘보류’가 들릴 때 화면의 반품 수치 칸은 비워 두고 상태 칸을 강조합니다. 나레이션이 준비되면 각 장면 길이를 녹음에 맞추고 자막 잘림을 확인합니다. 편집할 소스와 검토 화면을 남기고 필요하면 MP4로 렌더링합니다.</pre>
+<p class="note">원본 제작 환경은 macOS·Linux 기반입니다. 위 미리보기는 이 과제의 장면을 브라우저에서 재생하도록 작성했습니다.</p>
+</details>
+</section>
+
+<section id="notebooklm">
+<h2>NotebookLM으로 듣고, 활동지에 답을 씁니다</h2>
+<div class="layout">
+<div>
+<ol>
+<li>NotebookLM 노트북에 <a href="06_오디오오버뷰_소스.txt" download>수업 원문 TXT</a>와 <a href="../07_혼합문서시연/01_승인집계.pdf">승인집계 PDF</a>를 첨부합니다.</li>
+<li>스튜디오의 ‘AI 오디오 오버뷰’에서 ‘요약’ 형식과 한국어를 선택하고 생성합니다.</li>
+<li>18건을 선택한 이유와 반품을 보류하는 조건을 들은 뒤 원문을 열어 확인합니다.</li>
+</ol>
+<p>오디오를 내려받아 활동지 앞에 넣을 수 있습니다. 답을 작성하고 근거를 확인하는 활동은 계속 HTML에서 진행합니다.</p>
+</div>
+<div class="card">
+<h3>생성 초점</h3>
+<div class="actions"><button type="button" data-copy="notebook-prompt">NotebookLM 요청문 복사</button></div>
+<pre id="notebook-prompt">월간 보고를 처음 검토하는 팀장에게 한국어로 설명해 주세요. 중간회의 16건과 승인본 18건 중 무엇을 쓰고 출처는 어디에 남기는지 이야기한 뒤, 원본에서 가려진 반품 건수를 어떻게 처리할지 질문하고 잠깐 멈춰 주세요. 교육 전 업무시간 수치는 비교 기준으로 소개해 주세요.</pre>
+</div>
+</div>
+<p class="note">NotebookLM 로그인과 생성 권한이 있을 때 수행합니다. 시연에서는 제출한 수업 원문과 공식 도움말을 먼저 열어 볼 수 있습니다.</p>
+</section>
+
+<section id="speech">
+<h2>같은 대본으로 낭독과 전사를 확인합니다</h2>
+<p>macOS 한국어 시스템 음성으로 만든 낭독 예시입니다. “원본과 기준일을 먼저 확인하세요. 숫자가 비어 있다면 영으로 채우지 말고 보류로 표시합니다.”</p>
+<audio controls preload="metadata" src="07_한국어_음성예시.mp3" aria-label="한국어 시스템 음성 낭독 예시"></audio>
+<p><a href="07_한국어_음성예시.mp3" download>음성 예시 내려받기</a> · <a href="https://github.com/QwenLM/Qwen3-TTS" target="_blank" rel="noopener">한국어 지원 오픈소스 합성 예시 Qwen3-TTS</a></p>
+<div class="layout">
+<div class="card">
+<h3>OpenAI API</h3>
+<p><strong>음성 생성(TTS).</strong> 대본을 읽은 MP3를 만듭니다. <strong>전사(STT).</strong> 해당 MP3 또는 녹음 파일을 올려 읽어 낸 문장을 TXT로 저장합니다.</p>
+<div class="actions"><a href="04_OpenAI_음성변환.py" download>실행 스크립트 내려받기</a></div>
+<p>스크립트와 대본을 같은 폴더에 두고 터미널에서 실행합니다. API 키는 터미널의 <code>OPENAI_API_KEY</code>에 설정해 둡니다.</p>
+<pre id="api-commands">python -m pip install -U openai
+python "04_OpenAI_음성변환.py" tts "02_월간보고_낭독대본.txt" "내_월간보고.mp3"
+python "04_OpenAI_음성변환.py" stt "내_월간보고.mp3" "내_전사.txt"</pre>
+<div class="actions"><button type="button" data-copy="api-commands">API 실행 명령 복사</button></div>
+<p class="note">서버에 파일을 전송하고 API 사용료가 발생하는 명령입니다. 배포할 때에는 오디오에 ‘AI 합성 음성’이라고 표시합니다. 현재 TTS 예제 모델은 2027년 1월 6일 종료 예정입니다. 이후에는 <a href="https://developers.openai.com/api/docs/guides/realtime-conversations">Realtime 음성 안내</a>를 확인하세요.</p>
+</div>
+<div class="card">
+<h3>내 컴퓨터에서 실행</h3>
+<p>Windows PowerShell에서 설치된 한국어 음성을 선택해 16kHz WAV를 만드는 스크립트입니다. 대본과 스크립트를 같은 폴더에 둡니다.</p>
+<div class="actions"><a href="03_로컬음성_생성.ps1" download>Windows 음성 스크립트</a></div>
+<pre id="local-command">.\03_로컬음성_생성.ps1 -ScriptFile .\02_월간보고_낭독대본.txt -OutputFile .\내_월간보고.wav</pre>
+<div class="actions"><button type="button" data-copy="local-command">로컬 실행 명령 복사</button></div>
+<p>오픈소스 전사 예시로는 <a href="https://github.com/ggml-org/whisper.cpp">whisper.cpp</a>가 있습니다. Windows 실행 파일과 다국어 모델을 준비한 뒤 실행합니다.</p>
+<pre>.\whisper-cli.exe -m .\models\ggml-base.bin -l ko -f .\내_월간보고.wav</pre>
+</div>
+</div>
+<p style="margin-top:14px"><strong>결과 비교.</strong> 전사문에 20건·44시간·24시간과 18건·보류가 정확히 들어갔는지 대본과 대조합니다.</p>
+</section>
+<footer>
+<p>공식 안내 · <a href="https://help.openai.com/ko-kr/articles/11084440-images-in-chatgpt">ChatGPT 이미지</a> · <a href="https://github.com/kstost/script-to-motion">script-to-motion</a> · <a href="https://support.google.com/gemininotebook/answer/16212820?hl=ko">NotebookLM 오디오 오버뷰</a> · <a href="https://developers.openai.com/api/docs/guides/text-to-speech">OpenAI TTS</a> · <a href="https://developers.openai.com/api/docs/guides/speech-to-text">OpenAI STT</a> · <a href="https://learn.microsoft.com/ko-kr/dotnet/api/system.speech.synthesis.speechsynthesizer.getinstalledvoices?view=netframework-4.8">Windows 음성</a></p>
+</footer>
+</main>
+<script>
+"use strict";
+const scenes = [
+  {start:0,end:10,title:"한 달 작업시간 44시간",detail:"월간 보고서 20건의 업무시간",visual:["초안 12시간","검토 8시간","자료 취합 24시간"],caption:"운영지원팀은 매달 보고서 스무 건을 만드는 데 마흔네 시간을 씁니다. 그중 스물네 시간은 여러 부서의 자료를 모으는 데 들어갑니다."},
+  {start:10,end:23,title:"7월 처리 실적 18건",detail:"월말 승인집계 PDF 1쪽 7월 행",visual:["7월 1~20일 · 16건","7월 월말 승인 · 18건"],caption:"칠월 처리 건수를 넣어 볼까요? 월말 승인본은 열여덟 건이고, 중간 회의 자료에는 열여섯 건이 나옵니다. 월간 보고에는 승인본의 열여덟 건을 쓰고, 어디에서 찾았는지 옆 칸에 적습니다."},
+  {start:23,end:35,title:"반품 건수는 보류",detail:"자료 담당자에게 원본 확인",visual:["반품 건수: 빈칸","상태: 보류"],caption:"반품 건수는 원본 이미지에서 숫자 부분이 가려져 있습니다. 값은 비워 두고, 상태에 보류라고 적습니다. 실습을 마치기 전에 같은 원본을 한 번 더 열어 수치와 출처를 확인하세요."}
+];
+const byId = id => document.getElementById(id);
+const sceneButtons = [...document.querySelectorAll("[data-scene]")];
+const play = byId("play"), motionStatus = byId("motion-status");
+let index = 0, timer = 0;
+const clock = seconds => "00:" + String(seconds).padStart(2, "0");
+
+function showScene(next) {
+  index = next;
+  const scene = scenes[index];
+  byId("scene-time").textContent = clock(scene.start) + "–" + clock(scene.end);
+  byId("scene-title").textContent = scene.title;
+  byId("scene-detail").textContent = scene.detail;
+  byId("scene-caption").textContent = scene.caption;
+  byId("scene-visual").replaceChildren(...scene.visual.map(text => {
+    const label = document.createElement("span");
+    label.textContent = text;
+    return label;
+  }));
+  for (const [i, button] of sceneButtons.entries()) button.setAttribute("aria-pressed", String(i === index));
+  const frame = byId("scene");
+  frame.classList.remove("active");
+  requestAnimationFrame(() => frame.classList.add("active"));
+}
+
+function stopPlayback() {
+  clearTimeout(timer);
+  timer = 0;
+  play.textContent = "장면 재생";
+}
+
+function replay(next) {
+  showScene(next);
+  const scene = scenes[index];
+  timer = setTimeout(() => {
+    if (index + 1 < scenes.length) replay(index + 1);
+    else {
+      stopPlayback();
+      motionStatus.textContent = "마지막 장면까지 재생했습니다.";
+    }
+  }, (scene.end - scene.start) * 1000);
+}
+
+play.addEventListener("click", () => {
+  if (timer) {
+    stopPlayback();
+    return;
+  }
+  window.speechSynthesis?.cancel();
+  motionStatus.textContent = "";
+  play.textContent = "재생 멈춤";
+  replay(0);
+});
+
+for (const button of sceneButtons) button.addEventListener("click", () => {
+  stopPlayback();
+  window.speechSynthesis?.cancel();
+  motionStatus.textContent = "";
+  showScene(Number(button.dataset.scene));
+});
+
+byId("speak").addEventListener("click", () => {
+  stopPlayback();
+  const tts = window.speechSynthesis;
+  const voice = tts?.getVoices().find(candidate => candidate.localService && /^ko(?:-|_|$)/i.test(candidate.lang));
+  if (!voice) {
+    motionStatus.textContent = "사용할 수 있는 한국어 로컬 음성이 없습니다. 아래 자막과 낭독 대본을 읽을 수 있습니다.";
+    return;
+  }
+  tts.cancel();
+  const utterance = new SpeechSynthesisUtterance(scenes[index].caption);
+  utterance.voice = voice;
+  utterance.lang = voice.lang;
+  utterance.onend = () => { motionStatus.textContent = "낭독을 마쳤습니다."; };
+  utterance.onerror = event => {
+    if (event.error !== "interrupted" && event.error !== "canceled") {
+      motionStatus.textContent = "기기 음성을 재생할 수 없습니다. 화면 자막을 확인하세요.";
+    }
+  };
+  motionStatus.textContent = "기기에 설치된 음성으로 읽는 중입니다.";
+  tts.speak(utterance);
+});
+
+for (const button of document.querySelectorAll("[data-answer]")) button.addEventListener("click", () => {
+  byId("exercise-result").textContent = button.dataset.answer === "hold"
+    ? "가려진 숫자는 빈칸으로 두고 보류를 표시합니다. 반품 건수는 자료 담당자에게 확인합니다."
+    : "0건은 원본으로 확인한 값에만 씁니다. 숫자가 가려졌다면 값을 비우고 보류를 표시하세요.";
+});
+
+for (const button of document.querySelectorAll("[data-copy]")) button.addEventListener("click", async () => {
+  const source = byId(button.dataset.copy);
+  try {
+    await navigator.clipboard.writeText(source.textContent);
+    const label = button.textContent;
+    button.textContent = "복사 완료";
+    setTimeout(() => { button.textContent = label; }, 1600);
+  } catch {
+    const selection = window.getSelection();
+    const range = document.createRange();
+    range.selectNodeContents(source);
+    selection.removeAllRanges();
+    selection.addRange(range);
+    button.setAttribute("aria-label", "텍스트 선택 완료. Ctrl+C 또는 Command+C로 복사");
+  }
+});
+</script>
+</body>
+</html>

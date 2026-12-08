@@ -1,0 +1,6 @@
+/* The host remains in the React tree while preserving the surrounding layout. */
+.hrd-astryx-mount { display: contents; }
+.hrd-astryx-mount > [data-astryx-theme] { display: contents; }
+[data-astryx-engine] { font-family: var(--font-family-body, 'Noto Sans KR', sans-serif); }
+[data-astryx-engine][hidden] { display: none !important; }
+[data-astryx-engine]:disabled { opacity: .45; cursor: default; }

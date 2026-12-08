@@ -1,0 +1,17 @@
+﻿영역,측정시점,교육참석여부,계획값,관측값,결측여부
+behavior,FOLLOWUP,0,150,139,11
+behavior,FOLLOWUP,1,90,80,10
+behavior,POST1,0,150,141,9
+behavior,POST1,1,90,87,3
+behavior,PRE1,0,150,146,4
+behavior,PRE1,1,90,86,4
+behavior,PRE2,0,150,150,0
+behavior,PRE2,1,90,90,0
+productivity,FOLLOWUP,0,150,139,11
+productivity,FOLLOWUP,1,90,79,11
+productivity,POST1,0,150,144,6
+productivity,POST1,1,90,84,6
+productivity,PRE1,0,150,150,0
+productivity,PRE1,1,90,90,0
+productivity,PRE2,0,150,150,0
+productivity,PRE2,1,90,90,0

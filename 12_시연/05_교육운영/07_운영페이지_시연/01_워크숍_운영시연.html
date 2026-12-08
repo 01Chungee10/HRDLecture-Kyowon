@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="팀장 교육에서 공지 수정, 참가자 안내, 질문·투표와 운영 기록을 시연합니다.">
+  <title>팀장 워크숍 운영 시연</title>
+  <style>
+    :root{color-scheme:light;--ink:#222324;--muted:#525653;--line:#dcded8;--paper:#fff;--wash:#f7f7f2;--accent:#a84414;--tint:#f9e8dc;--focus:#1757a5}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--wash);color:var(--ink);font:1rem/1.6 "Noto Sans KR","Malgun Gothic",system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+    h1,h2,h3,p{margin:0}
+    h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.16;letter-spacing:-.05em}
+    h2{font-size:1.45rem;line-height:1.35;letter-spacing:-.032em}
+    h3{font-size:1.11rem;line-height:1.4;letter-spacing:-.025em}
+    p+p{margin-top:.5rem}
+    a{color:var(--accent);text-underline-offset:.17em}
+    a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+    button,.button{font:inherit;cursor:pointer;display:inline-block;min-height:2.7rem;padding:.45rem .84rem;border:1px solid #b5b8ae;border-radius:.4rem;background:var(--paper);color:var(--ink);font-weight:650;text-decoration:none;text-align:center}
+    button:hover,.button:hover{border-color:var(--accent)}
+    .primary{background:var(--accent);border-color:var(--accent);color:#fff}
+    .primary:hover{background:#89340d}
+    .skip{position:absolute;left:1rem;top:-5rem;background:#fff;padding:.5rem 1rem;z-index:5}
+    .skip:focus{top:.5rem}
+    .shell{width:min(1100px,100% - 2rem);margin-inline:auto}
+    header{border-top:.3rem solid var(--accent);padding:2.2rem 0 1.65rem;background:var(--paper)}
+    .eyebrow{font-weight:750;color:var(--accent);margin-bottom:.45rem}
+    .tagline{max-width:42rem;margin-top:.65rem;color:var(--muted)}
+    nav{background:var(--paper);border-block:1px solid var(--line);position:sticky;top:0;z-index:2}
+    nav .shell{display:flex;gap:.32rem 1.08rem;flex-wrap:wrap;padding-block:.6rem}
+    nav a{font-weight:700;text-decoration:none;color:var(--ink);padding:.25rem 0}
+    nav a:hover{text-decoration:underline;color:var(--accent)}
+    main{display:grid;gap:1.15rem;padding-block:1.35rem 2.1rem}
+    section[id]{scroll-margin-top:6.7rem}
+    .panel{padding:clamp(1rem,3vw,1.65rem);border:1px solid var(--line);background:var(--paper);border-radius:.66rem}
+    .notice{border-left:.32rem solid var(--accent)}
+    .notice p{margin-top:.52rem;white-space:pre-wrap}
+    .two{display:grid;grid-template-columns:1fr 1fr;gap:1.15rem}
+    .schedule{padding:0;list-style:none;margin:.5rem 0 0;display:grid}
+    .schedule li{display:grid;grid-template-columns:minmax(5rem,.35fr) 1fr;gap:.65rem;padding:.66rem 0;border-bottom:1px solid var(--line)}
+    .schedule li:last-child{border:0;padding-bottom:0}
+    .schedule .slot{font-weight:750;color:var(--accent)}
+    .resources{margin:.55rem 0 0;padding-left:1.12rem}
+    .resources li{padding:.24rem 0}
+    .hint,.status,.fine{color:var(--muted)}
+    .fine{font-size:.94rem}
+    .stack{display:grid;gap:.85rem}
+    .split{display:grid;grid-template-columns:1fr 1fr;gap:1.35rem;align-items:start}
+    .split>*{min-width:0}
+    .controls{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+    .operator{background:#fffdf9}
+    .operator .demo{border-left:.22rem solid var(--accent);background:var(--tint);padding:.85rem}
+    #prompt{margin:.58rem 0 0;white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}
+    .status:empty{display:none}
+    input,textarea{font:inherit}
+    textarea{width:100%;min-height:5.25rem;padding:.55rem .72rem;border:1px solid #8c9489;border-radius:.35rem;resize:vertical;color:var(--ink);background:var(--paper)}
+    label,legend{font-weight:650}
+    .field{display:grid;gap:.3rem}
+    fieldset{min-inline-size:0;border:0;margin:0;padding:0}
+    .options{display:grid;gap:.45rem;margin-top:.3rem}
+    .choice{display:flex;gap:.5rem;align-items:baseline;font-weight:500}
+    .choice input{margin:0;accent-color:var(--accent);flex-shrink:0}
+    .questions{margin:0;padding-left:1.25rem}
+    .questions li+li{margin-top:.45rem}
+    .board{margin-top:.85rem;padding-top:.85rem;border-top:1px solid var(--line)}
+    .board ol:not(:empty)+p{display:none}
+    footer{padding-bottom:1.75rem}
+    [hidden]{display:none!important}
+    @media(max-width:740px){.two,.split{grid-template-columns:1fr}.shell{width:min(100% - 1.3rem,1100px)}header{padding-block:1.55rem 1.35rem}nav .shell{gap:.1rem .85rem}.board{margin-top:0}}
+    @media print{header{padding-top:0}nav,#operator,.controls,.form-only,footer{display:none}.panel{break-inside:avoid}.shell{width:auto}body,header{background:#fff}}
+  </style>
+</head>
+<body>
+<a class="skip" href="#notice">워크숍 공지로 이동</a>
+<header>
+  <div class="shell">
+    <p class="eyebrow">2027년 팀장 교육 · 2차시</p>
+    <h1>팀장 워크숍 운영 시연</h1>
+    <p class="tagline">월간 보고 자료에서 승인된 값과 보류할 값을 가려냅니다. 참가자는 공지와 활동지를 보고 실습한 뒤, 궁금한 점을 남깁니다.</p>
+  </div>
+</header>
+<nav aria-label="워크숍 안내">
+  <div class="shell">
+    <a href="#notice">공지</a>
+    <a href="#schedule">일정</a>
+    <a href="#preparation">준비 자료</a>
+    <a href="#participation">질문·투표</a>
+    <a id="operator-link" href="#operator">운영자 시연</a>
+  </div>
+</nav>
+<main class="shell">
+  <section id="notice" class="panel notice" aria-labelledby="notice-title">
+    <h2 id="notice-title">참가자 공지</h2>
+    <p id="notice-text" aria-live="polite">2차시에는 월간 보고 자료를 확인합니다. 활동지를 준비해 주세요.</p>
+  </section>
+  <div class="two">
+    <section id="schedule" class="panel" aria-labelledby="schedule-title">
+      <h2 id="schedule-title">30분 진행 순서</h2>
+      <ol class="schedule">
+        <li><span class="slot">0~5분</span><div><strong>자료 열기</strong><p>원본과 AI 취합표에서 같은 항목을 찾습니다.</p></div></li>
+        <li><span class="slot">5~20분</span><div><strong>조별 대조</strong><p>집계 기준·단위·승인 여부를 확인하고 보류할 값을 표시합니다.</p></div></li>
+        <li><span class="slot">20~30분</span><div><strong>판단 비교</strong><p>어떤 근거로 값을 확정하거나 보류했는지 나눕니다.</p></div></li>
+      </ol>
+    </section>
+    <section id="preparation" class="panel" aria-labelledby="preparation-title">
+      <h2 id="preparation-title">준비 자료</h2>
+      <ul class="resources">
+        <li><a href="../../02_교육요구분석/06_요구분석실습/08_원본대조_참가자활동지.html" target="_blank" rel="noopener">원본 대조 활동지 열기</a><p class="fine">월말 승인값과 보류할 값을 가려내는 실습입니다.</p></li>
+        <li><a href="../02_준비자료/01_운영안내_초안.md" target="_blank" rel="noopener">운영안내 초안 열기</a><p class="fine">4차시 전체 일정과 활동을 확인할 수 있습니다.</p></li>
+      </ul>
+      <p class="fine">원본 대조에는 제공된 실습용 데이터를 사용합니다.</p>
+    </section>
+  </div>
+  <section id="participation" class="panel stack" aria-labelledby="participation-title">
+    <h2 id="participation-title">질문·투표</h2>
+    <p class="hint">이 탭의 시연 기록입니다. 여러 기기로 질문을 주고받을 때는 <a href="../04_완성자료/01_교육운영페이지.html#interaction" target="_blank" rel="noopener">실시간 운영 화면</a>을 엽니다.</p>
+    <div class="split">
+      <form id="question-form" class="stack">
+        <div class="field"><label for="question">운영자에게 남길 질문</label><textarea id="question" maxlength="240" required placeholder="승인된 실적표를 열 수 없으면 어떻게 하나요?"></textarea></div>
+        <div class="controls"><button type="submit" class="primary">질문 남기기</button><button id="sample-question" type="button">예시 질문 넣기</button></div>
+      </form>
+      <form id="poll-form" class="stack">
+        <fieldset>
+          <legend>승인 여부가 확인되지 않은 값은 어떻게 할까요?</legend>
+          <div class="options">
+            <label class="choice"><input type="radio" name="vote" value="0" required>그대로 합계에 넣는다</label>
+            <label class="choice"><input type="radio" name="vote" value="1">근거를 확인할 때까지 보류한다</label>
+            <label class="choice"><input type="radio" name="vote" value="2">지난달 값을 대신 넣는다</label>
+          </div>
+        </fieldset>
+        <div class="controls"><button type="submit">응답 반영</button></div>
+        <p id="poll-status" class="status" role="status"></p>
+      </form>
+    </div>
+    <div class="board">
+      <h3>등록한 질문</h3>
+      <ol id="questions" class="questions" aria-live="polite"></ol>
+      <p class="fine">아직 등록한 질문이 없습니다.</p>
+    </div>
+    <div class="field form-only"><label for="reflection">다음 보고 때 먼저 확인할 조건</label><textarea id="reflection" maxlength="280" placeholder="어느 파일의 어느 값을 누구와 확인할지 한 문장으로 적어 보세요."></textarea></div>
+    <div class="controls"><button type="button" id="export">운영 시연 기록 내려받기</button><p id="participant-status" class="status" role="status"></p></div>
+  </section>
+  <section id="operator" class="panel operator stack" aria-labelledby="operator-title">
+    <h2 id="operator-title">운영자 시연</h2>
+    <p>운영안내 초안을 AI에 주고 공지 수정을 요청합니다. 운영자가 활동지 이름과 위치를 대조한 뒤 공지를 반영합니다.</p>
+    <details class="demo">
+      <summary>AI 요청문 보기</summary>
+      <pre id="prompt">운영안내 초안을 참고해 2차시 참가자 공지를 두 문장으로 고쳐 주세요. 첫 문장에는 ‘준비 자료’에서 ‘원본 대조 활동지’를 연다는 안내를, 둘째 문장에는 승인된 값을 먼저 확인하고 불확실한 값은 보류한다는 활동 기준을 담아 주세요. 전체 일정이나 링크는 바꾸지 말아 주세요.</pre>
+    </details>
+    <div class="controls"><button type="button" id="copy-prompt">AI 요청문 복사</button><button type="button" id="load-draft">초안 예시 불러오기</button></div>
+    <form id="notice-form" class="stack">
+      <div class="field"><label for="notice-draft">참가자에게 보여 줄 공지</label><textarea id="notice-draft" required maxlength="320"></textarea></div>
+      <div class="controls"><button type="submit" class="primary">공지에 반영</button><button id="reset-notice" type="button">기본 공지 복원</button><a href="?view=participant#notice" target="_blank" rel="noopener" class="button">참가자 화면 새 탭에서 확인</a></div>
+      <p id="operator-status" class="status" role="status"></p>
+    </form>
+    <p class="fine">공지 수정은 같은 브라우저에 저장합니다. 참가자 화면의 공지와 준비 자료 링크를 함께 확인하세요.</p>
+  </section>
+</main>
+<footer class="shell"><p class="fine">인재개발팀 워크숍 · 교육 운영</p></footer>
+<script>
+  'use strict';
+
+  const byId = (id) => document.getElementById(id);
+  const initialNotice = '2차시에는 월간 보고 자료를 확인합니다. 활동지를 준비해 주세요.';
+  const revisedNotice = '준비 자료에서 원본 대조 활동지를 열어 주세요. 활동지에서 승인된 값을 먼저 확인하고, 승인 근거를 확인할 수 없는 값은 보류합니다.';
+  const noticeKey = 'hrd.addie.workshop.notice.v1';
+  const questions = [];
+  let vote = null;
+
+  function savedNotice() {
+    try {
+      return localStorage.getItem(noticeKey) || initialNotice;
+    } catch {
+      return initialNotice;
+    }
+  }
+
+  function showNotice(value) {
+    byId('notice-text').textContent = value;
+  }
+
+  function applyNotice(value) {
+    showNotice(value);
+    try {
+      localStorage.setItem(noticeKey, value);
+      return true;
+    } catch {
+      return false;
+    }
+  }
+
+  function showQuestions() {
+    const items = questions.map(({ body }) => {
+      const item = document.createElement('li');
+      item.textContent = body;
+      return item;
+    });
+    byId('questions').replaceChildren(...items);
+  }
+
+  const participantMode = new URLSearchParams(location.search).get('view') === 'participant';
+  byId('operator').hidden = participantMode;
+  byId('operator-link').hidden = participantMode;
+  showNotice(savedNotice());
+  byId('notice-draft').value = savedNotice();
+
+  addEventListener('storage', (event) => {
+    if (event.key === noticeKey || event.key === null) showNotice(savedNotice());
+  });
+
+  byId('copy-prompt').addEventListener('click', async () => {
+    const prompt = byId('prompt');
+    try {
+      await navigator.clipboard.writeText(prompt.textContent);
+      byId('operator-status').textContent = '요청문을 복사했습니다.';
+    } catch {
+      prompt.parentElement.open = true;
+      const selection = window.getSelection();
+      const range = document.createRange();
+      range.selectNodeContents(prompt);
+      selection.removeAllRanges();
+      selection.addRange(range);
+      byId('operator-status').textContent = '요청문을 선택했습니다. Ctrl+C 또는 ⌘C로 복사하세요.';
+    }
+  });
+
+  byId('load-draft').addEventListener('click', () => {
+    byId('notice-draft').value = revisedNotice;
+    byId('notice-draft').focus();
+    byId('operator-status').textContent = '초안 예시를 불러왔습니다. 활동지 이름과 참가자가 찾을 위치를 확인해 주세요.';
+  });
+
+  byId('notice-form').addEventListener('submit', (event) => {
+    event.preventDefault();
+    const value = byId('notice-draft').value.trim();
+    if (!value) {
+      byId('operator-status').textContent = '공지 내용을 입력해 주세요.';
+      return;
+    }
+    const shared = applyNotice(value);
+    byId('operator-status').textContent = shared ? '참가자 공지에 반영했습니다.' : '현재 탭의 참가자 공지에만 반영했습니다.';
+  });
+
+  byId('reset-notice').addEventListener('click', () => {
+    byId('notice-draft').value = initialNotice;
+    const shared = applyNotice(initialNotice);
+    byId('operator-status').textContent = shared ? '기본 공지로 되돌렸습니다.' : '현재 탭의 공지만 기본 문구로 되돌렸습니다.';
+  });
+
+  byId('sample-question').addEventListener('click', () => {
+    byId('question').value = '승인된 실적표를 열 수 없으면 어떻게 하나요?';
+    byId('question').focus();
+  });
+
+  byId('question-form').addEventListener('submit', (event) => {
+    event.preventDefault();
+    const body = byId('question').value.trim();
+    if (!body) {
+      byId('participant-status').textContent = '질문을 입력해 주세요.';
+      return;
+    }
+    questions.push({ body });
+    byId('question-form').reset();
+    showQuestions();
+    byId('participant-status').textContent = '이 탭의 질문 목록에 추가했습니다.';
+  });
+
+  byId('poll-form').addEventListener('submit', (event) => {
+    event.preventDefault();
+    const value = new FormData(event.currentTarget).get('vote');
+    if (value === null) return;
+    vote = Number(value);
+    byId('poll-status').textContent = vote === 1 ? '맞습니다. 승인 근거를 확인할 때까지 보류합니다. · 1명 응답' : '합계에는 승인 근거가 확인된 값만 넣습니다. · 1명 응답';
+  });
+
+  byId('export').addEventListener('click', () => {
+    const record = {
+      kind: 'local_preview_only',
+      exported_at: new Date().toISOString(),
+      members: 1,
+      note: '팀장 워크숍 운영 시연에서 현재 탭의 입력을 내보낸 기록',
+      notice: byId('notice-text').textContent,
+      questions,
+      counts: vote === null ? [] : [{ kind: 'poll', value: vote, n: 1 }],
+      reflection: byId('reflection').value.trim()
+    };
+    const url = URL.createObjectURL(new Blob([JSON.stringify(record, null, 2)], { type: 'application/json;charset=utf-8' }));
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = '01_워크숍_운영시연기록.json';
+    document.body.append(link);
+    link.click();
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    byId('participant-status').textContent = '운영 시연 기록을 내려받습니다.';
+  });
+</script>
+</body>
+</html>

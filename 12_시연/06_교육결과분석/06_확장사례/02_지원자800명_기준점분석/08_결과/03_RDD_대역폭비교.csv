@@ -1,0 +1,4 @@
+﻿기준점주변분석범위,표본수,기준점미만표본수,기준점이상표본수,추정값,이분산보정표준오차,신뢰구간하한,신뢰구간상한,추론방법,실습용가상자료여부
+8,200,99,101,2.4704776412,1.7598846606,-0.9788329105,5.9197881928,HC3 normal approximation; fixed bandwidth; no RD bias correction,True
+12,314,159,155,2.9727196621,1.4502238629,0.1303331213,5.8151062028,HC3 normal approximation; fixed bandwidth; no RD bias correction,True
+16,410,209,201,3.0540027505,1.3017499299,0.5026197709,5.6053857300,HC3 normal approximation; fixed bandwidth; no RD bias correction,True

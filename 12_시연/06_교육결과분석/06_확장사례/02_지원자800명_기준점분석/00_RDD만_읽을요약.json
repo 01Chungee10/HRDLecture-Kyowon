@@ -1,0 +1,84 @@
+{
+  "execution_status": "copied_prior_executed_results_not_rerun",
+  "scenario_id": "SYN_RDD_LEADER_2027_DEMO_01",
+  "new_AX240_join_allowed": false,
+  "source": "11_시연강의/04_계량평가/08_결과/01_발표용요약.json#/rdd",
+  "original_result": {
+    "scenario_id": "SYN_RDD_LEADER_2027_DEMO_01",
+    "cohort_n": 800,
+    "cutoff": 60,
+    "primary": {
+      "bandwidth": 12,
+      "n": 314,
+      "n_left": 159,
+      "n_right": 155,
+      "estimate": 2.9727196620501823,
+      "se_hc3": 1.4502238628969601,
+      "ci_low": 0.13033312125158725,
+      "ci_high": 5.815106202848778,
+      "inference": "HC3 normal approximation; fixed bandwidth; no RD bias correction"
+    },
+    "sensitivity": [
+      {
+        "bandwidth": 8,
+        "n": 200,
+        "n_left": 99,
+        "n_right": 101,
+        "estimate": 2.470477641157901,
+        "se_hc3": 1.759884660557445,
+        "ci_low": -0.9788329104791895,
+        "ci_high": 5.919788192794991,
+        "inference": "HC3 normal approximation; fixed bandwidth; no RD bias correction"
+      },
+      {
+        "bandwidth": 12,
+        "n": 314,
+        "n_left": 159,
+        "n_right": 155,
+        "estimate": 2.9727196620501823,
+        "se_hc3": 1.4502238628969601,
+        "ci_low": 0.13033312125158725,
+        "ci_high": 5.815106202848778,
+        "inference": "HC3 normal approximation; fixed bandwidth; no RD bias correction"
+      },
+      {
+        "bandwidth": 16,
+        "n": 410,
+        "n_left": 209,
+        "n_right": 201,
+        "estimate": 3.054002750458136,
+        "se_hc3": 1.3017499299268804,
+        "ci_low": 0.5026197709239115,
+        "ci_high": 5.605385729992361,
+        "inference": "HC3 normal approximation; fixed bandwidth; no RD bias correction"
+      }
+    ],
+    "pre_variable_checks": [
+      {
+        "pre_variable": "behavior_score_pre",
+        "bandwidth": 12,
+        "n": 314,
+        "estimated_jump": -0.741262088833816,
+        "ci_low": -3.551887133643901,
+        "ci_high": 2.0693629559762696,
+        "interpretation": "continuity check; non-significance does not establish validity"
+      },
+      {
+        "pre_variable": "tenure_years_pre",
+        "bandwidth": 12,
+        "n": 314,
+        "estimated_jump": -0.37155286220713657,
+        "ci_low": -1.2776418351870698,
+        "ci_high": 0.5345361107727967,
+        "interpretation": "continuity check; non-significance does not establish validity"
+      }
+    ],
+    "near_cutoff_counts_within_5": {
+      "left": 68,
+      "right": 64
+    },
+    "density_test_status": "not run; counts are descriptive and are not a manipulation test",
+    "estimand": "local jump at need score 60 under continuity and sharp assignment; separate synthetic cohort",
+    "inference_limit": "fixed-bandwidth local linear WLS with HC3 normal approximation; no robust bias correction or data-driven bandwidth selection"
+  }
+}

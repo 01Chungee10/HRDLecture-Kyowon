@@ -1,0 +1,118 @@
+{
+  "start": [
+    {
+      "filename": "00_Windows_VS코드_실습폴더.png",
+      "alt": "Windows VS Code에 열린 교원 실습 폴더와 함께 포함된 리서치 스킬",
+      "caption": "Windows 실제 화면 · VS Code에서 HRDLecture-Kyowon 폴더를 엽니다. README와 함께 .agents/skills/literature-review의 지침·참조자료·스크립트가 들어 있는지 확인합니다.",
+      "width": 1440,
+      "height": 824,
+      "platform": "Windows 11",
+      "capture_date": "2026-12-09",
+      "sha256": "47c8efaecd20972a23bf9fa791fe6181651d14b4250385422112371c2cbe66bb"
+    }
+  ],
+  "research": [
+    {
+      "filename": "01_Windows_교원그룹_보도자료.png",
+      "alt": "Windows Edge에 열린 교원그룹 뉴스룸 원문",
+      "caption": "Windows 실제 화면 · Edge에서 교원그룹 뉴스룸 원문을 열어 발언 주체와 게시일을 확인합니다.",
+      "width": 1440,
+      "height": 824,
+      "platform": "Windows 11",
+      "capture_date": "2026-12-09",
+      "sha256": "52131f3a5ac8d549a4fc7261bac625553a85641ba8dbee8daa4c4c5e9efb6aff"
+    }
+  ],
+  "needs": [
+    {
+      "filename": "02_Windows_엑셀_업무기록선택.png",
+      "alt": "Windows Excel의 한글 업무 시트와 월간 업무시간 선택",
+      "caption": "Windows 실제 화면 · 한글 머리글의 ‘업무’ 시트에서 자료 취합 24시간, 초안 작성 12시간, 검토 8시간을 선택합니다. 아래 상태 표시줄의 합계는 44시간입니다.",
+      "width": 1440,
+      "height": 784,
+      "platform": "Windows 11",
+      "capture_date": "2026-12-09",
+      "sha256": "3adf2c00ba23f33009906ce4a2b9a8ddc1217b7271ca2b8e5843e10284e7a7dd"
+    }
+  ],
+  "design": [
+    {
+      "filename": "03_Windows_챗GPT_설계프롬프트.png",
+      "alt": "Windows ChatGPT 앱에서 참조 JSON과 설계 요청문을 준비한 화면",
+      "caption": "Windows 실제 화면 · ChatGPT 새 대화에 요구이력 JSON을 첨부하고 30분 실습 설계 요청문을 입력한 상태입니다. 첨부 자료와 수치·평가 조건을 확인한 뒤 요청을 실행합니다.",
+      "width": 1384,
+      "height": 824,
+      "platform": "Windows 11",
+      "capture_date": "2026-12-09",
+      "sha256": "476adb268d9b0e3cb90970ab9247533f337da54cb97e9da36f311e493f030b0f"
+    },
+    {
+      "filename": "03_Windows_설계요청문과_설계안.png",
+      "alt": "Windows VS Code에서 나란히 연 교육설계 요청문과 설계안",
+      "caption": "Windows 실제 화면 · 교육설계 요청문과 설계안을 나란히 열어 요구 근거, 학습목표, 연습과 평가 조건을 대조합니다.",
+      "width": 1440,
+      "height": 824,
+      "platform": "Windows 11",
+      "capture_date": "2026-12-09",
+      "sha256": "5feb6cf22b07cac516007e0d0b3193ed2f5bf609a6d3c3712f3a59517f5483e1"
+    }
+  ],
+  "content": [
+    {
+      "filename": "04_Windows_파워포인트_슬라이드5.png",
+      "alt": "Windows PowerPoint에서 선택한 아홉 장 중 다섯 번째 슬라이드",
+      "caption": "Windows 실제 화면 · PowerPoint에서 5번째 슬라이드를 열어 보고 초안의 검토 기준과 참가자에게 제시할 질문을 확인합니다.",
+      "width": 1440,
+      "height": 784,
+      "platform": "Windows 11",
+      "capture_date": "2026-12-09",
+      "sha256": "e1ffb3b847854fc6ee5795044e06239c4b8cff36220983fafbad7640dd0dc1b8"
+    }
+  ],
+  "operations": [
+    {
+      "filename": "05_Windows_엑셀멀티메일_수신자.png",
+      "alt": "Windows Excel의 XLMultimail 수신자 표와 한글 개인화 항목",
+      "caption": "Windows 실제 화면 · Mail List의 수신·참조·숨은참조와 이름·교육과정·일시·장소를 확인합니다. 예시 수신자 2명의 발송 여부는 NO입니다.",
+      "width": 1440,
+      "height": 744,
+      "platform": "Windows 11",
+      "capture_date": "2026-12-09",
+      "sha256": "b0c969addf164434f5c2b05a8b65d709f19d80de3fe0e61cf618649ea44baa68"
+    },
+    {
+      "filename": "05_Windows_엑셀멀티메일_본문.png",
+      "alt": "Windows XLMultimail의 메일 제목과 개인화 HTML 본문",
+      "caption": "Windows 실제 화면 · Mail Contents의 제목과 HTML 본문에 이름 {4}, 교육과정 {5}, 일시 {6}, 장소 {7}을 연결합니다. Outlook Classic에서 개인화 결과를 미리 확인합니다.",
+      "width": 1440,
+      "height": 804,
+      "platform": "Windows 11",
+      "capture_date": "2026-12-09",
+      "sha256": "17aa62e6113d973cea37aa0e1d6de2a7ec9b5fe2e40bf5fd428c577856f1c6ab"
+    }
+  ],
+  "evaluation": [
+    {
+      "filename": "06_Windows_터미널_후기군집실행.png",
+      "alt": "Windows PowerShell의 한글 교육 후기 분석 실행 결과",
+      "caption": "Windows 실제 화면 · 한글 머리글의 설문 CSV와 저장된 E5 벡터로 분석을 다시 실행했습니다. 전체 72건 중 유효 후기 68건, 고유 문장 15개, 선택 군집 2개와 생성 파일을 확인합니다.",
+      "width": 1440,
+      "height": 584,
+      "platform": "Windows 11",
+      "capture_date": "2026-12-09",
+      "sha256": "e5cee64466e0c8f6ab0966e92f0a031d8d245a2016cdfc1bfe4e4ecca7074c07"
+    }
+  ],
+  "report": [
+    {
+      "filename": "07_Windows_워드_최종결과보고서.png",
+      "alt": "Windows Word의 최종결과보고서와 핵심 결론",
+      "caption": "Windows 실제 화면 · Word에서 교육 결과보고서의 핵심 결론을 읽고 분석 수치·비교 인원·차기 개선안을 확인합니다.",
+      "width": 1440,
+      "height": 784,
+      "platform": "Windows 11",
+      "capture_date": "2026-12-09",
+      "sha256": "01ff9513c2b8ae23b04741dcbd357d150b95f18a60bfba77f8cffeb58bc03c25"
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "batches": [
+    {
+      "schema_version": 1,
+      "batch_id": "2027-07-27-review-1",
+      "requirements": [
+        {
+          "id": "REQ-01",
+          "title": "월간 보고의 자료 취합부터 시험",
+          "statement": "같은 보고 주기의 보고서 20건에 총 44시간(24+12+8시간)이 들었다. 최종본에 오류가 남은 보고서는 4건이었다. 시간이 가장 많이 든 자료 취합부터 시험한다.",
+          "priority": "high",
+          "status": "proposed",
+          "evidence": [
+            {
+              "file": "01_설문과업무기록.xlsx",
+              "locator": "업무 시트 D2:D4 · 작업시간(시간)",
+              "quote": "24, 12, 8",
+              "method": "derived"
+            },
+            {
+              "file": "01_설문과업무기록.xlsx",
+              "locator": "업무 시트 E2:F2 · 보고 건수와 오류가 남은 보고서 수",
+              "quote": "20, 4",
+              "method": "direct"
+            },
+            {
+              "file": "01_운영지원팀_교육요청서.docx",
+              "locator": "본문 7번째 문단 · 업무 시간 집계",
+              "quote": "재작업 6시간은 총 44시간에 포함됩니다.",
+              "method": "direct"
+            }
+          ],
+          "uncertainty": "4주간 같은 범위로 시험한 뒤 처리시간과 최종 오류를 다시 확인한다."
+        },
+        {
+          "id": "REQ-02",
+          "title": "서식이 다른 실적표를 맞추고 원본을 대조하는 연습",
+          "statement": "팀장이 기준 파일을 고르고 열 이름과 단위를 맞춘 뒤, AI가 옮긴 수치를 원본과 대조하는 실습을 구성한다.",
+          "priority": "high",
+          "status": "proposed",
+          "evidence": [
+            {
+              "file": "01_운영지원팀_교육요청서.docx",
+              "locator": "본문 5번째 문단 · 현재 업무에서 겪는 문제",
+              "quote": "팀마다 실적 파일의 열 이름과 단위가 달라 보고 담당자가 수치를 다시 맞춥니다.",
+              "method": "direct"
+            },
+            {
+              "file": "02_교육의뢰.pptx",
+              "locator": "1장 · 교육 의뢰 본문",
+              "quote": "담당자마다 양식이 달라 취합 후 같은 항목을 다시 확인합니다.",
+              "method": "direct"
+            },
+            {
+              "file": "03_면담발췌.pdf",
+              "locator": "1쪽 · 인터뷰 1번",
+              "quote": "자료 취합을 시작하기 전에 어떤 파일이 최신인지부터 확인합니다.",
+              "method": "direct"
+            }
+          ],
+          "uncertainty": "같은 유형의 새 자료를 주고 기준 파일과 예외를 스스로 확인하는지 확인한다."
+        },
+        {
+          "id": "REQ-03",
+          "title": "시험 전에 기준 파일 접근권한 확인",
+          "statement": "현업 자료 담당자와 시험에 사용할 공통 양식, 기준 파일, 접근 승인 절차를 확인한다.",
+          "priority": "high",
+          "status": "proposed",
+          "evidence": [
+            {
+              "file": "02_팀장_면담기록.hwpx",
+              "locator": "본문 4번째 텍스트 문단 · 공유 폴더 접근",
+              "quote": "공유 폴더가 열리지 않아 자료 담당자의 확인을 기다린 적이 있습니다.",
+              "method": "direct"
+            },
+            {
+              "file": "03_면담발췌.pdf",
+              "locator": "1쪽 · 인터뷰 4번",
+              "quote": "도구 사용은 배울 수 있지만 승인된 자료에 접근하지 못하면 현업에서 시험하기 어렵습니다.",
+              "method": "direct"
+            },
+            {
+              "file": "04_접근승인화면.png",
+              "locator": "화면 중앙 · 결과",
+              "quote": "결과: 접근 승인 대기",
+              "method": "manual"
+            },
+            {
+              "file": "04_접근승인화면.png",
+              "locator": "화면 하단 오른쪽 · 최종 승인 시점",
+              "quote": "최종 승인 시점: 미기재",
+              "method": "manual"
+            }
+          ],
+          "uncertainty": "승인 완료 시점이 미기재다. 대기 시간을 계산하려면 신청·승인 기록이 필요하다."
+        },
+        {
+          "id": "REQ-04",
+          "title": "최종 원본 확인을 맡을 역할",
+          "statement": "회의 자료에는 원본 항목 책임자를 합의한다는 조치가 있다. 최종 보고서의 수치를 확인할 역할과 지정일은 아직 확인되지 않았다.",
+          "priority": "unknown",
+          "status": "unverified",
+          "evidence": [
+            {
+              "file": "02_교육의뢰.pptx",
+              "locator": "1장 · 현업 조치",
+              "quote": "공통 양식과 원본 항목 책임자를 합의한다.",
+              "method": "direct"
+            }
+          ],
+          "uncertainty": "운영지원팀장에게 최종 확인을 맡을 역할과 지정일을 확인한다."
+        }
+      ]
+    },
+    {
+      "schema_version": 1,
+      "batch_id": "2027-07-27-review-2",
+      "requirements": [
+        {
+          "id": "REQ-04",
+          "title": "최종 원본 확인을 맡을 역할",
+          "statement": "4주 시험에 들어가기 전에 운영지원팀장이 최종 보고서의 수치와 원문을 대조할 담당자 한 명을 지정한다.",
+          "priority": "medium",
+          "status": "proposed",
+          "evidence": [
+            {
+              "file": "02_교육의뢰.pptx",
+              "locator": "1장 · 현업 조치",
+              "quote": "공통 양식과 원본 항목 책임자를 합의한다.",
+              "method": "direct"
+            }
+          ],
+          "uncertainty": "담당자 지정은 제안이다. 실제 담당자와 지정일은 확인 후 기록한다."
+        }
+      ]
+    }
+  ]
+}

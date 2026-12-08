@@ -1,0 +1,79 @@
+{
+  "status": "passed",
+  "case_id": "자료01",
+  "checks": [
+    {
+      "check": "generation_input_hashes",
+      "passed": true,
+      "detail": 12
+    },
+    {
+      "check": "population_and_pre_roster_copy",
+      "passed": true,
+      "detail": "240 unique leaders/teams; 24 units; 120 unique pre respondents; byte-identical analysis copy"
+    },
+    {
+      "check": "pre_data_temporal_boundary",
+      "passed": true,
+      "detail": "no future outcome/attendance columns; evidence dates <= baseline"
+    },
+    {
+      "check": "predeclared_representative_vignette",
+      "passed": true,
+      "detail": "44h/20 reports/4 final errors; 6 rework hours already included"
+    },
+    {
+      "check": "participation_response_denominators",
+      "passed": true,
+      "detail": "96 invited; 90 attended; 76 completed; 72 reactions; 18 whole-survey nonresponses"
+    },
+    {
+      "check": "productivity_units_and_missingness",
+      "passed": true,
+      "detail": "ratios recomputed from numerators; PRE tasks reconcile with team panel; missing not zero"
+    },
+    {
+      "check": "matching_constraints",
+      "passed": true,
+      "detail": "actual attendance, no replacement, common support and fixed caliper"
+    },
+    {
+      "check": "independent_DID_OLS_identity",
+      "passed": true,
+      "detail": "group-mean arithmetic and saturated 2x2 regression agree with paired estimates"
+    },
+    {
+      "check": "reaction_table_denominators",
+      "passed": true,
+      "detail": "all item counts, observed means and distributions independently recomputed"
+    },
+    {
+      "check": "archived_originals_unchanged",
+      "passed": true,
+      "detail": "54 byte-identical source/copy files; no old model rerun"
+    },
+    {
+      "check": "public_script_syntax",
+      "passed": true,
+      "detail": "new scripts plus optional RDD wrapper parse"
+    },
+    {
+      "check": "flat_attachment_reaction",
+      "passed": true,
+      "detail": "exact 2 CSV bundle + code + dictionary runs from isolated folder; no repository-layout dependency"
+    },
+    {
+      "check": "flat_attachment_quant",
+      "passed": true,
+      "detail": "exact 5 CSV bundle + code + dictionary runs from isolated folder; no repository-layout dependency"
+    },
+    {
+      "check": "fixed_seed_reproduction",
+      "passed": true,
+      "detail": "same one fixed seed; all 12 CSV byte hashes identical; no canonical data overwritten"
+    }
+  ],
+  "not_an_effect_validity_certificate": true,
+  "remaining_issue": "substantial covariate imbalance; inference remains conditional",
+  "old_model_runs": 0
+}

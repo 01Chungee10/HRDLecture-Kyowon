@@ -1,0 +1,14 @@
+{
+  "original_main_n": 240,
+  "reaction_respondents": 72,
+  "source_data_unchanged": true,
+  "raw_forms_rescored": 10800,
+  "panel_rows_verified": 1200,
+  "psm_pair_count": 33,
+  "did_complete_pairs": 26,
+  "matched_post_minus_pre_equals_did": true,
+  "regression_full_rank": true,
+  "rdd_assignment_verified": true,
+  "rdd_no_overlap_with_main_ids": true,
+  "confidence_type_explicit": true
+}

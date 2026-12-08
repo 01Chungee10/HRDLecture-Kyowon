@@ -1,0 +1,305 @@
+{
+  "execution_status": "copied_prior_results_not_rerun",
+  "AX240_join_allowed": false,
+  "KOTE": {
+    "case_id": "SYN_TEXT_REVIEW_2027_V1",
+    "n": 600,
+    "source": "../06_확장사례/01_후기600건_실행본/07_실행결과/01_KOTE/03_KOTE_실행요약.json",
+    "result": {
+      "status": "executed",
+      "model": "searle-j/kote_for_easygoing_people",
+      "revision": "0d493bc0cbd30923751a1ae7aa34ccfbee08b88d",
+      "documents": 600,
+      "input_file": "02_교육후기.csv",
+      "input_sha256": "80c7c6499bb51f94228799136c0f3ab8cab263c7df8888ba435dd154c212cf6e",
+      "threshold": 0.4,
+      "activation": "sigmoid (multi-label)",
+      "labels": [
+        "불평/불만",
+        "환영/호의",
+        "감동/감탄",
+        "지긋지긋",
+        "고마움",
+        "슬픔",
+        "화남/분노",
+        "존경",
+        "기대감",
+        "우쭐댐/무시함",
+        "안타까움/실망",
+        "비장함",
+        "의심/불신",
+        "뿌듯함",
+        "편안/쾌적",
+        "신기함/관심",
+        "아껴주는",
+        "부끄러움",
+        "공포/무서움",
+        "절망",
+        "한심함",
+        "역겨움/징그러움",
+        "짜증",
+        "어이없음",
+        "없음",
+        "패배/자기혐오",
+        "귀찮음",
+        "힘듦/지침",
+        "즐거움/신남",
+        "깨달음",
+        "죄책감",
+        "증오/혐오",
+        "흐뭇함(귀여움/예쁨)",
+        "당황/난처",
+        "경악",
+        "부담/안_내킴",
+        "서러움",
+        "재미없음",
+        "불쌍함/연민",
+        "놀람",
+        "행복",
+        "불안/걱정",
+        "기쁨",
+        "안심/신뢰"
+      ],
+      "not_a_satisfaction_score": true,
+      "threshold_is_demo_setting_not_validated_cutoff": true,
+      "domain_validation": "not performed; synthetic training feedback differs from online comments",
+      "long_texts_truncated_at_512_tokens": 0,
+      "device": "mps",
+      "elapsed_seconds": 17.89,
+      "versions": {
+        "torch": "2.15.0",
+        "transformers": "4.57.6",
+        "numpy": "2.5.5"
+      },
+      "top_emotions": [
+        {
+          "label": "기대감",
+          "documents": 595
+        },
+        {
+          "label": "안심/신뢰",
+          "documents": 576
+        },
+        {
+          "label": "환영/호의",
+          "documents": 501
+        },
+        {
+          "label": "편안/쾌적",
+          "documents": 336
+        },
+        {
+          "label": "깨달음",
+          "documents": 332
+        },
+        {
+          "label": "고마움",
+          "documents": 321
+        },
+        {
+          "label": "기쁨",
+          "documents": 314
+        },
+        {
+          "label": "감동/감탄",
+          "documents": 310
+        }
+      ],
+      "no_label_documents": 0,
+      "multiple_label_documents": 600
+    }
+  },
+  "STM": {
+    "case_id": "SYN_TEXT_REVIEW_2027_V1",
+    "n": 600,
+    "source": "../06_확장사례/01_후기600건_실행본/07_실행결과/02_STM/09_STM_실행요약.json",
+    "result": {
+      "status": "executed",
+      "method": "R stm structural topic model",
+      "documents": 600,
+      "vocabulary": 61,
+      "K": 4,
+      "seed": 20261201,
+      "prevalence": "~ role_pre + prior_ai_experience_pre + tenure_years_pre",
+      "content": "~ role_pre (separate fitted model)",
+      "uncertainty": "estimateEffect Global, nsims=50; contrast simulation nsims=1000, 95% intervals",
+      "contrast": "prior AI experience 1 minus 0; other variables held at package default medians",
+      "causal_interpretation": false,
+      "synthetic_data": true,
+      "no_join_with_240_leader_data": true,
+      "input_md5": "ee5e4abed33071e0acbaf5f3e2eb02ae",
+      "elapsed_seconds": 28.1938,
+      "stm_version": "1.3.10",
+      "prevalence_converged": true,
+      "content_converged": true,
+      "topics": [
+        {
+          "topic": 1,
+          "mean_proportion": 0.3069,
+          "probability_words": "적용 · 현업 · 관리자 · 시간 · 예시 · 시도 · 연습",
+          "frex_words": "관리자 · 현업 · 적용 · 코칭 · 기회 · 목표 · 시도"
+        },
+        {
+          "topic": 2,
+          "mean_proportion": 0.2428,
+          "probability_words": "현장 · 시간 · 접속 · 사례 · 자료 · 생산 · 품질",
+          "frex_words": "접속 · 현장 · 계정 · 안내 · 생산 · 품질 · 오류"
+        },
+        {
+          "topic": 3,
+          "mean_proportion": 0.2368,
+          "probability_words": "행동 · 기준 · 동료 · 면담 · 예시 · 피드백 · 관찰",
+          "frex_words": "동료 · 행동 · 면담 · 관찰 · 평가 · 기준 · 수정"
+        },
+        {
+          "topic": 4,
+          "mean_proportion": 0.2135,
+          "probability_words": "설명 · 단계 · 기초 · 예시 · 연습 · 이해 · 속도",
+          "frex_words": "기초 · 단계 · 속도 · 설명 · 용어 · 이해 · 화면"
+        }
+      ],
+      "contrast_table": [
+        {
+          "topic": 1,
+          "estimate": 0.0235,
+          "ci_low": -0.0164,
+          "ci_high": 0.0621
+        },
+        {
+          "topic": 2,
+          "estimate": 0.0163,
+          "ci_low": -0.018,
+          "ci_high": 0.0503
+        },
+        {
+          "topic": 3,
+          "estimate": 0.1016,
+          "ci_low": 0.0638,
+          "ci_high": 0.1396
+        },
+        {
+          "topic": 4,
+          "estimate": -0.1412,
+          "ci_low": -0.1779,
+          "ci_high": -0.1034
+        }
+      ],
+      "K_diagnostics": [
+        {
+          "K": 3,
+          "semantic_coherence_mean": -42.171,
+          "exclusivity_mean": 8.4638,
+          "em_iterations": 9,
+          "converged": true
+        },
+        {
+          "K": 4,
+          "semantic_coherence_mean": -45.7096,
+          "exclusivity_mean": 8.7884,
+          "em_iterations": 11,
+          "converged": true
+        },
+        {
+          "K": 5,
+          "semantic_coherence_mean": -53.3409,
+          "exclusivity_mean": 9.039,
+          "em_iterations": 62,
+          "converged": true
+        }
+      ],
+      "stability": {
+        "reference_init": "Spectral",
+        "alternative_init": "Random",
+        "alternative_seed": 20261202,
+        "alternative_max_iterations": 300,
+        "reference_mean_coherence": -45.7096,
+        "alternative_mean_coherence": -56.7531,
+        "alternative_converged": true,
+        "note": "Topic IDs may permute. Inspect words and representative documents before matching topics."
+      }
+    }
+  },
+  "RDD": {
+    "case_id": "SYN_RDD_LEADER_2027_DEMO_01",
+    "n": 800,
+    "source": "../06_확장사례/02_지원자800명_기준점분석/00_RDD만_읽을요약.json",
+    "result": {
+      "scenario_id": "SYN_RDD_LEADER_2027_DEMO_01",
+      "cohort_n": 800,
+      "cutoff": 60,
+      "primary": {
+        "bandwidth": 12,
+        "n": 314,
+        "n_left": 159,
+        "n_right": 155,
+        "estimate": 2.9727196620501823,
+        "se_hc3": 1.4502238628969601,
+        "ci_low": 0.13033312125158725,
+        "ci_high": 5.815106202848778,
+        "inference": "HC3 normal approximation; fixed bandwidth; no RD bias correction"
+      },
+      "sensitivity": [
+        {
+          "bandwidth": 8,
+          "n": 200,
+          "n_left": 99,
+          "n_right": 101,
+          "estimate": 2.470477641157901,
+          "se_hc3": 1.759884660557445,
+          "ci_low": -0.9788329104791895,
+          "ci_high": 5.919788192794991,
+          "inference": "HC3 normal approximation; fixed bandwidth; no RD bias correction"
+        },
+        {
+          "bandwidth": 12,
+          "n": 314,
+          "n_left": 159,
+          "n_right": 155,
+          "estimate": 2.9727196620501823,
+          "se_hc3": 1.4502238628969601,
+          "ci_low": 0.13033312125158725,
+          "ci_high": 5.815106202848778,
+          "inference": "HC3 normal approximation; fixed bandwidth; no RD bias correction"
+        },
+        {
+          "bandwidth": 16,
+          "n": 410,
+          "n_left": 209,
+          "n_right": 201,
+          "estimate": 3.054002750458136,
+          "se_hc3": 1.3017499299268804,
+          "ci_low": 0.5026197709239115,
+          "ci_high": 5.605385729992361,
+          "inference": "HC3 normal approximation; fixed bandwidth; no RD bias correction"
+        }
+      ],
+      "pre_variable_checks": [
+        {
+          "pre_variable": "behavior_score_pre",
+          "bandwidth": 12,
+          "n": 314,
+          "estimated_jump": -0.741262088833816,
+          "ci_low": -3.551887133643901,
+          "ci_high": 2.0693629559762696,
+          "interpretation": "continuity check; non-significance does not establish validity"
+        },
+        {
+          "pre_variable": "tenure_years_pre",
+          "bandwidth": 12,
+          "n": 314,
+          "estimated_jump": -0.37155286220713657,
+          "ci_low": -1.2776418351870698,
+          "ci_high": 0.5345361107727967,
+          "interpretation": "continuity check; non-significance does not establish validity"
+        }
+      ],
+      "near_cutoff_counts_within_5": {
+        "left": 68,
+        "right": 64
+      },
+      "density_test_status": "not run; counts are descriptive and are not a manipulation test",
+      "estimand": "local jump at need score 60 under continuity and sharp assignment; separate synthetic cohort",
+      "inference_limit": "fixed-bandwidth local linear WLS with HC3 normal approximation; no robust bias correction or data-driven bandwidth selection"
+    }
+  }
+}

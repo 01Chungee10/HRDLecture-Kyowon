@@ -1,0 +1,18 @@
+:root{--bg:#f4f2ed;--surface:#fffefa;--fg:#292e2c;--muted:#686c63;--accent:#c86a2d;--font:'Pretendard',sans-serif;--mono:'D2Coding','Pretendard',monospace;--safe:72px}
+#stage{font-family:var(--font);background:var(--bg);color:var(--fg);word-break:keep-all;--caption-max:1680px;--caption-bottom:72px}
+#workbench{position:absolute;inset:0;width:1920px;height:1080px;pointer-events:none;z-index:0}
+#scene-text{position:absolute;inset:0;z-index:2}
+.scene{position:absolute;inset:0;visibility:hidden}
+.annotation{position:absolute;left:100px;top:74px;width:1520px;transform-origin:0 0}
+.annotation.center{left:200px;width:1520px;text-align:center}
+.annotation.right{left:auto;right:100px;text-align:right}
+.eyebrow{font-size:30px;line-height:1.4;font-weight:600;letter-spacing:.025em;margin:0 0 13px;color:#985b30}
+.hero{font-size:64px;font-weight:730;line-height:1.15;letter-spacing:-.045em;margin:0;color:#303632}
+.case-note{position:absolute;left:100px;top:210px;font-size:29px;line-height:1.4;color:#747970;margin:0}
+#paper-wipe{visibility:hidden;position:absolute;left:0;top:0;width:2300px;height:1080px;z-index:5;pointer-events:none;clip-path:polygon(0 0,87% 0,100% 100%,13% 100%);background:linear-gradient(100deg,#ece5d6 0%,#fffaf1 54%,#e3d8c5 56%,#f9f5ed 62%,#fffdf6 100%)}
+#paper-wipe:after{content:'';position:absolute;left:1770px;top:0;height:1080px;width:22px;background:#d77635;transform:skewX(15deg)}
+#stage button,#stage input,#stage select,#stage textarea{font:inherit}
+
+
+
+#stage .vp-captions{font-size:48px;font-weight:550;padding:12px 24px;border-radius:16px;background:rgba(35,39,35,.78)}

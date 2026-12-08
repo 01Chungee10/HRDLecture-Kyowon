@@ -1,0 +1,60 @@
+{
+  "status": "executed",
+  "documents": 600,
+  "groups": [
+    {
+      "role_pre": "frontline",
+      "prior_ai_experience_pre": 0,
+      "documents": 173,
+      "mean_emotion_anticipation_score": 0.8598658849710983,
+      "mean_emotion_anxiety_worry_score": 0.21122063988439307,
+      "mean_emotion_complaint_score": 0.15891988786127167,
+      "mean_emotion_no_emotion_score": 0.21651899884393064,
+      "mean_topic_1_proportion": 0.1951247011260157,
+      "mean_topic_2_proportion": 0.376923169888284,
+      "mean_topic_3_proportion": 0.15602280241447486,
+      "mean_topic_4_proportion": 0.2719293265712255
+    },
+    {
+      "role_pre": "frontline",
+      "prior_ai_experience_pre": 1,
+      "documents": 128,
+      "mean_emotion_anticipation_score": 0.86126288828125,
+      "mean_emotion_anxiety_worry_score": 0.228043296875,
+      "mean_emotion_complaint_score": 0.15385943984375,
+      "mean_emotion_no_emotion_score": 0.211811709375,
+      "mean_topic_1_proportion": 0.22549721744515208,
+      "mean_topic_2_proportion": 0.3873848196198852,
+      "mean_topic_3_proportion": 0.25085771361791853,
+      "mean_topic_4_proportion": 0.1362602493170442
+    },
+    {
+      "role_pre": "office",
+      "prior_ai_experience_pre": 0,
+      "documents": 130,
+      "mean_emotion_anticipation_score": 0.8783261484615384,
+      "mean_emotion_anxiety_worry_score": 0.22934319384615384,
+      "mean_emotion_complaint_score": 0.11157849,
+      "mean_emotion_no_emotion_score": 0.2374093946153846,
+      "mean_topic_1_proportion": 0.3994450690898706,
+      "mean_topic_2_proportion": 0.09038584550135391,
+      "mean_topic_3_proportion": 0.2078409229701634,
+      "mean_topic_4_proportion": 0.3023281624386121
+    },
+    {
+      "role_pre": "office",
+      "prior_ai_experience_pre": 1,
+      "documents": 169,
+      "mean_emotion_anticipation_score": 0.8632952585798817,
+      "mean_emotion_anxiety_worry_score": 0.19062467218934911,
+      "mean_emotion_complaint_score": 0.13212372189349111,
+      "mean_emotion_no_emotion_score": 0.21592395325443786,
+      "mean_topic_1_proportion": 0.4117748598563473,
+      "mean_topic_2_proportion": 0.11338441681726423,
+      "mean_topic_3_proportion": 0.3311225313556174,
+      "mean_topic_4_proportion": 0.14371819197077096
+    }
+  ],
+  "interpretation": "같은 문서의 모형 점수·토픽 비중과 사전 공변량을 연결한 기술 요약. 교란 통제·표준오차·인과추론 없음.",
+  "unrelated_240_leader_data_joined": false
+}

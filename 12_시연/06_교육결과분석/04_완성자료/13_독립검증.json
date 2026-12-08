@@ -1,0 +1,25 @@
+{
+  "raw_forms": 6720,
+  "panel_rows_verified": 960,
+  "external_missing_rows": 41,
+  "maximum_abs_score_difference": 4.7619153065170394e-09,
+  "self_excluded": true,
+  "joins_unique": true,
+  "all_attendees_in_roster": true,
+  "matching_has_no_outcome_covariates": true,
+  "same_unit_pairs": true,
+  "no_reused_controls": true,
+  "all_distances_within_caliper": true,
+  "pre_covariate_names": [
+    "pre_ax_score",
+    "leader_tenure_years",
+    "team_size",
+    "data_access_1to5",
+    "process_standard_1to5",
+    "manager_support_1to5",
+    "prior_ai_hours",
+    "pre_minutes_per_report"
+  ],
+  "independent_did_arithmetic_error": 5.329070518200751e-15,
+  "covariance_score_residual": 2.6645352591003757e-15
+}

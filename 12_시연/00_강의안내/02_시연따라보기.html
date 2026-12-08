@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>HRD 업무 수행과정에서 생성형 인공지능 활용하기</title>
+<link rel="icon" href="20_강의아이콘.svg" type="image/svg+xml">
+<meta name="description" content="교원그룹 인재개발팀 워크숍. 강의 설명, 실제 앱 조작, 프롬프트와 결과를 함께 보는 세로 스크롤 강의 페이지.">
+<link rel="stylesheet" href="../../11_시연강의/08_디자인/07_AstryxUI.css">
+<link rel="stylesheet" href="../../11_시연강의/08_디자인/01_교원테마.css">
+<link rel="stylesheet" href="../../11_시연강의/08_디자인/05_Astryx보완.css">
+<link rel="stylesheet" href="08_시연화면.css">
+<script src="../../11_시연강의/08_디자인/06_AstryxUI.js" defer></script>
+<script src="07_시연흐름.js" defer></script>
+<script src="18_통합강의본문.js" defer></script>
+<script src="09_시연앱.js" defer></script>
+</head>
+<body class="ax-page" data-astryx-theme="kyowon-hrd" data-theme="light">
+<a class="skip-link" href="#main">본문으로 이동</a>
+<header class="site-header">
+<a class="wordmark" href="#start">HRD <strong>× AI</strong></a>
+<p>교원그룹 인재개발팀 워크숍</p>
+<div class="view-tools" aria-label="화면 보기 설정"><a href="#windows-start">Windows 시작</a><button id="large-text" type="button" aria-pressed="false" data-astryx-variant="secondary">글자 크게</button><button id="fullscreen" type="button" data-astryx-variant="secondary">전체 화면</button><button id="print-page" type="button" data-astryx-variant="secondary">인쇄</button></div>
+</header>
+<div class="page-shell">
+<aside class="toc-shell"><nav class="toc" aria-label="강의 순서"><p class="eyebrow">강의와 시연</p><ol id="toc-list"></ol></nav><p class="toc-hint">아래로 스크롤하며 설명·자료·요청문을 같은 순서로 봅니다.</p></aside>
+<main id="main"><p id="loading" role="status">강의 자료를 불러오는 중입니다.</p><div id="stage-list"></div><noscript><h1>HRD 업무 수행과정에서 생성형 인공지능 활용하기</h1><p>JavaScript를 켜면 강의 설명과 자료, 요청문을 한 페이지에서 볼 수 있습니다.</p><p><a href="01_진행안내.md">단계별 진행안내 열기</a></p></noscript></main>
+</div>
+<footer class="page-footer"><p><a href="12_원자료_대조표.md">원자료 대조표</a> · <a href="04_환경과복습.md">복습 안내</a> · <a href="13_단계별AI활용.html">단계별 활용 참고</a> · <a href="#work-tips">실무 활용 팁</a></p><p>교원그룹 인재개발팀 워크숍 · 2026년 12월 9일 · 강사 한충석</p></footer>
+<p class="toast" id="toast" role="status" aria-live="polite" hidden></p>
+<dialog id="copy-dialog" aria-labelledby="copy-title"><div class="dialog-heading"><h2 id="copy-title">내용 복사</h2><button type="button" data-close="copy-dialog" data-astryx-variant="secondary">닫기</button></div><p>선택된 내용을 Ctrl+C로 복사합니다.</p><label for="copy-text">복사할 전체 내용</label><textarea id="copy-text" rows="12" readonly></textarea></dialog>
+<dialog id="prompt-dialog" aria-labelledby="prompt-title"><div class="dialog-heading"><h2 id="prompt-title">요청문과 자료</h2><button type="button" data-close="prompt-dialog" data-astryx-variant="secondary">닫기</button></div><div id="prompt-inputs" class="prompt-inputs"></div><p id="prompt-handoff" class="prompt-handoff"></p><p id="prompt-status" role="status"></p><label for="prompt-text">입력할 전체 내용</label><textarea id="prompt-text" rows="16" readonly spellcheck="false"></textarea><div class="dialog-actions"><button type="button" id="copy-prompt">전체 복사</button><button type="button" id="select-prompt" data-astryx-variant="secondary">전체 선택</button><a id="prompt-source" target="_blank" rel="noopener noreferrer">원문 열기</a></div></dialog>
+</body>
+</html>

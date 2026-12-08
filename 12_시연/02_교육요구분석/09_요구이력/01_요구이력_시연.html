@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>파일로 확인한 교육 요구와 이력</title>
+<meta name="description" content="월간 보고의 원자료 여섯 가지를 대조하고 교육 요구 사항을 JSON 파일에 누적하는 시연">
+<style>
+:root{color-scheme:light;--ink:#20232a;--muted:#555963;--paper:#fff;--background:#f7f7f5;--line:#dededc;--accent:#993c14;--soft:#fbefe6;font-family:"Noto Sans KR","Malgun Gothic",system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}body{margin:0;background:var(--background);color:var(--ink);line-height:1.65;overflow-wrap:anywhere}a{color:var(--accent);text-underline-offset:.2em}.wrap{width:min(1080px,100% - 2rem);margin:auto}header{background:var(--paper);border-bottom:1px solid var(--line)}.header-row{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 0}.header-row strong{font-weight:750}nav{display:flex;flex-wrap:wrap;gap:.9rem;font-size:.92rem}main{padding:2.7rem 0 3rem}section{scroll-margin-top:1rem}h1,h2,h3,p{margin:0 0 .7rem}h1,h2,h3{line-height:1.28;word-break:keep-all}h1{font-size:clamp(1.8rem,5vw,3rem);letter-spacing:-.04em}h2{font-size:clamp(1.35rem,3vw,1.8rem)}h3{font-size:1.12rem}.hero{margin-bottom:2.3rem}.lead{font-size:clamp(1rem,2vw,1.16rem);max-width:62ch;color:var(--muted)}.stats{display:flex;flex-wrap:wrap;gap:1px;margin:1.3rem 0 0;background:var(--line);width:fit-content;border:1px solid var(--line);border-radius:.6rem;overflow:hidden}.stats>div{min-width:8rem;padding:.62rem .9rem;background:var(--paper)}.stats dt{color:var(--muted);font-size:.85rem}.stats dd{margin:0;font-weight:750}.panel{background:var(--paper);border:1px solid var(--line);border-radius:.85rem;padding:clamp(1rem,3vw,1.55rem);margin:0 0 1.1rem}.muted,.meta{color:var(--muted)}.meta{font-size:.89rem}.columns{display:grid;grid-template-columns:minmax(175px,1fr) minmax(0,2.25fr);gap:1.15rem}.file-list{display:grid;gap:.38rem;align-content:start}.choice{display:block;text-align:left;width:100%;font:inherit;color:inherit;background:var(--paper);padding:.45rem .65rem;border:1px solid var(--line);border-radius:.45rem;cursor:pointer}.choice small{display:block;color:var(--muted);font-size:.82rem;line-height:1.45}.choice[aria-pressed=true]{border-color:var(--accent);background:var(--soft)}.evidence{padding:.75rem .85rem;background:#f7f7f5;border-left:3px solid var(--line);margin-bottom:.6rem}.evidence p:last-child{margin-bottom:0}.asset-preview{max-width:100%;height:auto;border:1px solid var(--line);border-radius:.35rem;margin-bottom:.5rem}.controls{display:flex;flex-wrap:wrap;align-items:center;gap:.55rem;margin:.7rem 0}.button,button{font:inherit}.button{padding:.48rem .72rem;border:1px solid var(--line);border-radius:.4rem;background:var(--paper);text-decoration:none;color:inherit;cursor:pointer}.button:hover,.choice:hover{border-color:var(--accent)}.primary{background:var(--accent);border-color:var(--accent);color:#fff}button:focus-visible,a:focus-visible,textarea:focus-visible{outline:3px solid #bb621d;outline-offset:2px}.scroll-table{overflow:auto;margin:.8rem 0}table{border-collapse:collapse;width:100%;text-align:left}th,td{border-bottom:1px solid var(--line);padding:.55rem .6rem;vertical-align:top}thead{background:#f7f7f5}td:first-child{min-width:11rem}.history{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem;margin:.75rem 0}.revision{border:1px solid var(--line);border-radius:.43rem;padding:.75rem}.revision:last-child{background:var(--soft)}.revision p:last-child{margin-bottom:0}details{margin:.65rem 0}summary{font-weight:650;cursor:pointer}textarea{display:block;width:100%;min-height:11rem;margin:.6rem 0;padding:.7rem;background:#fbfbfa;color:inherit;border:1px solid var(--line);border-radius:.42rem;font: .86rem/1.45 Consolas,monospace;resize:vertical}.terminal{min-height:7rem}.status{margin:0;color:var(--accent);font-size:.9rem}.handoff{padding:1rem;background:var(--soft);border-radius:.55rem;margin:.8rem 0 0}.handoff p:last-child{margin-bottom:0}
+@media(max-width:640px){main{padding-top:1.55rem}.columns,.history{grid-template-columns:1fr}.file-list{grid-template-columns:repeat(2,minmax(0,1fr))}.header-row{align-items:flex-start;flex-direction:column;gap:.4rem}.stats{width:100%}.stats>div{flex:1;min-width:5rem}}
+</style>
+<script src="11_요구이력_시연자료.js" defer></script>
+<script src="12_요구이력_시연화면.js" defer></script>
+</head>
+<body>
+<header><div class="wrap header-row"><strong>교육 요구분석</strong><nav aria-label="시연 순서"><a href="#files">원자료</a><a href="#requirements">요구 정리</a><a href="#history">이력 조회</a></nav></div></header>
+<main class="wrap">
+  <div class="hero">
+    <h1>파일에서 교육 요구를 찾고 이력으로 남기기</h1>
+    <p class="lead">운영지원팀의 월간 보고를 살펴보고, 팀장이 수업에서 연습할 행동과 현업에 요청할 조건을 정합니다. 실습용 자료 여섯 개를 사용합니다.</p>
+    <dl class="stats"><div><dt>월간 보고서</dt><dd>20건</dd></div><div><dt>전체 작업시간</dt><dd>44시간</dd></div><div><dt>자료 취합</dt><dd>24시간</dd></div></dl>
+  </div>
+  <section id="files" class="panel" aria-labelledby="files-title">
+    <h2 id="files-title">원자료와 근거 열기</h2>
+    <div class="columns">
+      <div id="file-list" class="file-list" aria-label="원자료 선택"></div>
+      <div>
+        <h3 id="file-title"></h3>
+        <p class="meta" id="file-type"></p>
+        <img id="file-image" class="asset-preview" alt="기준 파일 접근 승인 대기 화면. 최종 승인 시점 미기재." hidden>
+        <div id="file-evidence" aria-live="polite"></div>
+        <div class="controls"><a class="button primary" id="file-download" download>원본 내려받기</a><a class="button" id="file-open" target="_blank" rel="noopener">원본 열기</a></div>
+      </div>
+    </div>
+  </section>
+  <section id="requirements" class="panel" aria-labelledby="requirements-title">
+    <h2 id="requirements-title">근거를 붙여 요구 정리하기</h2>
+    <p>AI에 원자료와 시스템 지시문을 줍니다. 아래 결과는 강의자가 파일을 읽고 작성한 검토 예시입니다.</p>
+    <details id="prompt-details"><summary>시스템 지시문 보기</summary><textarea id="prompt-code" readonly aria-label="시스템 지시문"></textarea></details>
+    <div class="controls"><button type="button" class="button primary" data-copy="prompt-code" data-reveal="prompt-details">시스템 지시문 복사</button><a class="button" href="03_요구이력_시스템지시문.md">지시문 문서 열기</a></div>
+    <div class="scroll-table"><table><thead><tr><th scope="col">요구 사항</th><th scope="col">판단</th><th scope="col">추가 확인</th></tr></thead><tbody id="requirements-table"></tbody></table></div>
+    <details id="json-details"><summary>첫 검토 JSON 전문 보기</summary><textarea id="json-code" readonly aria-label="첫 검토 JSON 전문"></textarea></details>
+    <div class="controls"><a class="button primary" href="05_요구이력_예시.json" download>첫 검토 JSON 내려받기</a><button class="button" type="button" data-copy="json-code" data-reveal="json-details">JSON 복사</button></div>
+  </section>
+  <section id="history" class="panel" aria-labelledby="history-title">
+    <h2 id="history-title">JSON에서 최신 요구와 변경 이력 읽기</h2>
+    <p id="run-summary">제공된 예시를 명령으로 저장하고 조회한 결과를 불러오는 중입니다.</p>
+    <h3>최종 원본 확인을 맡을 역할</h3>
+    <div class="history" id="revision-history"></div>
+    <details id="command-details"><summary>내 컴퓨터에서 실행할 명령 보기</summary>
+      <p>이 폴더를 터미널에서 열고 한 줄씩 실행합니다. <code>요구이력.json</code>을 열면 두 차례 검토가 순서대로 담겨 있습니다. 다음 명령으로 요구 한 건의 이력만 골라 봅니다.</p>
+      <label for="commands" class="meta">파일 저장과 이력 조회</label>
+      <textarea id="commands" class="terminal" readonly>python 06_요구이력_누적.py import 05_요구이력_예시.json --file 요구이력.json
+python 06_요구이력_누적.py import 07_요구이력_후속예시.json --file 요구이력.json
+python 06_요구이력_누적.py list --file 요구이력.json
+python 06_요구이력_누적.py history REQ-04 --file 요구이력.json</textarea>
+      <button class="button" type="button" data-copy="commands">명령 복사</button>
+    </details>
+    <div class="controls"><a class="button" href="06_요구이력_누적.py" download>Python 파일</a><a class="button" href="07_요구이력_후속예시.json" download>후속 검토 JSON</a><a class="button" href="09_요구이력_조회기록.json" download>최신 목록·변경 이력 JSON</a><a class="button primary" href="13_요구이력_누적예시.json" download>누적 결과 JSON</a><a class="button" href="04_시연과_검증안내.md">원본 대조·실행 안내</a></div>
+    <div class="handoff"><p><strong>과정 설계에 넘길 자료</strong>　검토한 요구 JSON을 첨부하고, ‘원본 대조 연습’은 학습목표로, ‘파일 접근권한’은 현업 준비사항으로 이어갑니다.</p></div>
+  </section>
+  <p class="status" id="status" role="status" aria-live="polite"></p>
+  <noscript><p>JavaScript를 켜면 근거와 이력 미리보기를 볼 수 있습니다. 파일과 실행 명령은 <a href="04_시연과_검증안내.md">안내 문서</a>에서 확인하세요.</p></noscript>
+</main>
+</body>
+</html>

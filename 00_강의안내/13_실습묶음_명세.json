@@ -1,0 +1,2434 @@
+{
+  "version": 1,
+  "source_repository": "https://github.com/01Chungee10/HRDLecture",
+  "source_revision": "6238c1cce369001bc633995cad21ebf957b6d33a",
+  "source_worktree_modified": false,
+  "course": "교원그룹 인재개발팀 · HRD 업무 수행과정에서 생성형 인공지능 활용하기",
+  "canonical_entry": "12_시연/00_강의안내/02_시연따라보기.html",
+  "scope": "선택 심화 5개를 포함한 현재 38개 강의 항목, 요청문, 입력 자료, 제공 결과, 리서치 스킬과 로컬 실행 자산",
+  "not_included": [
+    "이전 강의 작업 파일과 Git 이력",
+    "개인 결과와 계정 정보",
+    "프로그램 설치 파일",
+    "Python·R 패키지와 대형 모델 캐시"
+  ],
+  "transformed": [
+    "AGENTS.md",
+    "09_실습가이드/05_로컬실행.py",
+    "12_시연/01_교육동향조사/02_준비자료/09_사본과원본_대조.json",
+    "12_시연/06_교육결과분석/06_확장사례/00_복사검증.json",
+    "11_시연강의/08_디자인/00_디자인적용기준.md"
+  ],
+  "files": [
+    {
+      "path": ".agents/skills/literature-review/LICENSE.md",
+      "sha256": "09b02a3c9df3053c55531d503357a9c7cde275970e6c3ceaa1ddf5f0e90b40c1",
+      "bytes": 1068
+    },
+    {
+      "path": ".agents/skills/literature-review/SKILL.md",
+      "sha256": "16a9e85bcdcb9bb859e1646bf836e51b22900445ba2e367d8d75be05b5a5cba8",
+      "bytes": 12869
+    },
+    {
+      "path": ".agents/skills/literature-review/UPSTREAM.json",
+      "sha256": "54254b36769345a789a0e705241f9062e60670c443949d11666d8324b9df582f",
+      "bytes": 3453
+    },
+    {
+      "path": ".agents/skills/literature-review/assets/review_template.md",
+      "sha256": "08671516976d01a7004f8ae7c944a50c253877504720c15d5fa24eed90889819",
+      "bytes": 13769
+    },
+    {
+      "path": ".agents/skills/literature-review/references/citation_styles.md",
+      "sha256": "2a50e43b18c2fff781e04406deb66186ba8f91ed28af32004aba63c63dcc1789",
+      "bytes": 7627
+    },
+    {
+      "path": ".agents/skills/literature-review/references/core_workflow.md",
+      "sha256": "4d63f1087c98efeec7c7bf622bed6e0456a9c7c3defe584995917f2de6f2c601",
+      "bytes": 11876
+    },
+    {
+      "path": ".agents/skills/literature-review/references/database_strategies.md",
+      "sha256": "24b56cd88128a9016520ed6b5e2abb79e19dc9b86cbf064927e9056aa1504f48",
+      "bytes": 10431
+    },
+    {
+      "path": ".agents/skills/literature-review/references/example_workflow.md",
+      "sha256": "86336c42f78ff282430a6cdd2282a99562cc9d5e46b62e70a33bd839f9ab726a",
+      "bytes": 3078
+    },
+    {
+      "path": ".agents/skills/literature-review/references/search_and_citation.md",
+      "sha256": "f33d671351989ee86066b9a21bdbf630a1f60001ada92fda4c942006d37b74fe",
+      "bytes": 4685
+    },
+    {
+      "path": ".agents/skills/literature-review/scripts/generate_pdf.py",
+      "sha256": "0ba1b16b196b64d4966e5f055a289f0c17e3579a84254abe47ff63be95b4f136",
+      "bytes": 4990
+    },
+    {
+      "path": ".agents/skills/literature-review/scripts/generate_schematic.py",
+      "sha256": "0c81ce099d5ab9aa3d3c486aa9bd3e81ee1117e18a54db14bb0a68de61eaa4bc",
+      "bytes": 7782
+    },
+    {
+      "path": ".agents/skills/literature-review/scripts/generate_schematic_ai.py",
+      "sha256": "7316f2df92f442b8c60a5dd2bd8b504e17449d4be89352e5af24be2239700046",
+      "bytes": 35684
+    },
+    {
+      "path": ".agents/skills/literature-review/scripts/search_databases.py",
+      "sha256": "76f47fd18ca28df4985ffc6d30d5ad659e67c8058bb3de8f385c2443752f4eaf",
+      "bytes": 8769
+    },
+    {
+      "path": ".agents/skills/literature-review/scripts/verify_citations.py",
+      "sha256": "4c8e8377718ddd47e9cd7cef706935b04910af5d13bfd920970dcf41d4ef3706",
+      "bytes": 9960
+    },
+    {
+      "path": ".gitattributes",
+      "sha256": "66d7e974ba93e5eb8677e2bc8d9e35b05209041632d4637623ecc8069f170dcf",
+      "bytes": 428
+    },
+    {
+      "path": ".github/workflows/verify.yml",
+      "sha256": "0275fd554478886ea3ccdae018bd32422eea81c7db676300ffb9712299b42892",
+      "bytes": 694
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "a453768333bdf371ee94c49ed8aee492b31e0205eec520a34dcd621f9dd291e7",
+      "bytes": 325
+    },
+    {
+      "path": "00_Start_Windows.cmd",
+      "sha256": "6bbd57c8503bca81316ca5b4d7d2afae97a0781550ea1332e98b42ebf2a0b1d7",
+      "bytes": 2719
+    },
+    {
+      "path": "00_강의안내/11_Windows_시연준비.ps1",
+      "sha256": "47fd10caf5af0a848b1be6766961202a092a848dd7696047973e4cc23446ae6f",
+      "bytes": 3058
+    },
+    {
+      "path": "00_강의안내/12_Windows_시연안내.md",
+      "sha256": "b1f82f76e3d0b44547297eeefec5c9a6e62ef3258fe5f7947e88ebd95812edc2",
+      "bytes": 10839
+    },
+    {
+      "path": "00_강의안내/14_실습자료_확인.py",
+      "sha256": "bc7250946ce03c1b5992c1ecc2920a1f4a89279064054088f00ba3d9bb41a296",
+      "bytes": 11362
+    },
+    {
+      "path": "00_시작하기.md",
+      "sha256": "37fe3c4268a623f81231de0d44625cebacbb970bda16eb0820145fc91ce320f0",
+      "bytes": 2197
+    },
+    {
+      "path": "08_실습산출물/05_AX시연/00_저장안내.md",
+      "sha256": "78ffc0c26f1a8e4539fb7e5f5036ffa3f90edd95dd1c583cf4e4cddf309a4c04",
+      "bytes": 576
+    },
+    {
+      "path": "09_실습가이드/05_로컬실행.py",
+      "sha256": "174a1cb46ca4f12009944d52a6dff2c2b978a8f8d0219c377a654924884bae32",
+      "bytes": 3336
+    },
+    {
+      "path": "09_실습가이드/24_오픈소스_고지.txt",
+      "sha256": "063344d58bd09a9b7b364a74afad742b891b061e588f48354152199d2e864a4e",
+      "bytes": 20471
+    },
+    {
+      "path": "11_시연강의/08_디자인/00_디자인적용기준.md",
+      "sha256": "f35999f555f2ad9720bca67d417dced8226ae86b2517192946c7a02b136bb870",
+      "bytes": 2881
+    },
+    {
+      "path": "11_시연강의/08_디자인/01_교원테마.css",
+      "sha256": "898d69863c50069ce3aefefea9565eb377c490ab91e223a5602c05c2733c0e37",
+      "bytes": 2425
+    },
+    {
+      "path": "11_시연강의/08_디자인/02_NotoSansKR.woff2",
+      "sha256": "f484190a87503ac2af2cf9771ec35122128453fe0cd92f4368117562d99547e6",
+      "bytes": 3908716
+    },
+    {
+      "path": "11_시연강의/08_디자인/03_OFL.txt",
+      "sha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+      "bytes": 4388
+    },
+    {
+      "path": "11_시연강의/08_디자인/05_Astryx보완.css",
+      "sha256": "cf76516267cdd3ca66a4012974544924d8f028e7336ebbcb42abe36784a55960",
+      "bytes": 401
+    },
+    {
+      "path": "11_시연강의/08_디자인/06_AstryxUI.js",
+      "sha256": "bbea3dd56672bbd1eab49d3cb131739d13ee73f336056d2981b5421964bc5215",
+      "bytes": 563043
+    },
+    {
+      "path": "11_시연강의/08_디자인/07_AstryxUI.css",
+      "sha256": "3580fb1e837b2173cddbe5ed3ede0be6511bba98f1767a620c96a9a0b2303bf1",
+      "bytes": 328169
+    },
+    {
+      "path": "11_시연강의/09_강사소개/01_프로필.jpg",
+      "sha256": "731d7e525aa01e24901240b6df13213535e080e7af862d8b762addafb471af7b",
+      "bytes": 77456
+    },
+    {
+      "path": "12_시연/00_강의안내/01_시연흐름.json",
+      "sha256": "68fdd710ec1ec6f5ca1510cdb5d00b3e75f1f9aea9859d40ea7084b2eea4d392",
+      "bytes": 129715
+    },
+    {
+      "path": "12_시연/00_강의안내/01_진행안내.md",
+      "sha256": "53b477f9ed470121cf5bf11b70268b20825338f684e33f6b7f0a781f67a13f52",
+      "bytes": 3275
+    },
+    {
+      "path": "12_시연/00_강의안내/02_시연따라보기.html",
+      "sha256": "49ed683cf3d918cab5a083e99f3a77f824f4192667be1e3f92d839ff1dc3b901",
+      "bytes": 4017
+    },
+    {
+      "path": "12_시연/00_강의안내/03_진행방법.md",
+      "sha256": "5be6b6522a5b0d11d4fbe44d8e863f3f41b930658fe522175232294e94dc928e",
+      "bytes": 1189
+    },
+    {
+      "path": "12_시연/00_강의안내/04_환경과복습.md",
+      "sha256": "cb85b4feeb462a1d23f6685b8570b034b8581556efd00d4df6e4bd56d5b7f6e5",
+      "bytes": 3873
+    },
+    {
+      "path": "12_시연/00_강의안내/07_시연흐름.js",
+      "sha256": "eef4bf583e5b5875cfaa146c2887639946927a6cacc96f8643e89b44694e43ec",
+      "bytes": 129826
+    },
+    {
+      "path": "12_시연/00_강의안내/08_시연화면.css",
+      "sha256": "cc0651359a20e72981a7b9fc6006c5de4851ac40dc8d850ee219cb4891da9130",
+      "bytes": 22543
+    },
+    {
+      "path": "12_시연/00_강의안내/09_시연앱.js",
+      "sha256": "f42365f0b67c8a828c579a885ce83880eacde69caf90f9d0def66ca4764a2b9e",
+      "bytes": 26900
+    },
+    {
+      "path": "12_시연/00_강의안내/12_원자료_대조표.md",
+      "sha256": "3a9de0caf139bfc45e0fa2b2cf78e002b1ac4dc6e09c4cb7cbb5dd5bcf095bc3",
+      "bytes": 1363
+    },
+    {
+      "path": "12_시연/00_강의안내/13_단계별AI활용.html",
+      "sha256": "0a37bc5bfb55a3806a2b7f13a5454a55cc2b2de091dc005a887544157f300aa2",
+      "bytes": 16437
+    },
+    {
+      "path": "12_시연/00_강의안내/14_예외판단_삽화.jpg",
+      "sha256": "ee056ec84b3f4e9cdb78f4e645f3f89af5d68fa1d3c6a884e593ba6444279598",
+      "bytes": 66304
+    },
+    {
+      "path": "12_시연/00_강의안내/15_실무자동화와역량설계.html",
+      "sha256": "88fc2ed7f127068cfb63858284aa6641f3741925f425380c70def7669db44aad",
+      "bytes": 10512
+    },
+    {
+      "path": "12_시연/00_강의안내/16_직무역량_예시.json",
+      "sha256": "5faab525a47f375d71d6cbbe81b7f047416a3d9da06b41c3fe74319ad4c5c166",
+      "bytes": 2020
+    },
+    {
+      "path": "12_시연/00_강의안내/17_조작화면/00_Windows_VS코드_실습폴더.png",
+      "sha256": "47c8efaecd20972a23bf9fa791fe6181651d14b4250385422112371c2cbe66bb",
+      "bytes": 220081
+    },
+    {
+      "path": "12_시연/00_강의안내/17_조작화면/00_화면목록.json",
+      "sha256": "add57a35750ab1a967489fba12635c3ae158e116903d299efae2ae37e40ca440",
+      "bytes": 5740
+    },
+    {
+      "path": "12_시연/00_강의안내/17_조작화면/01_Windows_교원그룹_보도자료.png",
+      "sha256": "52131f3a5ac8d549a4fc7261bac625553a85641ba8dbee8daa4c4c5e9efb6aff",
+      "bytes": 115052
+    },
+    {
+      "path": "12_시연/00_강의안내/17_조작화면/02_Windows_엑셀_업무기록선택.png",
+      "sha256": "3adf2c00ba23f33009906ce4a2b9a8ddc1217b7271ca2b8e5843e10284e7a7dd",
+      "bytes": 71110
+    },
+    {
+      "path": "12_시연/00_강의안내/17_조작화면/03_Windows_설계요청문과_설계안.png",
+      "sha256": "5feb6cf22b07cac516007e0d0b3193ed2f5bf609a6d3c3712f3a59517f5483e1",
+      "bytes": 266849
+    },
+    {
+      "path": "12_시연/00_강의안내/17_조작화면/03_Windows_챗GPT_설계프롬프트.png",
+      "sha256": "476adb268d9b0e3cb90970ab9247533f337da54cb97e9da36f311e493f030b0f",
+      "bytes": 166585
+    },
+    {
+      "path": "12_시연/00_강의안내/17_조작화면/04_Windows_파워포인트_슬라이드5.png",
+      "sha256": "e1ffb3b847854fc6ee5795044e06239c4b8cff36220983fafbad7640dd0dc1b8",
+      "bytes": 134868
+    },
+    {
+      "path": "12_시연/00_강의안내/17_조작화면/05_Windows_엑셀멀티메일_본문.png",
+      "sha256": "17aa62e6113d973cea37aa0e1d6de2a7ec9b5fe2e40bf5fd428c577856f1c6ab",
+      "bytes": 87169
+    },
+    {
+      "path": "12_시연/00_강의안내/17_조작화면/05_Windows_엑셀멀티메일_수신자.png",
+      "sha256": "b0c969addf164434f5c2b05a8b65d709f19d80de3fe0e61cf618649ea44baa68",
+      "bytes": 67634
+    },
+    {
+      "path": "12_시연/00_강의안내/17_조작화면/06_Windows_터미널_후기군집실행.png",
+      "sha256": "e5cee64466e0c8f6ab0966e92f0a031d8d245a2016cdfc1bfe4e4ecca7074c07",
+      "bytes": 49981
+    },
+    {
+      "path": "12_시연/00_강의안내/17_조작화면/07_Windows_워드_최종결과보고서.png",
+      "sha256": "01ff9513c2b8ae23b04741dcbd357d150b95f18a60bfba77f8cffeb58bc03c25",
+      "bytes": 110954
+    },
+    {
+      "path": "12_시연/00_강의안내/18_통합강의본문.js",
+      "sha256": "ee58d2c5e404fa7cf32052c3bfe9e1432a073f02118185bb6a8de19c3687c72f",
+      "bytes": 530413
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/audio/narration.mp3",
+      "sha256": "2ee2b11950df0e25bcb2ea5d2426134bb8e627bcf63f286e57558cbd56ea4b01",
+      "bytes": 7888813
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/css/player.css",
+      "sha256": "a449a7fe849940425d9973e15dc827d1677c0e14fd1f9d68774a627b32d40e0b",
+      "bytes": 7785
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/css/style.css",
+      "sha256": "1896b5e767c6023d4b026473f1325ae2800e0a2592c96db89b6b0791729c41a4",
+      "bytes": 1604
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/Pretendard-LICENSE.txt",
+      "sha256": "82e9c8a4b203261f10ddba1296422d64914ff3d4b7bd8a12896d03f0f088d70a",
+      "bytes": 4816
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/PretendardVariable.woff2",
+      "sha256": "9599f12fd42fc0bce1cd50b47a0c022e108d7aa64dd0d1bb0ed44f3282d900b4",
+      "bytes": 2057688
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/d2coding/D2Coding-Ver1.3.3-20260725.ttf",
+      "sha256": "c064f343b5cfc131f083377ba606b748f9b61a5bbd89708e4010b9066dff5a24",
+      "bytes": 4185500
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/d2coding/D2CodingBold-Ver1.3.3-20260725.ttf",
+      "sha256": "770afd3304d03924a05744335315f9dbb51f30870a3e24b05ffba9abd2f9400f",
+      "bytes": 4359628
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/d2coding/OFL.txt",
+      "sha256": "1807e8dec4d65f474cbf9be39f5e2254ecb81702babc320749e272ea66ffcc69",
+      "bytes": 4511
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/LICENSE",
+      "sha256": "18aabf190848725e2576eefb5c29ba06aac1029d02132252a7f312eac2e50cf3",
+      "bytes": 4314
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-0-700-normal.woff2",
+      "sha256": "779d6399f11028512c2612e7646b14b5dff5411b7c2b312e86446e1fd8e5c3a0",
+      "bytes": 18700
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-1-700-normal.woff2",
+      "sha256": "1a2413e84803de9f7a16c6aea09c2346e5078b83882c710e63120ceb0d7d9011",
+      "bytes": 30164
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-10-700-normal.woff2",
+      "sha256": "9363c13eb53729fec21ccba6ee895304ccfcbffc7411438a42afcaaa4b0bdbad",
+      "bytes": 11268
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-100-700-normal.woff2",
+      "sha256": "1377d0d68dbd582f7a203a880e9ab36a192f651031bbafafe7d50067bfa93c61",
+      "bytes": 14492
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-101-700-normal.woff2",
+      "sha256": "467f9a592b4f379b742d99ea5b1756858855387e1b56f7d7d702f48517515797",
+      "bytes": 14560
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-102-700-normal.woff2",
+      "sha256": "cc38003bae8fc15f9ded66e405f41de4a8c182a8f858f2a7b5c2a4889508497c",
+      "bytes": 14196
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-103-700-normal.woff2",
+      "sha256": "c665fa50e3013b9b5184106d6151648c44426c475ccd089de94378c83880ecd3",
+      "bytes": 13772
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-104-700-normal.woff2",
+      "sha256": "6aadf1695599f73a9a4c285b965c8b077c44b2b33824f08a3087ef1e173116a8",
+      "bytes": 15744
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-105-700-normal.woff2",
+      "sha256": "d995223fb8fd523bf3f32f592832874c3651e1e1d48613d5792b8f70dec9a3e8",
+      "bytes": 14096
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-106-700-normal.woff2",
+      "sha256": "aee75ef122711d524b16660fd2370bcb96035328b6f91a82527ebfbc72fe6a25",
+      "bytes": 13624
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-107-700-normal.woff2",
+      "sha256": "1271d61c64d116d7211935860d162ee93c2ff9c68166b71ef2a9e7e73342cd1f",
+      "bytes": 10608
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-108-700-normal.woff2",
+      "sha256": "1185a73d72aa0d2a0afab99caaf555aae35adfe991e7b8c1220b1768739e799e",
+      "bytes": 11060
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-109-700-normal.woff2",
+      "sha256": "b30f3f2c49ebaa9c85cca37223efa22facd21d12aac36c32a2d9b1b72b348960",
+      "bytes": 9924
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-11-700-normal.woff2",
+      "sha256": "d21f3c1e2c732ba94a0346dbdf26c934a8648e99c19cf55c56dc3ce704ad4db1",
+      "bytes": 11148
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-110-700-normal.woff2",
+      "sha256": "4bb9ab5ebdc710480d0d43c7fcc120aca8e0ef52806fe37d7d86fd193b5dbf07",
+      "bytes": 9668
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-111-700-normal.woff2",
+      "sha256": "c22b2919cb412645bb06fb73aea0c76ecc5cf57428e6aefad89ee32bc0e099a5",
+      "bytes": 9744
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-112-700-normal.woff2",
+      "sha256": "eeb7c8d9ad8212499ecd2376b95cb52ae0afc89cba2433a89e07b8eacd866d80",
+      "bytes": 9180
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-113-700-normal.woff2",
+      "sha256": "3d4f64a0209c523712007af5a616f2999bf4872658fcff5d2cfe79e80f2fe65b",
+      "bytes": 9140
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-114-700-normal.woff2",
+      "sha256": "610f4522c4c0cc2b1a7f5cfd59c7c44892747a1f713681941a2984c77fadc339",
+      "bytes": 9156
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-115-700-normal.woff2",
+      "sha256": "c683b59455a35492551acbc4c1b2085abb58629e416d8f5f0b4e2d0481b5421d",
+      "bytes": 8972
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-116-700-normal.woff2",
+      "sha256": "d1513f5c73f35f9d7f30431e96c1b27bd31b5fe0c43d9bdff2f4880f8000c273",
+      "bytes": 9012
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-117-700-normal.woff2",
+      "sha256": "1e04234107323edf86a7cfb8717474c645b6828eb340fea3369f33244f1f3203",
+      "bytes": 8016
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-118-700-normal.woff2",
+      "sha256": "9857ad1aff1eea630b78579f286c90de4d4cf70d92e435c19af914f831465698",
+      "bytes": 8036
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-119-700-normal.woff2",
+      "sha256": "a556f1c607d936e60386c937dd5767a087d56e7055346e034ba1fde8ae680adb",
+      "bytes": 9112
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-12-700-normal.woff2",
+      "sha256": "befd351931de46a4564e823975bb6609af07a0b4556bf9147e7c9b13f1b96646",
+      "bytes": 12224
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-13-700-normal.woff2",
+      "sha256": "24b8b7a2fed25a13351da85e87836dfdf92ebb5a331eeddba9b72919de20b17f",
+      "bytes": 12108
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-14-700-normal.woff2",
+      "sha256": "99a2eb2d4a72df8e77df5736b9b1f44bba928c378dfff8c228a5af8b3799bd34",
+      "bytes": 11748
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-15-700-normal.woff2",
+      "sha256": "35e397dc6090ac3418f0756089e93d024c0072574f306dfe6dd6d6f01973b97c",
+      "bytes": 11800
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-16-700-normal.woff2",
+      "sha256": "89bb936485e1a5d1c5c33d457c583b45cf86bf4bfce2925122321af4c831acf5",
+      "bytes": 11044
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-17-700-normal.woff2",
+      "sha256": "5cfefee6cf6dc72a85edfeb43dbd3ff53d1d38c6bd30a3fb5b1fd3a25f331f52",
+      "bytes": 12068
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-18-700-normal.woff2",
+      "sha256": "5021cf41034f7832e5a21877f3eedfc4faecee157c1efc7abe5258ca86d4c3e7",
+      "bytes": 10968
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-19-700-normal.woff2",
+      "sha256": "0d9355ad30a13673452209535cb01ae1d05fe2859d6a42d80e5520af0a75656e",
+      "bytes": 13064
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-2-700-normal.woff2",
+      "sha256": "3d4f3fefee8ac838aedf0524759931a36fabefc9089b41ca262d52036bde43b4",
+      "bytes": 19336
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-20-700-normal.woff2",
+      "sha256": "907571818ded562b26a427b4f16c17311537bee3d1a48ce99b876ff838eaf39e",
+      "bytes": 13428
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-21-700-normal.woff2",
+      "sha256": "d119a03598f3bfd5d873ee69aa15b1dd4d4481c0ff278c92748b0d149ee2b2f7",
+      "bytes": 11920
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-22-700-normal.woff2",
+      "sha256": "966d04fee572f05c7a8500df4a342a131a8896fb0ae496036fdae89784f2eb23",
+      "bytes": 12460
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-23-700-normal.woff2",
+      "sha256": "840e02dd7453661b73b85820dca52298dcd85c00b4dc5f345470b4580c745baf",
+      "bytes": 12624
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-24-700-normal.woff2",
+      "sha256": "4c90b3ab4ba037b83bd980f7361d0c70cab8fd7288c2a117653388f9651488c6",
+      "bytes": 13116
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-25-700-normal.woff2",
+      "sha256": "0b41ca998656f74ed08a751d769d31ccbea3e21dce42da4f1b72c52da8a8d5ea",
+      "bytes": 10392
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-26-700-normal.woff2",
+      "sha256": "4aee923f4fc0d1f3836395dca2ac463c6dc68da657d77ed00bd5db75727c4238",
+      "bytes": 13376
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-27-700-normal.woff2",
+      "sha256": "a18b3bd87de72b3535b87edd58a45030aeaf68b5eb9264e3e5ec69befe1afed0",
+      "bytes": 12824
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-28-700-normal.woff2",
+      "sha256": "52acd94888c01d04d27f0d9a3abaa6a287496633ffd1a89b1c3acd6b6f0430ea",
+      "bytes": 11412
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-29-700-normal.woff2",
+      "sha256": "f135ab160d92ad3c298a33c14068a9e854d4f8da6e05b295ae8a54c4b38d807e",
+      "bytes": 12248
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-3-700-normal.woff2",
+      "sha256": "efa95343246199ab5179bfa18510e2280db4385c4b7e5bec1d07efa9faa7bcac",
+      "bytes": 13020
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-30-700-normal.woff2",
+      "sha256": "44256709623ddbd6ac388e95ba8fd8a6d6833d60369c03fd80e26ebd72ec2f00",
+      "bytes": 12624
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-31-700-normal.woff2",
+      "sha256": "cead5826bd11138418aecc0c057ab05929ad11253db02e0885ac4ef6f20612e6",
+      "bytes": 12232
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-32-700-normal.woff2",
+      "sha256": "a04434bd16bc678f1d997f506a1eec5eb9020b9396fb9c2e7fdffcc3c6bceb6c",
+      "bytes": 14184
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-33-700-normal.woff2",
+      "sha256": "cf3eb81b4703cec301b6338695af5117ffb9072c25a899e1bee22bc6368aa02f",
+      "bytes": 13100
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-34-700-normal.woff2",
+      "sha256": "e0b173b523b5c1f2d98f9aa8a2ed0686225fdedf4b8a3f225d0267f558252d09",
+      "bytes": 11224
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-35-700-normal.woff2",
+      "sha256": "34d9cf9eb55199b68aa54fa2dd56361b17a6cb007712374ae943a0781ca2b1d1",
+      "bytes": 11480
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-36-700-normal.woff2",
+      "sha256": "782d206161fc50f706bb4231976fd4d82a8b08543b8dc86d4b2f08cd9c99415a",
+      "bytes": 11856
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-37-700-normal.woff2",
+      "sha256": "ea8f968c92f9709554b6a3787f8291f5ad1566fcab41fe5c5d2a64436730f4c6",
+      "bytes": 11904
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-38-700-normal.woff2",
+      "sha256": "1f1d0d36ae245b8ce215492902e4299014141c8172567d19b01e14976957856e",
+      "bytes": 9732
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-39-700-normal.woff2",
+      "sha256": "2938659be9cd1a8f0cf2583cd4af166c946e276767a76aa66cf0258119308d43",
+      "bytes": 11720
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-4-700-normal.woff2",
+      "sha256": "058820288b728d42bfd0a3af9428a682f73175e0980b10b2f27d107c9808e505",
+      "bytes": 12452
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-40-700-normal.woff2",
+      "sha256": "d75e184d0260db9bc95d4632467a59ad43ff4988534a3d4d3f3484285e518106",
+      "bytes": 11488
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-41-700-normal.woff2",
+      "sha256": "9c5dfbf32a4b976ed97ecf2f09394ea0663d07242ee77f6c9d4f885ee176f03b",
+      "bytes": 10228
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-42-700-normal.woff2",
+      "sha256": "9af3bd3c3eacc404957648fc8836efa239082161388cf113eb79a3bef6d0706e",
+      "bytes": 11052
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-43-700-normal.woff2",
+      "sha256": "767be98d73b17e635c9df1dd6183aaf07a1b18428b130938f0824ba2dbd8442c",
+      "bytes": 11496
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-44-700-normal.woff2",
+      "sha256": "8ac38039666c087f3c7e29b03465b73dba3c8fcf7f7868292cedaec3240fa573",
+      "bytes": 10332
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-45-700-normal.woff2",
+      "sha256": "7ae942ff11a1dc75bec23ea6f54840a17a86106c79035298ff2f835103fe042b",
+      "bytes": 10836
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-46-700-normal.woff2",
+      "sha256": "48ace6942d7a52b609a928463e8cf722ec01bfde4e57d2a6f2aeeceb9a1fee0e",
+      "bytes": 11476
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-47-700-normal.woff2",
+      "sha256": "bd7be78aafd022375f88cb2547dee5c912f408eeaaae1c7bd78775a0f7e6d5c9",
+      "bytes": 11860
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-48-700-normal.woff2",
+      "sha256": "f4ce53a18b5ff237ecb6d29a8c18123f939bfb93b5463cbbb2a4d919252c0cb7",
+      "bytes": 12020
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-49-700-normal.woff2",
+      "sha256": "a7c8578a04964012bddfb0c4901f190c89fc3e3a0507833631672a319e27e9fa",
+      "bytes": 11948
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-5-700-normal.woff2",
+      "sha256": "3244487ea374aa24475f6132a80a63d7d164f0ce7e05aa458f710cf94686dc52",
+      "bytes": 10920
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-50-700-normal.woff2",
+      "sha256": "ff2f54c60b6efb7775f0ea7c36f1585b53dc624a9694c32faaeb5e1ae478967f",
+      "bytes": 11200
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-51-700-normal.woff2",
+      "sha256": "a8438126af234c47071e09bfd07bd6188032dd733a907f26629a2613112d537a",
+      "bytes": 10272
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-52-700-normal.woff2",
+      "sha256": "7ce6f449044e9666e77fa3c3d46199330c95858fb9f9529d15b04b3c41cf724f",
+      "bytes": 11824
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-53-700-normal.woff2",
+      "sha256": "29174b9cd7fcba03c14074346ef06ed2cb93cd355a32a8ae6fdd92c363fe39b5",
+      "bytes": 11512
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-54-700-normal.woff2",
+      "sha256": "c67110189e26e81657c00e81d310947896bffc7fcab6918344be5ba38aab18ab",
+      "bytes": 11400
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-55-700-normal.woff2",
+      "sha256": "e25fda0c68c42fe552fdaca33d56362cc993c0663eaea0a3bfe0f9f7c1d32747",
+      "bytes": 11172
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-56-700-normal.woff2",
+      "sha256": "cc379c23aafea8cff035f3b1f634eca5b31b765642225a2af9f82b002e0014ff",
+      "bytes": 11564
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-57-700-normal.woff2",
+      "sha256": "ad97659af1c200889c2b249fa82af0e89badaf34ee141fc95b642b9e405324a3",
+      "bytes": 11512
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-58-700-normal.woff2",
+      "sha256": "e05063b2fc01af5768efe6e9545b1cfa20fc76d22b5d5f98570667f57b7bd0cb",
+      "bytes": 12068
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-59-700-normal.woff2",
+      "sha256": "f07a746294c31557522a2a7d243d990c81b15fa45cce8f9e82674e9d962d7aa4",
+      "bytes": 13472
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-6-700-normal.woff2",
+      "sha256": "56b95d25d6a5af339b9932aca743452dde658edf20cde8f01d5303d4e1e27eb7",
+      "bytes": 11204
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-60-700-normal.woff2",
+      "sha256": "c28d5ac5792f8e50c9f52d670b4f4f453984d336635df070f87f20c2466d48ef",
+      "bytes": 12812
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-61-700-normal.woff2",
+      "sha256": "6ee5719adcfaa81fe841ab200f79a28151d7736c14d40ca2e4e6ab4314425b47",
+      "bytes": 12796
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-62-700-normal.woff2",
+      "sha256": "b6f9ad36ce766de551ee020cfaff760fbdbbd92edc6a4065b750dd6b7d501df1",
+      "bytes": 11572
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-63-700-normal.woff2",
+      "sha256": "c4c36a315ab49869f6f679cafb179be4e64f4ff0ef2e697de08c269423af2ddb",
+      "bytes": 11396
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-64-700-normal.woff2",
+      "sha256": "5ea88b609ef6b37f764ad71ae200029f554259bc4e2da112424135ff32cee2eb",
+      "bytes": 9944
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-65-700-normal.woff2",
+      "sha256": "6d927eb6a436f220f4b370a8f379d14b22903b961ecfa2fc66bc161ac7b92d53",
+      "bytes": 34872
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-66-700-normal.woff2",
+      "sha256": "7e7b49ecb06a92d161b092537d0ac0c4d8278fadb335ee9d3f534391904e860f",
+      "bytes": 30428
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-67-700-normal.woff2",
+      "sha256": "fb2194aa480991478df428219ad57e933d862e164cdbad8bf34bc20b53f542fb",
+      "bytes": 26256
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-68-700-normal.woff2",
+      "sha256": "efc59790dacbfa94ef618c96f8e56e74fec69615b56e8ca65de78eefa15115fe",
+      "bytes": 28004
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-69-700-normal.woff2",
+      "sha256": "334775b653f05bf0fabf998fa14df4aa6ae97033326d185990d6aa85bcd24d5a",
+      "bytes": 26384
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-7-700-normal.woff2",
+      "sha256": "a7e6da33f2cef3b0ca70b26027742ec83fcc0a27437e3915fa126526728f5b9c",
+      "bytes": 11156
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-70-700-normal.woff2",
+      "sha256": "0dbb1b5004f84586b4588603b049bd10fabc2f857506d0193397fc2f1a381344",
+      "bytes": 25808
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-700.css",
+      "sha256": "7f2c33b58e66a01385421f2ac56599c135a738296dfa5aab5ea283c9b51d866d",
+      "bytes": 84222
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-71-700-normal.woff2",
+      "sha256": "ab6eed3e8967c6b27d1ec1da4b7828e56ea3cfb201f12bad88b840ef7dbf7006",
+      "bytes": 30916
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-72-700-normal.woff2",
+      "sha256": "4fbb639f42f046079c4317ede262ed989cef93274c615de0e9a95aac71211cb7",
+      "bytes": 24824
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-73-700-normal.woff2",
+      "sha256": "75c74540f3e335cb559465cb9c691ae4c038fb0379401c57f47ed21d97b0b3d4",
+      "bytes": 27100
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-74-700-normal.woff2",
+      "sha256": "fc805ed35469c5df3f647bd07dbdf154c0b20664a6bda1e25463f3f4634c4716",
+      "bytes": 29212
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-75-700-normal.woff2",
+      "sha256": "14d261b437b9911b7ea757d16da7268a5bad54e45dd7e10a6bba9eb6cca11928",
+      "bytes": 30648
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-76-700-normal.woff2",
+      "sha256": "fcfe51d57698a62b2ecacc7c1ba3d6b693d5d6ad59c1be9a79fdff2e4bb77ad5",
+      "bytes": 26244
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-77-700-normal.woff2",
+      "sha256": "ec8bc901ac02c9d074a476474d1be843f1d1a0379eda85fff929e018d8a85d3b",
+      "bytes": 28580
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-78-700-normal.woff2",
+      "sha256": "64067a3bc89634604b41afc69c03bcc411d780826a58310166e89a048827b9bb",
+      "bytes": 26288
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-79-700-normal.woff2",
+      "sha256": "e479d6b86a47a65c6ea78126541f4e09bda51b5b8e5c03bcd451caea180cd1e6",
+      "bytes": 32956
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-8-700-normal.woff2",
+      "sha256": "7416749ff1e08895a9d021cfad009a6c77362578910456f73da21d77b50ea23e",
+      "bytes": 10452
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-80-700-normal.woff2",
+      "sha256": "78ee287d4ae245d2234c07d5e13b9b89102cab63758d004608e32926a9d91a7a",
+      "bytes": 27552
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-81-700-normal.woff2",
+      "sha256": "8f193bec9f0b2e8276bdbc8e6c288c03dccecfcc3b1ea22a493197c88bb77e54",
+      "bytes": 26104
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-82-700-normal.woff2",
+      "sha256": "cf837e3cdd75045b15a3ef2218454d74061a42283a0d0199c795a9e649db6642",
+      "bytes": 27124
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-83-700-normal.woff2",
+      "sha256": "5d35f60e66d9d3fd6b59e8ab199269dc04b72903a8105b895d1c6a8caf51535d",
+      "bytes": 22040
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-84-700-normal.woff2",
+      "sha256": "99f7c34a2721d803095db24cebe33835ec75d814c7ec83e0750fa22f897a6ed8",
+      "bytes": 29420
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-85-700-normal.woff2",
+      "sha256": "bbd0353b99fa3840244ac11362242da06f94b404286ac84cfaadb412cf39ed43",
+      "bytes": 28360
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-86-700-normal.woff2",
+      "sha256": "67bfd1973fbe325b83c6c917d1b58acce0786ab33032c2731c5d9e2d676c256e",
+      "bytes": 27844
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-87-700-normal.woff2",
+      "sha256": "b2318127453bef1424015f25bf5d338fe0717c25628b73e779a472c126f8a4e2",
+      "bytes": 24284
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-88-700-normal.woff2",
+      "sha256": "2b559d211e70202c97061a1d770dd54a1548a069dc3f4a8f09ca757d3f6c17ec",
+      "bytes": 25000
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-89-700-normal.woff2",
+      "sha256": "5f3daf1094ba23210a45d5824969c94670f4e715adaa5dae04623df28e0efd1a",
+      "bytes": 24804
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-9-700-normal.woff2",
+      "sha256": "5287711b3fbfadd97b11a1eb3794a5de5ff69637531992e464303c5dbeb86dc6",
+      "bytes": 12216
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-90-700-normal.woff2",
+      "sha256": "718a59dd4b5a8453314b6da3076286bdd5f90a4c7ab1730f9b7ff4b3b336a306",
+      "bytes": 22600
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-91-700-normal.woff2",
+      "sha256": "38987ae71f0390736215fba0eb26c6cd08fe67525e5abc83368e328bf85c81f8",
+      "bytes": 24208
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-92-700-normal.woff2",
+      "sha256": "3063cae1b0c7a28248200e618a2242d8175e3cb97bdec0261edfba61bb086e53",
+      "bytes": 22900
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-93-700-normal.woff2",
+      "sha256": "7366d1a4414f3082cbde99552546fdb7c6cd44c3efaf1585947ca6ff4b21e101",
+      "bytes": 15588
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-94-700-normal.woff2",
+      "sha256": "fa8bab773fd2daa00b68927f4cf5ac89a368706a411183c685f2bcbe4800a4a0",
+      "bytes": 10328
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-95-700-normal.woff2",
+      "sha256": "fcfb495edf85aadc84e38f9db65687d264274185f66a9d37f1e674bf82603863",
+      "bytes": 28952
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-96-700-normal.woff2",
+      "sha256": "bd896bb2d254968a038383a4204daeb709a6085b29d451b93626c8145faaecaf",
+      "bytes": 12528
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-97-700-normal.woff2",
+      "sha256": "baa7ea6873e9c90c1c41bc09a887dcbb6b1bc23576429e1fe56f5afda7669141",
+      "bytes": 7568
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-98-700-normal.woff2",
+      "sha256": "c54720ce9c4037aaabc0be7cd4bc2c66fd9168c361a6f0d96ab29b4c45cc4066",
+      "bytes": 6664
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-99-700-normal.woff2",
+      "sha256": "a338b12a309e802a43fcbbfbcc2699776a94e9db42c19e8b884b1785d48ad294",
+      "bytes": 9076
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-cyrillic-700-normal.woff2",
+      "sha256": "5dad3b1542944260feab7e6c807e62ccbb49031e7a21c39fb81e75deb1a22dd9",
+      "bytes": 5352
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-latin-700-normal.woff2",
+      "sha256": "452945755d9531ef349b9fe01cb54e77c1f3c933e999f6088d77a44b2456b5a6",
+      "bytes": 13812
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-latin-ext-700-normal.woff2",
+      "sha256": "4bcc7d14afd5d766c0579bd67c088600e9b3e054b889346fdaa8e28732dc0311",
+      "bytes": 4524
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/fonts/noto-sans-kr/noto-sans-kr-vietnamese-700-normal.woff2",
+      "sha256": "25da07a33fa0d08b946186f8c73f1660a504b7cafb3d873a959042a393bd3e23",
+      "bytes": 4764
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/index.html",
+      "sha256": "f7da7822fbf63280ebc69f85a5fb56131cf6e80bc3caffb3376b9c491f81ec46",
+      "bytes": 1234
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/js/cues.js",
+      "sha256": "221e1c877ce7fb17f06ba2f0d04ad10eeb305ff1f305a8213a6b173049b27670",
+      "bytes": 14895
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/js/player.js",
+      "sha256": "94202c2f7b34f3e29257eb80e30403496470e9c97685b19b0cbe2eabb6e5cf4d",
+      "bytes": 40040
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/js/scenes.js",
+      "sha256": "bee05fa49a0f34d988d7ac8b29477f1b485896e08ca60a13b3ee8597b7cb6290",
+      "bytes": 39545
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/js/sync.js",
+      "sha256": "b3eb8cd68c862fd4901cb20070ef7f10d7bc9bc795dfbd38fc95e3a3e6c4f74b",
+      "bytes": 107
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/vendor/gsap/CustomBounce.min.js",
+      "sha256": "e6c138934bbf4c25a0bfdba616aa6114da2641f86c9ee1fffdbf6b6f57ff0608",
+      "bytes": 2068
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/vendor/gsap/CustomEase.min.js",
+      "sha256": "466e426a5c60c21c94b15a30a3dffacac9bb39ce8f4e07d071d7d4bb1be43390",
+      "bytes": 7143
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/vendor/gsap/CustomWiggle.min.js",
+      "sha256": "606fa03b6e37dbf4d12c3237a1967c3ed9a016bbd1ac600bbe6621673c7935d6",
+      "bytes": 2274
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/vendor/gsap/DrawSVGPlugin.min.js",
+      "sha256": "beb19529f54c1212f1f5117d027be01afda2f363a4926d32aa979bc11140edc1",
+      "bytes": 4351
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/vendor/gsap/MorphSVGPlugin.min.js",
+      "sha256": "19c891a412240d8521b13330813d9b551ea5b0f707907c365ffecaf1dfa0f5cf",
+      "bytes": 21195
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/vendor/gsap/MotionPathPlugin.min.js",
+      "sha256": "ace44a07c6c179f5347d9b46a152d468e4c9f272ee0d68bf0354e00d60000693",
+      "bytes": 22002
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/vendor/gsap/SplitText.min.js",
+      "sha256": "419f7027a5f086a12cb7988736d8fdd3a6ed2200229661de25b6628ca7ced344",
+      "bytes": 7732
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/vendor/gsap/TextPlugin.min.js",
+      "sha256": "a24984fa1a33517b4c54c8b25b0bfd7aaf3df9fa7edba661e3bd496a671a2429",
+      "bytes": 10570
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/vendor/gsap/gsap.min.js",
+      "sha256": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
+      "bytes": 72927
+    },
+    {
+      "path": "12_시연/00_강의안내/20_강의아이콘.svg",
+      "sha256": "43b028f344785a87a448f1b3ad9614687042cac6e77a478e9288a631b659de37",
+      "bytes": 177
+    },
+    {
+      "path": "12_시연/00_강의안내/21_실무활용팁.md",
+      "sha256": "eea40102ca194ad02917c9c6a761575382a5639947c1edf3e773b8f2c68d649e",
+      "bytes": 11377
+    },
+    {
+      "path": "12_시연/00_강의안내/22_동향수집_설정양식.csv",
+      "sha256": "e7892de269eb77ee4910ccbaf206dc6386a7bb1d1fe25f3d6d07edac74530f82",
+      "bytes": 1222
+    },
+    {
+      "path": "12_시연/01_교육동향조사/01_진행안내.md",
+      "sha256": "169bb1bc03167ffe5c1036a750134bf95d89ac70ef63cfcb13e0e0e44ab4f1d5",
+      "bytes": 1566
+    },
+    {
+      "path": "12_시연/01_교육동향조사/02_준비자료/01_ILO_생성형AI와일자리_원문발췌.txt",
+      "sha256": "c8a1f09ff421abbbce2d29edd36ed2ac9d007211eacba8102974660331b2b643",
+      "bytes": 3460
+    },
+    {
+      "path": "12_시연/01_교육동향조사/02_준비자료/02_OECD_AI역량과훈련_원문발췌.txt",
+      "sha256": "c4a3b0fd6aaebf7adcb8a47974f6996b360e44b4f7f2d41620dd1f0c0d64da72",
+      "bytes": 3913
+    },
+    {
+      "path": "12_시연/01_교육동향조사/02_준비자료/03_고용노동부_AI기초역량_보도자료.txt",
+      "sha256": "8c0a77956f16ec1a988856773c95907fef0c499915ecdfa270746fcc43da6991",
+      "bytes": 6011
+    },
+    {
+      "path": "12_시연/01_교육동향조사/02_준비자료/04_고용노동부_보도자료원본.pdf",
+      "sha256": "d74da4b81a7078b154adbae8a9c295e088b4975b8db99bac774abada6dac17d6",
+      "bytes": 513375
+    },
+    {
+      "path": "12_시연/01_교육동향조사/02_준비자료/05_출처카드.md",
+      "sha256": "88a44a70814814bd850773bb4f74362ca667d8023b53c190665fad31e56d8a60",
+      "bytes": 5935
+    },
+    {
+      "path": "12_시연/01_교육동향조사/02_준비자료/06_조사질문.md",
+      "sha256": "5e4ccd9a918df37d03a79f85fd282dda1963cf3eea08d3714418b24415493af5",
+      "bytes": 1358
+    },
+    {
+      "path": "12_시연/01_교육동향조사/02_준비자료/07_공개리서치스킬/01_프로젝트스킬_준비.py",
+      "sha256": "bd51b881b0155d70d71c86559019400a77732226d1aa13f006f08b5840480bb8",
+      "bytes": 3760
+    },
+    {
+      "path": "12_시연/01_교육동향조사/02_준비자료/07_공개리서치스킬/02_고정원본_목록.json",
+      "sha256": "54254b36769345a789a0e705241f9062e60670c443949d11666d8324b9df582f",
+      "bytes": 3453
+    },
+    {
+      "path": "12_시연/01_교육동향조사/02_준비자료/07_공개리서치스킬/03_DOI확인대상.md",
+      "sha256": "f31bdfe26cf0dd83ca284a27e5f6dc06082d569c32dedc362f4f8c6b54158eb5",
+      "bytes": 635
+    },
+    {
+      "path": "12_시연/01_교육동향조사/02_준비자료/07_공개리서치스킬/04_의존성.txt",
+      "sha256": "0d0d2938e5443f318fc97363f42cffe3309df1b718cc2bf713263a68cb7bbee5",
+      "bytes": 17
+    },
+    {
+      "path": "12_시연/01_교육동향조사/02_준비자료/07_공개리서치스킬/literature-review/LICENSE.md",
+      "sha256": "09b02a3c9df3053c55531d503357a9c7cde275970e6c3ceaa1ddf5f0e90b40c1",
+      "bytes": 1068
+    },
+    {
+      "path": "12_시연/01_교육동향조사/02_준비자료/07_공개리서치스킬/literature-review/SKILL.md",
+      "sha256": "16a9e85bcdcb9bb859e1646bf836e51b22900445ba2e367d8d75be05b5a5cba8",
+      "bytes": 12869
+    },
+    {
+      "path": "12_시연/01_교육동향조사/02_준비자료/07_공개리서치스킬/literature-review/assets/review_template.md",
+      "sha256": "08671516976d01a7004f8ae7c944a50c253877504720c15d5fa24eed90889819",
+      "bytes": 13769
+    },
+    {
+      "path": "12_시연/01_교육동향조사/02_준비자료/07_공개리서치스킬/literature-review/references/citation_styles.md",
+      "sha256": "2a50e43b18c2fff781e04406deb66186ba8f91ed28af32004aba63c63dcc1789",
+      "bytes": 7627
+    },
+    {
+      "path": "12_시연/01_교육동향조사/02_준비자료/07_공개리서치스킬/literature-review/references/core_workflow.md",
+      "sha256": "4d63f1087c98efeec7c7bf622bed6e0456a9c7c3defe584995917f2de6f2c601",
+      "bytes": 11876
+    },
+    {
+      "path": "12_시연/01_교육동향조사/02_준비자료/07_공개리서치스킬/literature-review/references/database_strategies.md",
+      "sha256": "24b56cd88128a9016520ed6b5e2abb79e19dc9b86cbf064927e9056aa1504f48",
+      "bytes": 10431
+    },
+    {
+      "path": "12_시연/01_교육동향조사/02_준비자료/07_공개리서치스킬/literature-review/references/example_workflow.md",
+      "sha256": "86336c42f78ff282430a6cdd2282a99562cc9d5e46b62e70a33bd839f9ab726a",
+      "bytes": 3078
+    },
+    {
+      "path": "12_시연/01_교육동향조사/02_준비자료/07_공개리서치스킬/literature-review/references/search_and_citation.md",
+      "sha256": "f33d671351989ee86066b9a21bdbf630a1f60001ada92fda4c942006d37b74fe",
+      "bytes": 4685
+    },
+    {
+      "path": "12_시연/01_교육동향조사/02_준비자료/07_공개리서치스킬/literature-review/scripts/generate_pdf.py",
+      "sha256": "0ba1b16b196b64d4966e5f055a289f0c17e3579a84254abe47ff63be95b4f136",
+      "bytes": 4990
+    },
+    {
+      "path": "12_시연/01_교육동향조사/02_준비자료/07_공개리서치스킬/literature-review/scripts/generate_schematic.py",
+      "sha256": "0c81ce099d5ab9aa3d3c486aa9bd3e81ee1117e18a54db14bb0a68de61eaa4bc",
+      "bytes": 7782
+    },
+    {
+      "path": "12_시연/01_교육동향조사/02_준비자료/07_공개리서치스킬/literature-review/scripts/generate_schematic_ai.py",
+      "sha256": "7316f2df92f442b8c60a5dd2bd8b504e17449d4be89352e5af24be2239700046",
+      "bytes": 35684
+    },
+    {
+      "path": "12_시연/01_교육동향조사/02_준비자료/07_공개리서치스킬/literature-review/scripts/search_databases.py",
+      "sha256": "76f47fd18ca28df4985ffc6d30d5ad659e67c8058bb3de8f385c2443752f4eaf",
+      "bytes": 8769
+    },
+    {
+      "path": "12_시연/01_교육동향조사/02_준비자료/07_공개리서치스킬/literature-review/scripts/verify_citations.py",
+      "sha256": "4c8e8377718ddd47e9cd7cef706935b04910af5d13bfd920970dcf41d4ef3706",
+      "bytes": 9960
+    },
+    {
+      "path": "12_시연/01_교육동향조사/02_준비자료/09_사본과원본_대조.json",
+      "sha256": "e801b630b4aea34517f0fcc8f13c1764da158ef043cef28b309e0716e9f9b3c3",
+      "bytes": 2644
+    },
+    {
+      "path": "12_시연/01_교육동향조사/03_AI요청문.md",
+      "sha256": "71df03e44feeba62b22f2c7ec977dac3e8a4dd08db422d9af208e61def769c36",
+      "bytes": 6070
+    },
+    {
+      "path": "12_시연/01_교육동향조사/04_완성자료/01_교육동향_조사보고서.md",
+      "sha256": "c1993492bb8bb11f952769a5cd2a5e6fc9330afad21feb113ab309df7f5d25e0",
+      "bytes": 5708
+    },
+    {
+      "path": "12_시연/01_교육동향조사/05_직접실행하기.md",
+      "sha256": "d41fd3f33b58f5d5bacb080624df25c69040638535d2203696a506217e793f66",
+      "bytes": 3941
+    },
+    {
+      "path": "12_시연/02_교육요구분석/01_진행안내.md",
+      "sha256": "7464f460ab3f2c9ff7dad2465902e70306b62e50eb31bbb26392ccd44aea4578",
+      "bytes": 1741
+    },
+    {
+      "path": "12_시연/02_교육요구분석/02_준비자료/01_팀장과팀_사전명부.csv",
+      "sha256": "1921e2c7122965d6b23003411bf3fbf1634873f314c464b686cdd0272eb54dd3",
+      "bytes": 36365
+    },
+    {
+      "path": "12_시연/02_교육요구분석/02_준비자료/02_부서별_교육요청.csv",
+      "sha256": "e1b0a78521cc042632cac7a662fa251923d2db6ef93518f2b05512d0e6d0534c",
+      "bytes": 2815
+    },
+    {
+      "path": "12_시연/02_교육요구분석/02_준비자료/03_교육요구조사.csv",
+      "sha256": "d57073516cfb3b8410dac9c5110b3d7f0c8549de4aacac48b0b54e943c3c7011",
+      "bytes": 20604
+    },
+    {
+      "path": "12_시연/02_교육요구분석/02_준비자료/04_팀장_인터뷰.csv",
+      "sha256": "0bfd07c12aeef3433fd7c1f6377e3927545db48915cb91b4c16591fd7431eb86",
+      "bytes": 2308
+    },
+    {
+      "path": "12_시연/02_교육요구분석/02_준비자료/05_팀업무_사전기록.csv",
+      "sha256": "460edda6b3c4a9cc10e0892c75126824ebeb794120e16e50a06b9dab0f08129e",
+      "bytes": 157089
+    },
+    {
+      "path": "12_시연/02_교육요구분석/02_준비자료/06_업무지표_정의.csv",
+      "sha256": "7f9e59ae4004ec5658e66bd97cdf0875af0278d79e674f4b675b1aa9ce5fa0f1",
+      "bytes": 1731
+    },
+    {
+      "path": "12_시연/02_교육요구분석/02_준비자료/07_교육동향_조사보고서.md",
+      "sha256": "c1993492bb8bb11f952769a5cd2a5e6fc9330afad21feb113ab309df7f5d25e0",
+      "bytes": 5708
+    },
+    {
+      "path": "12_시연/02_교육요구분석/02_준비자료/08_분석조건.md",
+      "sha256": "52e9fddf253232a2cc5761cba1a57ce469536eb895543916af53908a024fdb58",
+      "bytes": 2812
+    },
+    {
+      "path": "12_시연/02_교육요구분석/03_AI요청문.md",
+      "sha256": "acfc8c9761b5631ff67b3849795b3664b84ed9d339f5a9db111885d0f0f824da",
+      "bytes": 7186
+    },
+    {
+      "path": "12_시연/02_교육요구분석/04_완성자료/01_교육요구분석_보고서.md",
+      "sha256": "7610c8294e3c14ba639467357cdec272e359949ad4139c0529fbad68eeaf079a",
+      "bytes": 9135
+    },
+    {
+      "path": "12_시연/02_교육요구분석/04_완성자료/02_개입선정_검토표.md",
+      "sha256": "c12d58aae99df7047bb12bc228a31a8d6382c392ab8ed086b49d5dcfc0e480ed",
+      "bytes": 5141
+    },
+    {
+      "path": "12_시연/02_교육요구분석/05_직접실행하기.md",
+      "sha256": "dad4c862d43980f4f1c25fd540515c98ba5d4f041df3787649fe419f4c46c2f8",
+      "bytes": 2093
+    },
+    {
+      "path": "12_시연/02_교육요구분석/06_요구분석실습/00_요구분석실습.html",
+      "sha256": "3ca6488a8c3c13347ff595456bd61de53f750f3f309ea9b1e8a0f1c83da3e59e",
+      "bytes": 16391
+    },
+    {
+      "path": "12_시연/02_교육요구분석/06_요구분석실습/01_설문과업무기록.xlsx",
+      "sha256": "b35ca119a6d175ee2930a9387f24f24352298ea5403253b614dddb48458f62ff",
+      "bytes": 8131
+    },
+    {
+      "path": "12_시연/02_교육요구분석/06_요구분석실습/02_교육의뢰.pptx",
+      "sha256": "7ff1c0a9c79e50c6992c3b028aa040f56f8a03d402a5cf4d289a65e6ce826d52",
+      "bytes": 28517
+    },
+    {
+      "path": "12_시연/02_교육요구분석/06_요구분석실습/03_면담발췌.pdf",
+      "sha256": "d7e477320312d4166b6fd0726cb9cfa07828fb95b4a01b8c19296a476aaf4f5f",
+      "bytes": 28511
+    },
+    {
+      "path": "12_시연/02_교육요구분석/06_요구분석실습/04_접근승인화면.png",
+      "sha256": "e4a7e3b6eb9fafabb9683e26c9f15eb33dbf4dedf315a368d2519f3eb7fe6760",
+      "bytes": 25061
+    },
+    {
+      "path": "12_시연/02_교육요구분석/06_요구분석실습/05_외부연구발췌.txt",
+      "sha256": "c8a1f09ff421abbbce2d29edd36ed2ac9d007211eacba8102974660331b2b643",
+      "bytes": 3460
+    },
+    {
+      "path": "12_시연/02_교육요구분석/06_요구분석실습/06_근거표_검토예시.csv",
+      "sha256": "a0a285398da80f03a290649a32959a772a25cf06e8cab8bb4c9f241aaaff396a",
+      "bytes": 1288
+    },
+    {
+      "path": "12_시연/02_교육요구분석/06_요구분석실습/07_원본대조_강사용.pptx",
+      "sha256": "ca1b9a27faeae2042aa1eecc706bf3e9ec7fa70b5d34d4af86219f844b14ba52",
+      "bytes": 30975
+    },
+    {
+      "path": "12_시연/02_교육요구분석/06_요구분석실습/08_원본대조_참가자활동지.html",
+      "sha256": "8d28a4150a48355f99261d1294cc0675bf7e09359134403a18ad54fcc17fd3dc",
+      "bytes": 2660
+    },
+    {
+      "path": "12_시연/02_교육요구분석/09_요구이력/01_요구이력_시연.html",
+      "sha256": "c37b9d8f4e86589e4884505c336364b7160e9069996a6ced47e9d14b96242dab",
+      "bytes": 9748
+    },
+    {
+      "path": "12_시연/02_교육요구분석/09_요구이력/02_실습파일/01_운영지원팀_교육요청서.docx",
+      "sha256": "a01abdfab8eac7b2ffa884acf085151de07bfe3d6bdab42f24a15dbd02b7c3ac",
+      "bytes": 35950
+    },
+    {
+      "path": "12_시연/02_교육요구분석/09_요구이력/02_실습파일/02_팀장_면담기록.hwpx",
+      "sha256": "9155e8a1813775013a8c710345a18b26440682580f22b8332590b7ffc8a50197",
+      "bytes": 7894
+    },
+    {
+      "path": "12_시연/02_교육요구분석/09_요구이력/03_요구이력_시스템지시문.md",
+      "sha256": "a8b2e37630834847c13b331f4f3c991dd2c88fd23bb06a848e5b8acb4782789b",
+      "bytes": 3317
+    },
+    {
+      "path": "12_시연/02_교육요구분석/09_요구이력/04_시연과_검증안내.md",
+      "sha256": "4efc450dee876a579bcfa8828290e393a47d4ce3c9ae81f597160d6e46454325",
+      "bytes": 3209
+    },
+    {
+      "path": "12_시연/02_교육요구분석/09_요구이력/05_요구이력_예시.json",
+      "sha256": "79caec7229dc9ff1b8a599c227426441edf895a1a34d57cfbdebee059b4479f0",
+      "bytes": 4221
+    },
+    {
+      "path": "12_시연/02_교육요구분석/09_요구이력/06_요구이력_누적.py",
+      "sha256": "9e21df793fcc6e8ea80fa4bc94f65c53f630f67fa36ae46c3477bde413c85d72",
+      "bytes": 8791
+    },
+    {
+      "path": "12_시연/02_교육요구분석/09_요구이력/07_요구이력_후속예시.json",
+      "sha256": "0a8015d8957a5469fa71eb768b819bcd3e512dc7302d04c0a0079c621e48deba",
+      "bytes": 709
+    },
+    {
+      "path": "12_시연/02_교육요구분석/09_요구이력/09_요구이력_조회기록.json",
+      "sha256": "2e8a3a98317b8ec85ed9eefd5d998974b65a245177fbdd72cd132a0df5f11901",
+      "bytes": 6627
+    },
+    {
+      "path": "12_시연/02_교육요구분석/09_요구이력/11_요구이력_시연자료.js",
+      "sha256": "09356fe3b2798915df00b11c93323b91ffe34f171bbe9a8bbac2b89918bace97",
+      "bytes": 17080
+    },
+    {
+      "path": "12_시연/02_교육요구분석/09_요구이력/12_요구이력_시연화면.js",
+      "sha256": "7812747b0a52aa096959af5e3a89a190ca2b2ccfdfdbe613f15714b7849a0bb9",
+      "bytes": 4025
+    },
+    {
+      "path": "12_시연/02_교육요구분석/09_요구이력/13_요구이력_누적예시.json",
+      "sha256": "1c5d692447fc5190f94d48d4db18e1ebd0d9dc6beabc5219c96753bf8cb7f1b9",
+      "bytes": 6113
+    },
+    {
+      "path": "12_시연/03_교육과정설계/01_진행안내.md",
+      "sha256": "590bd7f940278e04c048f786df82b3a33acc0fc07581ca7b8facf8f0481c0fe2",
+      "bytes": 1596
+    },
+    {
+      "path": "12_시연/03_교육과정설계/02_준비자료/01_교육요구분석_보고서.md",
+      "sha256": "7610c8294e3c14ba639467357cdec272e359949ad4139c0529fbad68eeaf079a",
+      "bytes": 9135
+    },
+    {
+      "path": "12_시연/03_교육과정설계/02_준비자료/02_개입선정_검토표.md",
+      "sha256": "c12d58aae99df7047bb12bc228a31a8d6382c392ab8ed086b49d5dcfc0e480ed",
+      "bytes": 5141
+    },
+    {
+      "path": "12_시연/03_교육과정설계/02_준비자료/03_교육설계조건.md",
+      "sha256": "1c63674968fe0a1cb4ee8890bd4ada333879a007da5ded20f2f68a1393e2c982",
+      "bytes": 3203
+    },
+    {
+      "path": "12_시연/03_교육과정설계/02_준비자료/04_교수학습_참고자료.md",
+      "sha256": "0e06a07642dbcd3721960b4624bf226b3862c0368e144ae29f03f08d616db803",
+      "bytes": 2421
+    },
+    {
+      "path": "12_시연/03_교육과정설계/02_준비자료/05_대표팀_업무자료.md",
+      "sha256": "8ca3655ee5be6ac8d7d87fb10b27ecfc7ebc60aae7f6b9d33158b41a854159cf",
+      "bytes": 2055
+    },
+    {
+      "path": "12_시연/03_교육과정설계/03_AI요청문.md",
+      "sha256": "aee4b34befa7c8b045b231262501aede6be785608c7bc079ccdc41e3612b4a85",
+      "bytes": 5566
+    },
+    {
+      "path": "12_시연/03_교육과정설계/04_완성자료/01_교육과정_설계안.md",
+      "sha256": "8cec8697e92cc94973bccc71ee6677ea3ab6d733de9e1e8a8b74343d8b6c5995",
+      "bytes": 9515
+    },
+    {
+      "path": "12_시연/03_교육과정설계/04_완성자료/02_대표학습구간_활동지.md",
+      "sha256": "a8585231801971f5859eef2be4578b7353570dae8ef7ccd0cde3f623c12d0689",
+      "bytes": 5702
+    },
+    {
+      "path": "12_시연/03_교육과정설계/04_완성자료/03_교육자료_구성.json",
+      "sha256": "874051f4873f70f72c432145e36c394fba832f642480b8a701bfff7bdb451d7e",
+      "bytes": 14582
+    },
+    {
+      "path": "12_시연/03_교육과정설계/05_직접실행하기.md",
+      "sha256": "fe50ff0e41da77057af2c257ac7df37b4587004b4050a7338627af1cef5e5ff4",
+      "bytes": 2181
+    },
+    {
+      "path": "12_시연/03_교육과정설계/06_분석기반_설계시연/01_교육설계_시연.html",
+      "sha256": "9a01cb2221c21bffc0519146094e58b051ab88a5808a65ef007c4ee7ba742803",
+      "bytes": 7393
+    },
+    {
+      "path": "12_시연/03_교육과정설계/06_분석기반_설계시연/02_교육설계_요청문.md",
+      "sha256": "ccfea6e0e2c6eec9aded6c27a4e2d538929f0195f44115097abba92dedd011c8",
+      "bytes": 1734
+    },
+    {
+      "path": "12_시연/03_교육과정설계/06_분석기반_설계시연/03_교육설계_예시.json",
+      "sha256": "f7e2b7215eca39c6e656602b9936a6f5395ff9d598b7293d2433d8a3c478751d",
+      "bytes": 2402
+    },
+    {
+      "path": "12_시연/04_교육자료제작/01_진행안내.md",
+      "sha256": "e236778644254435522633868a0a7fd68b15d65ab34b0bff13b1a641bb3a6789",
+      "bytes": 1865
+    },
+    {
+      "path": "12_시연/04_교육자료제작/02_준비자료/01_교육자료_구성.json",
+      "sha256": "874051f4873f70f72c432145e36c394fba832f642480b8a701bfff7bdb451d7e",
+      "bytes": 14582
+    },
+    {
+      "path": "12_시연/04_교육자료제작/02_준비자료/02_교육과정_설계안.md",
+      "sha256": "8cec8697e92cc94973bccc71ee6677ea3ab6d733de9e1e8a8b74343d8b6c5995",
+      "bytes": 9515
+    },
+    {
+      "path": "12_시연/04_교육자료제작/02_준비자료/03_대표팀_기초자료.csv",
+      "sha256": "3f571bd6f9771f92e2f8a4d29f37c205efa97d2983921973c1a7d7c690ba94b7",
+      "bytes": 426
+    },
+    {
+      "path": "12_시연/04_교육자료제작/02_준비자료/04_AX과제선정_빈활동지.md",
+      "sha256": "c684a4de3d9ae46599d3250bb29efc9f1e2c324b78c7106f006a030cdf998b1e",
+      "bytes": 1680
+    },
+    {
+      "path": "12_시연/04_교육자료제작/03_AI요청문.md",
+      "sha256": "4e43b6fa2c5d30ec1298e71c9943830943e5db0fb31d1597782e035df6e57fef",
+      "bytes": 3626
+    },
+    {
+      "path": "12_시연/04_교육자료제작/04_완성자료/01_AX과제선정_강의자료.pptx",
+      "sha256": "aae3a7d84bf86076bd12c54926dba6248a30deafea889ae4cb08e00f160c3fb5",
+      "bytes": 58812
+    },
+    {
+      "path": "12_시연/04_교육자료제작/04_완성자료/02_AX과제선정_학습활동.html",
+      "sha256": "952fa6d2e03b0f9ee38b87badc0810036d85331571bb5d32af33637f5f6ffe50",
+      "bytes": 6174997
+    },
+    {
+      "path": "12_시연/04_교육자료제작/04_완성자료/03_제작기록.md",
+      "sha256": "259ad7ed9cbab55080474f924157237ca0b702a3ead7d88526c7fcca8c876dc8",
+      "bytes": 1198
+    },
+    {
+      "path": "12_시연/04_교육자료제작/05_직접실행하기.md",
+      "sha256": "a99623e72acaeb6edb5a0f92d2f5fec9c065fb7fd137215aa2295c0f7003adfb",
+      "bytes": 2613
+    },
+    {
+      "path": "12_시연/04_교육자료제작/06_제작도구/01_HTML자료_생성.py",
+      "sha256": "69a6db75c859f5535ba1e03515f712cf994ac375a6d4d954604c9f8801ca0654",
+      "bytes": 23583
+    },
+    {
+      "path": "12_시연/04_교육자료제작/07_콘텐츠제작_시연/01_콘텐츠제작_시연.html",
+      "sha256": "8ce29d71e5938a3c7872294bc3c5b530559b5900de792c213b355a533c50e252",
+      "bytes": 21112
+    },
+    {
+      "path": "12_시연/04_교육자료제작/07_콘텐츠제작_시연/02_월간보고_낭독대본.txt",
+      "sha256": "c04d7495603f049cb7585e4f214c35ea85c089be13ec66c23da226dcfd9cbc3a",
+      "bytes": 673
+    },
+    {
+      "path": "12_시연/04_교육자료제작/07_콘텐츠제작_시연/03_로컬음성_생성.ps1",
+      "sha256": "5303bc9446a67990556cf404b58e558bb3a9977d880c4db0723ad41f12381708",
+      "bytes": 1233
+    },
+    {
+      "path": "12_시연/04_교육자료제작/07_콘텐츠제작_시연/04_OpenAI_음성변환.py",
+      "sha256": "8768116ecc3b1428d7711efbac8e1d006ad05cbfea51466ef987e665176c3f48",
+      "bytes": 2412
+    },
+    {
+      "path": "12_시연/04_교육자료제작/07_콘텐츠제작_시연/06_오디오오버뷰_소스.txt",
+      "sha256": "b89aa3b9920419a2ef6b09f18acd91fe9d6d8ffaea303fc207276912c8ad9487",
+      "bytes": 1235
+    },
+    {
+      "path": "12_시연/04_교육자료제작/07_콘텐츠제작_시연/07_한국어_음성예시.mp3",
+      "sha256": "048faf7ca21b21990f092edcb82efff40f886eacf2a7e109dd97ef5a69e13fdb",
+      "bytes": 20288
+    },
+    {
+      "path": "12_시연/04_교육자료제작/07_혼합문서시연/00_월간보고실습.html",
+      "sha256": "1979a202ae5f7dd28a8b5e3a6c79b6b8cd4ded3dab14a4f9d4dca2748d7151b6",
+      "bytes": 8797
+    },
+    {
+      "path": "12_시연/04_교육자료제작/07_혼합문서시연/01_승인집계.pdf",
+      "sha256": "3fdb7f296bab4aad384fd57a70ed4ed3d98e7002d42d0b34ef2dcc787fbccbe4",
+      "bytes": 1510
+    },
+    {
+      "path": "12_시연/04_교육자료제작/07_혼합문서시연/02_중간회의.pptx",
+      "sha256": "5056f18b4a7ea028d56e9b663d5c6dc6c5a0acf0d5a2e4de7131120d5db8f7d1",
+      "bytes": 28397
+    },
+    {
+      "path": "12_시연/04_교육자료제작/07_혼합문서시연/03_비용명세.xlsx",
+      "sha256": "6ee9fd9096c149d2d935b10aa82a0b6d6e0d09600e4e41996e814e5190f73c57",
+      "bytes": 4976
+    },
+    {
+      "path": "12_시연/04_교육자료제작/07_혼합문서시연/04_반품접수.png",
+      "sha256": "8ebc26d3432c4f5a894e7c58be4ad01ace915e7cbbbd26b100d47894745a691f",
+      "bytes": 7891
+    },
+    {
+      "path": "12_시연/04_교육자료제작/07_혼합문서시연/05_표준양식.csv",
+      "sha256": "2970de30fd025e8d1bb68250e0ef4a4743f725140a1ed5fede1a7bb1e33a58d9",
+      "bytes": 98
+    },
+    {
+      "path": "12_시연/04_교육자료제작/07_혼합문서시연/06_대조완료표.csv",
+      "sha256": "787fc2cb0009122941a152e59d1dddc44bd82b4b1fd68395d3c7425297df2bb5",
+      "bytes": 593
+    },
+    {
+      "path": "12_시연/04_교육자료제작/07_혼합문서시연/07_두화면운영.html",
+      "sha256": "055ddba9d97e7ef2bdc9c432a474d0b88923282795870d7cb92b41e68f441a0a",
+      "bytes": 3971
+    },
+    {
+      "path": "12_시연/05_교육운영/01_진행안내.md",
+      "sha256": "84d10d6cf2d9dcca7604dc5c0b60b37b8fa478f0047cae03a77559d9cd923d15",
+      "bytes": 1922
+    },
+    {
+      "path": "12_시연/05_교육운영/02_준비자료/01_운영안내_초안.md",
+      "sha256": "640b130deca19409a853dc8ef6d0eb8654d42604278a9871508242ea8d29b811",
+      "bytes": 2616
+    },
+    {
+      "path": "12_시연/05_교육운영/02_준비자료/02_운영검토목록.md",
+      "sha256": "838c2b485ad5f39e05e24b4459b2f05de361ffaa88113f3aeb9297d18c4d56a2",
+      "bytes": 1384
+    },
+    {
+      "path": "12_시연/05_교육운영/02_준비자료/03_기존운영화면.html.txt",
+      "sha256": "df5115b325d77a3f70d7a59df7e53c47a00a5c77cadb756705e22655217c5c57",
+      "bytes": 12624
+    },
+    {
+      "path": "12_시연/05_교육운영/02_준비자료/04_기존운영.js.txt",
+      "sha256": "b9433f772c24f7ec6c79e0ccb5ee7754f3d9f514e25cf767711b65d8b08530d2",
+      "bytes": 17957
+    },
+    {
+      "path": "12_시연/05_교육운영/02_준비자료/05_기존화면.css.txt",
+      "sha256": "f53a930f84406b2e7b67adf88b07e0fae54309a93a76d08710e03bc6eb55e34d",
+      "bytes": 12106
+    },
+    {
+      "path": "12_시연/05_교육운영/02_준비자료/06_운영기록_요약양식.md",
+      "sha256": "e3ad756d4172371b09e8eab0044de70045952eebbfa1f4a396061a94b3fd67ea",
+      "bytes": 1082
+    },
+    {
+      "path": "12_시연/05_교육운영/03_AI요청문.md",
+      "sha256": "e52ba2c208db7541ade6cd05bf16019c5e44e7ac5698c83a304b13ffdbe8f107",
+      "bytes": 4354
+    },
+    {
+      "path": "12_시연/05_교육운영/04_완성자료/01_교육운영페이지.html",
+      "sha256": "8a08e7f908c2b5bf2290d0c7e76b57aca57ec8c1145153b8504917e1d35f33f4",
+      "bytes": 14273
+    },
+    {
+      "path": "12_시연/05_교육운영/04_완성자료/02_운영.js",
+      "sha256": "81653aa19316c5adaa51b65f913d762aa23f6daac7987ab6b2e8d08db1c3d06c",
+      "bytes": 18082
+    },
+    {
+      "path": "12_시연/05_교육운영/04_완성자료/03_화면.css",
+      "sha256": "f53a930f84406b2e7b67adf88b07e0fae54309a93a76d08710e03bc6eb55e34d",
+      "bytes": 12106
+    },
+    {
+      "path": "12_시연/05_교육운영/04_완성자료/04_데이터베이스.sql",
+      "sha256": "6867d51e8793967f504851b5d94501905f6cda832c6d2a257830aef0376dc919",
+      "bytes": 11177
+    },
+    {
+      "path": "12_시연/05_교육운영/04_완성자료/05_공개설정.js",
+      "sha256": "33d995a32a9726b0caa0004ec4ea6ad25efe3a8652d4b68092c5b2c6e6ac542e",
+      "bytes": 223
+    },
+    {
+      "path": "12_시연/05_교육운영/04_완성자료/06_Supabase클라이언트.js",
+      "sha256": "f4ecff4984ca1bd13d6132f7529a5fc942d7397905b48c6b9de3eccefe3a846e",
+      "bytes": 228025
+    },
+    {
+      "path": "12_시연/05_교육운영/04_완성자료/07_오픈소스고지.txt",
+      "sha256": "63366de2d81649e4a60c7a97d4760d1bc4471601a7faa9f99cde71bdfd38b254",
+      "bytes": 7685
+    },
+    {
+      "path": "12_시연/05_교육운영/04_완성자료/08_AX운영보완.css",
+      "sha256": "17f1285957ef3e1333b6b784072281b7cf9bb62136a06667e8958b60f264fdf9",
+      "bytes": 1855
+    },
+    {
+      "path": "12_시연/05_교육운영/04_완성자료/09_AX운영보완.js",
+      "sha256": "057c2b4769dc4e2894863c0a3513f2c519d37c548259ec5bfd3675a7b6c2208f",
+      "bytes": 770
+    },
+    {
+      "path": "12_시연/05_교육운영/04_완성자료/12_워크숍안내.html",
+      "sha256": "5328584b4ff427e2ffe4e16325ffb6025072d42bce1a3cbdb6670d7865182893",
+      "bytes": 6562
+    },
+    {
+      "path": "12_시연/05_교육운영/05_직접실행하기.md",
+      "sha256": "6187a4e2f31c0bfac369e77ee2319abc0d45140eb071673a99d5a928a4ff4551",
+      "bytes": 2054
+    },
+    {
+      "path": "12_시연/05_교육운영/07_운영페이지_시연/01_워크숍_운영시연.html",
+      "sha256": "d54e8c2c965c818650612f0ce4f6277964e7d0fab944153e3ea535b266d0fe7f",
+      "bytes": 16764
+    },
+    {
+      "path": "12_시연/05_교육운영/07_운영페이지_시연/02_개인화_메일시연.html",
+      "sha256": "b675d5dae77e2131a54d38c391693f526677dd2caf30e474870be728508e9d7c",
+      "bytes": 25687
+    },
+    {
+      "path": "12_시연/06_교육결과분석/01_진행안내.md",
+      "sha256": "e90687b4cd4bfcdb070e4374f11891cfbdd0b86169c28e61487c61639ab5cab6",
+      "bytes": 2959
+    },
+    {
+      "path": "12_시연/06_교육결과분석/02_준비자료/01_교육참여.csv",
+      "sha256": "34b981ae54f64974d304820a5450dafcf9f65141b4cdacc1b6eb079b766cb4fb",
+      "bytes": 23646
+    },
+    {
+      "path": "12_시연/06_교육결과분석/02_준비자료/02_교육후_설문.csv",
+      "sha256": "04726aff8edab5178f5d34ec58aa0e843243c63704ce9df22189544f97737e4a",
+      "bytes": 12570
+    },
+    {
+      "path": "12_시연/06_교육결과분석/02_준비자료/03_다면평가.csv",
+      "sha256": "aabf1a8039f8f43983462e73f5afa339340c348c2beb55698766061b866395a0",
+      "bytes": 1116304
+    },
+    {
+      "path": "12_시연/06_교육결과분석/02_준비자료/04_행동점수_패널.csv",
+      "sha256": "d66b021e511fd89b190ad2a4c0c972751d389a3a20d3a7416f781be52661b809",
+      "bytes": 169741
+    },
+    {
+      "path": "12_시연/06_교육결과분석/02_준비자료/05_팀업무지표_패널.csv",
+      "sha256": "f68ec890a1a3abbe09ed65ec4d01b0b4559f5e123d6a8cb5edcfc4ab5b6cedc3",
+      "bytes": 209574
+    },
+    {
+      "path": "12_시연/06_교육결과분석/02_준비자료/06_사전명부_분석용.csv",
+      "sha256": "1921e2c7122965d6b23003411bf3fbf1634873f314c464b686cdd0272eb54dd3",
+      "bytes": 36365
+    },
+    {
+      "path": "12_시연/06_교육결과분석/02_준비자료/07_변수와분석기준.md",
+      "sha256": "8ba31ab58b16603308a19fdfe65395780ccbf873f7875895ec70d3fdb5f61e68",
+      "bytes": 8045
+    },
+    {
+      "path": "12_시연/06_교육결과분석/03_AI요청문.md",
+      "sha256": "46b682d9fd1a54d59a3abd7143756425352a46ee940d7cd18a95040ffec3b168",
+      "bytes": 8958
+    },
+    {
+      "path": "12_시연/06_교육결과분석/04_완성자료/01_평가요약.json",
+      "sha256": "6f64fac93ff633f68752d12a4a92902632b791a1dea422d639684cd6767ff448",
+      "bytes": 32980
+    },
+    {
+      "path": "12_시연/06_교육결과분석/04_완성자료/02_질문별_결과해설.md",
+      "sha256": "c76bb93cdd2184adca9720f154a08a3981ea35cf1cf9d19bf28613ad454511fd",
+      "bytes": 8943
+    },
+    {
+      "path": "12_시연/06_교육결과분석/04_완성자료/02_평가질문별결과.html",
+      "sha256": "1f649ac13ddc1ed4364699677109a58efa5468cdb0e9f231563796ad401782b5",
+      "bytes": 21840
+    },
+    {
+      "path": "12_시연/06_교육결과분석/04_완성자료/03_반응_문항별집계.csv",
+      "sha256": "f20633efc1291fc54e45e3cc1a36d8c119025ee4fe46d9199d79e721feb9809c",
+      "bytes": 979
+    },
+    {
+      "path": "12_시연/06_교육결과분석/04_완성자료/04_반응_원문검토초안.csv",
+      "sha256": "91cd932a8bd7099a98d509c4822ed25364f7a431fe3056eed0a5686c026d198d",
+      "bytes": 13244
+    },
+    {
+      "path": "12_시연/06_교육결과분석/04_완성자료/05_성향점수와선택상태.csv",
+      "sha256": "6b44ea160a4b1cfe1ca6a4053419d8f1f0cdf813acb49b1d3b560f610a04087d",
+      "bytes": 51617
+    },
+    {
+      "path": "12_시연/06_교육결과분석/04_완성자료/06_고정매칭쌍.csv",
+      "sha256": "2fbb69d52ce6ff3b80e597f9027cbb4c81bf9a0f5f9e59d6522a92f7c3973927",
+      "bytes": 2757
+    },
+    {
+      "path": "12_시연/06_교육결과분석/04_완성자료/07_공변량균형.csv",
+      "sha256": "547473bfbdd18ec79618db5adb45f43ab31df7bbe00a89e80035cdcc4b3b21ea",
+      "bytes": 6831
+    },
+    {
+      "path": "12_시연/06_교육결과분석/04_완성자료/08_질문별_변화차이.csv",
+      "sha256": "a7c5eeb89177e03748ab31b517dc9ab798211c21e3f6804a17807962a4c1b3b5",
+      "bytes": 4069
+    },
+    {
+      "path": "12_시연/06_교육결과분석/04_완성자료/09_회귀계수.csv",
+      "sha256": "4b2723a907f0b348d2568a5d1330e6bfc89695a5d9a86dc99c3b6e66381af522",
+      "bytes": 1180
+    },
+    {
+      "path": "12_시연/06_교육결과분석/04_완성자료/10_표본과결측.csv",
+      "sha256": "d68f12f504133d2fa8fbc2e10d33692c882e13d177d37ea508670b63d7bb8f75",
+      "bytes": 531
+    },
+    {
+      "path": "12_시연/06_교육결과분석/04_완성자료/11_원자료재채점검증.json",
+      "sha256": "00f90bceaa0a1797a096542aa168064e7daeeb8bee88441c5adafddc1e0a8c76",
+      "bytes": 168
+    },
+    {
+      "path": "12_시연/06_교육결과분석/04_완성자료/13_독립검증.json",
+      "sha256": "8165b255554b3ecee3d325c08fedafedcb2a851fbf1294f8711f71ec249c7279",
+      "bytes": 714
+    },
+    {
+      "path": "12_시연/06_교육결과분석/04_완성자료/14_실제실행기록.json",
+      "sha256": "83798ac937a42806e9dcd33fc7a4847d8352654b2f13c6d90c8dfe372945d0db",
+      "bytes": 3456
+    },
+    {
+      "path": "12_시연/06_교육결과분석/04_완성자료/15_가정민감도.csv",
+      "sha256": "494abc5117710c14cc0e1401ed40e8ea5787430aa1cb4fa84bf85c86209ed87c",
+      "bytes": 1095
+    },
+    {
+      "path": "12_시연/06_교육결과분석/04_완성자료/16_행동_완전관측쌍.csv",
+      "sha256": "87b7e5c007c64fa4db13768fcf49ca3a678743d244e7ce3686f40218fc14c13b",
+      "bytes": 3172
+    },
+    {
+      "path": "12_시연/06_교육결과분석/04_완성자료/17_생산성_완전관측쌍.csv",
+      "sha256": "a7db95c37e861933549f9c535b2bd1c172932260d4106f575a36632ad1f62c6a",
+      "bytes": 3113
+    },
+    {
+      "path": "12_시연/06_교육결과분석/04_완성자료/18_다면과목표별_기술통계.csv",
+      "sha256": "fb3393c78752d1b8dc29e70990d7a2d8d18ecb3ef8c8c1a35c21053275bbb67b",
+      "bytes": 3937
+    },
+    {
+      "path": "12_시연/06_교육결과분석/04_완성자료/20_반응.png",
+      "sha256": "a2136f3cec44936ccfd0b9b36ad9dbbd1b2a9ab275046ff73f4238a60f9c40a0",
+      "bytes": 50138
+    },
+    {
+      "path": "12_시연/06_교육결과분석/04_완성자료/20_반응.svg",
+      "sha256": "947438b15d5ce8537b4eac8df4fb530f954e05e29e896ed4e4af64401ad2eb67",
+      "bytes": 57253
+    },
+    {
+      "path": "12_시연/06_교육결과분석/04_완성자료/21_균형.png",
+      "sha256": "e672aff70f7493d63723ca993b8a52ad2e07926775406c64e43d50a011d96c1e",
+      "bytes": 80588
+    },
+    {
+      "path": "12_시연/06_교육결과분석/04_완성자료/21_균형.svg",
+      "sha256": "4ea1333b0ea7347cc8c85e2c17048b93f570ce47bfb1c74b423c9881cf4896d3",
+      "bytes": 77294
+    },
+    {
+      "path": "12_시연/06_교육결과분석/04_완성자료/22_행동변화.png",
+      "sha256": "79279802b455a17da574f93fc89e3a645890e379f86041bc691a47353ff6d05b",
+      "bytes": 53404
+    },
+    {
+      "path": "12_시연/06_교육결과분석/04_완성자료/22_행동변화.svg",
+      "sha256": "a4fea1273bf4c30ff010dba19b55bb44fa641e16b2723eb850a0fc2fa4045da1",
+      "bytes": 52338
+    },
+    {
+      "path": "12_시연/06_교육결과분석/04_완성자료/23_생산성변화.png",
+      "sha256": "fc72dc4ec395394fcd7db117ca63cd8c6342b7bf66ee87d63da661a0d8ba795a",
+      "bytes": 56956
+    },
+    {
+      "path": "12_시연/06_교육결과분석/04_완성자료/23_생산성변화.svg",
+      "sha256": "0bb69e08ef0f7364b763bae7d090e24a167abf858e9ab639b46fa211ef2318bc",
+      "bytes": 55988
+    },
+    {
+      "path": "12_시연/06_교육결과분석/04_완성자료/25_통합검증기록.json",
+      "sha256": "091cd6bdb2201eb478dda2d8ad9e56434634a90af305c56de12d46272b110beb",
+      "bytes": 2602
+    },
+    {
+      "path": "12_시연/06_교육결과분석/04_완성자료/26_확장사례요약.json",
+      "sha256": "dc91ea683a0edc208374799ae8bbf9410f15def9d66f0f8da356c78571590291",
+      "bytes": 9575
+    },
+    {
+      "path": "12_시연/06_교육결과분석/05_직접실행하기.md",
+      "sha256": "26d7d07019e5fbcc5863571f00529f2e2e5d9f023fb18ca788c49430959837e0",
+      "bytes": 3350
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_분석실행.py",
+      "sha256": "57809549ada18ecb4c1024ba81496b364ee6d9582881848e9a84854d50f45483",
+      "bytes": 45942
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/00_복사검증.json",
+      "sha256": "2f0a3e733949b6c0dfe6adcb71b275fb5636b69eb679750a7cc4157a88e1967d",
+      "bytes": 24323
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/00_확장사례_안내.md",
+      "sha256": "654dfb5dc406f8dcd858c86bbaac2ee2e109df0d2812c77249fd1f4d3889508a",
+      "bytes": 896
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/00_AX에서_읽는법.md",
+      "sha256": "baf1afb0a4d01cb5cb3d8030dea900580ca0c9c7b1198fa29f4fe6cfda802b2e",
+      "bytes": 2051
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/00_시연안내.md",
+      "sha256": "81552bd7865560d978232eea67ed730801aa0f22a97b634b5999853cd4ecb3d9",
+      "bytes": 4707
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/01_후기자료_생성.py",
+      "sha256": "12650e0fc2de933f61ff241b999b2fbb54668e8ebb201d920a56cc67ced3a490",
+      "bytes": 13500
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/02_교육후기.csv",
+      "sha256": "cb42b68912c88bc57d04dd5a6a6607359267a8777568f721578149183befdb66",
+      "bytes": 424039
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/03_전처리사전.csv",
+      "sha256": "e31062ffae3d62abbff473204beb40252a504d7365ad9ad6c245f863e0268e51",
+      "bytes": 1180
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/04_감정검토_예문.csv",
+      "sha256": "b01142d052676e2213da39c132355addab37f324a242b221786b668dca35d642",
+      "bytes": 1074
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/05_KOTE_실행.py",
+      "sha256": "2f562d72222ce40aba626c4e6cf74a558399f8632a99b339008a0111c971b604",
+      "bytes": 6559
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/06_STM_실행.R",
+      "sha256": "e9143ab888a0a4b79d05861cab8c1c7e92e5e29c1896aa4cdccc403e7d4f849e",
+      "bytes": 17547
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/01_KOTE/01_KOTE_문서별결과.json",
+      "sha256": "3121a01b6f2ac848e1a30d0a6cff17657dfc37948760d6ed574a5ea322879572",
+      "bytes": 1483106
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/01_KOTE/02_KOTE_감정별집계.csv",
+      "sha256": "e1acd35d6fdb64dcf73ac3c24b72d821007dac270362806901c8f4d53c579562",
+      "bytes": 1143
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/01_KOTE/03_KOTE_실행요약.json",
+      "sha256": "6fb8d1ce78ad4a243384154b1ac7c06cf2f53e5e260db5b5f1837f57e24ebdcd",
+      "bytes": 2223
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/02_STM/01_토픽_상위단어.csv",
+      "sha256": "32dc826d65dd393a7ae4e019dcb2f1912b5f0926d294d597428f1f908d353741",
+      "bytes": 725
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/02_STM/02_사전경험_토픽비중차이.csv",
+      "sha256": "b657a483315436d436f564d0d0fb6e15ac9c0ec49c0b24033763232050fec654",
+      "bytes": 299
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/02_STM/03_문서별토픽비중.csv",
+      "sha256": "05142fedc9a7761e5bc55d16554b781574db56d55f8f4535c9828cc3702be6de",
+      "bytes": 60358
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/02_STM/04_토픽별대표원문.csv",
+      "sha256": "c78963d8032f9323e9e7d5791d48cd6f495927073d2b6bb84020d63a0d57a6db",
+      "bytes": 5929
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/02_STM/05_직무별표현_별도모형.csv",
+      "sha256": "98ca609df772cc5da85665b6f0db1ab889d7c74607f0001803f98174b8eb4321",
+      "bytes": 783
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/02_STM/06_K비교_진단.csv",
+      "sha256": "558a8b4a0f3216084008ad7ad92adb6a8aa88ea9d7c5114bfcbbf5fe467001a7",
+      "bytes": 232
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/02_STM/08_R_실행환경.txt",
+      "sha256": "2baae2900c298c2703cc76755fcd0b83bfadc6f07cee879177419603fa1943ec",
+      "bytes": 947
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/02_STM/09_STM_실행요약.json",
+      "sha256": "19c9d3930660b025a95b1e8c712efd511c955b728aab2a5b2a705d25db8ee9ec",
+      "bytes": 3083
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/03_KOTE_예문/01_KOTE_문서별결과.json",
+      "sha256": "fd0255c855d065e6f9a093819dcc8b14bb1e78cf6aaa5d91724a9c5491eb4877",
+      "bytes": 16617
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/03_KOTE_예문/02_KOTE_감정별집계.csv",
+      "sha256": "46aa359de92efcc553780908416b8bb3a64f453d6793814dbb925fb42db0423d",
+      "bytes": 1021
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/03_KOTE_예문/03_KOTE_실행요약.json",
+      "sha256": "06c84142cdda3f8d777fe555e4f72220cd2be272c281c58f127b01f0d82b6f34",
+      "bytes": 2215
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/04_차트/01_KOTE_상위정서.png",
+      "sha256": "9a22bb4fbc3e118b87f24c340eff6445df4995ec157c088cff3379cd0b595707",
+      "bytes": 50265
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/04_차트/01_KOTE_상위정서.svg",
+      "sha256": "b3327d98bae16578a360cf867441dc7f1e42fd6d570eeafbe9cc5c3b441a33ab",
+      "bytes": 67348
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/04_차트/02_STM_사전경험차이.png",
+      "sha256": "20478f7a047c5b71d97642b43eb64685aa6c71311db848a9b55de552936b6a07",
+      "bytes": 37571
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/04_차트/02_STM_사전경험차이.svg",
+      "sha256": "06ee91f4126aa72d7cc8a2a4f71fea3adf9780363ee248c687630c7c1c6691ad",
+      "bytes": 52004
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/05_결합검토/01_문서별_정서토픽공변량.csv",
+      "sha256": "e222a3b513e41210b6aad3bc0e976b20b49bcf2c4eaa56579de47e4c110bf433",
+      "bytes": 112089
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/05_결합검토/02_집단별_기술요약.json",
+      "sha256": "f1a45f6d5ab903261089af7999c9e2ec950bb0e454b2e32ba1ceb56ed8cb25e1",
+      "bytes": 2483
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/08_결과화면_생성.py",
+      "sha256": "5f280963923f1a5224ce80637b5ceb12b5603d16fe74425a51315e85f6ac1740",
+      "bytes": 16393
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/09_생성기록.json",
+      "sha256": "590d03ab3c6c598e34257238c3efc1d84105309903c23c2ba5885c87dd4eeee4",
+      "bytes": 1229
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/10_텍스트결과보기.html",
+      "sha256": "0d28d2057106e0e7c491a251a9485abd54423a1b565dca1b49fc3df07f971433",
+      "bytes": 152945
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/11_변수사전.csv",
+      "sha256": "ec247f453daa4bbc79595d0c0562a58de64fa36ed60cac5a417a875f49dea85a",
+      "bytes": 1067
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/12_출처.json",
+      "sha256": "9cb6033b41915a3c840edab7a54b70d8daff13d4fc47bdcb0d73016f867878b0",
+      "bytes": 2209
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/13_결과검토_프롬프트.md",
+      "sha256": "5228346c85fc4bc7b5073b9b71f5f28fd36727e2b526b576c89d7bfcfd49aa21",
+      "bytes": 1801
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/14_Python_의존성.txt",
+      "sha256": "d1611e237868f7bd3026596bf199eb4468cac0076b982cd68c0537e7e0ee96be",
+      "bytes": 204
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/15_환경준비.md",
+      "sha256": "376afb919d9dc5ff57bee34bfe59364d28540d01057dc4912786d2d682ac343c",
+      "bytes": 2717
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/16_문서단위_결합.py",
+      "sha256": "a36d96dcb3bc779c809577411e228ff55957d6a4b9e8db975106ec478135132c",
+      "bytes": 3926
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/17_발표용핵심.json",
+      "sha256": "32544d588858b750cfdc8fe680a00fef663ec1eb2e95737eab22228e8dfd45be",
+      "bytes": 1606
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/18_실행검증.md",
+      "sha256": "b452430eea5040b2baae21e0104a040dbfd6e492a86ff60d23a3132247f61de4",
+      "bytes": 4908
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/02_지원자800명_기준점분석/00_AX에서_읽는법.md",
+      "sha256": "47b6e17d90c6dcb90fa3bd7d939b2f3e50f48de7b13607ab7abb963d74ba5d9e",
+      "bytes": 1615
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/02_지원자800명_기준점분석/00_RDD만_읽을요약.json",
+      "sha256": "fe0de49c50746f9a5481c53d7c03da21c4ed08a672d69640845d8d6e621f37d9",
+      "bytes": 2876
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/02_지원자800명_기준점분석/01_계량평가_실행.py",
+      "sha256": "9fe8fda7e74e32df6259e77bd85ae30c7a1fd6c5728fdab6439f5e0a6db9a574",
+      "bytes": 32796
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/02_지원자800명_기준점분석/02_RDD_실습자료_생성.py",
+      "sha256": "2a4e07836616fafc23b2f4f97f58aded22c89bda9bf53e4fa1a32202e54762d3",
+      "bytes": 4373
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/02_지원자800명_기준점분석/03_RDD_실습자료.csv",
+      "sha256": "fc8fcf8d5810c6f87fc32164235d201edf8acf445f90f24786c89559f8c5f40c",
+      "bytes": 108246
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/02_지원자800명_기준점분석/04_RDD_변수사전.csv",
+      "sha256": "1300cfe8130e1feb0cf79aed1e7a187b26deeeb22d689764891df34b5c81fbc7",
+      "bytes": 1021
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/02_지원자800명_기준점분석/05_방법과출처.md",
+      "sha256": "91eb37f4a2573713e56f932de01d543cd7a8ef05f0fd3ee62c879a68411b35a0",
+      "bytes": 5063
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/02_지원자800명_기준점분석/06_분석프롬프트.md",
+      "sha256": "536e66e97fae7b2c177c6488dbaa60643a81ee36ecb91c4de2e9236436857234",
+      "bytes": 4115
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/02_지원자800명_기준점분석/07_실행환경.txt",
+      "sha256": "de3b651ec987ed69720b4c8bb0074abe9a3873fb8be962de9720448253ce5eb6",
+      "bytes": 826
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/02_지원자800명_기준점분석/08_결과/01_발표용요약.json",
+      "sha256": "fcfc8c5bf0103da79f9b78648aaa5695d3fb6a0d8e7b66cd6543eae2b9dfe871",
+      "bytes": 19267
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/02_지원자800명_기준점분석/08_결과/03_RDD_대역폭비교.csv",
+      "sha256": "548bd1abd4cb68b559227a514576a6ac5de1cf63138f1fa7afc0b6fe4e7590ec",
+      "bytes": 618
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/02_지원자800명_기준점분석/08_결과/04_RDD_사전변수점검.csv",
+      "sha256": "1b0d63087bbdbf134ea7c76adb749bb83a5c49b5b9f75e9e1448f71245d2c183",
+      "bytes": 420
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/02_지원자800명_기준점분석/08_결과/13_RDD기준점.png",
+      "sha256": "48e1f474a8adc514dc4ddeef510f1c46d44157e7840cac8cb4c9e40ef6ca0b43",
+      "bytes": 93769
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/02_지원자800명_기준점분석/08_결과/13_RDD기준점.svg",
+      "sha256": "3baa3744b6de7f5841504f8fbc8d15a9686985a8682ea5dafcc7659f3aef1d48",
+      "bytes": 200824
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/02_지원자800명_기준점분석/08_결과/14_RDD대역폭.png",
+      "sha256": "eeed9da0291ae56e235b58a29da08a032b2cd6e18bf6e16a30e5a847d3c8ddf1",
+      "bytes": 47372
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/02_지원자800명_기준점분석/08_결과/14_RDD대역폭.svg",
+      "sha256": "22338e9f0cf44425dcf0bdd9e80c8aaa3292ee1619d8bdb1000d09b6ce76984c",
+      "bytes": 71670
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/02_지원자800명_기준점분석/08_결과/17_재현검증.json",
+      "sha256": "0fa8a2273a89c3cf0503106d1d48087e8008b1064c9b716c599b254625d35d3b",
+      "bytes": 394
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/02_지원자800명_기준점분석/09_RDD만_선택재현.py",
+      "sha256": "234838b049fcfe684db2a7c9310bac2323e5d10c0b092bd324adaca74be04306",
+      "bytes": 3330
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/02_지원자800명_기준점분석/10_RDD_생성기록.json",
+      "sha256": "1ba0b40e8723f5c35c3bea25b57325fea8bdde8e95685f580424d424da8c32a1",
+      "bytes": 1315
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/08_디자인/00_자산출처.json",
+      "sha256": "d3c533804d1a518a4979337337ed31ae6ffd8df4f73869c8b41972f04a72e2d0",
+      "bytes": 726
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/08_디자인/01_교원테마.css",
+      "sha256": "bee12494cb986d4126de0d21aeef2c10f5c97e789bf68c89b9f4a78546cc537d",
+      "bytes": 2306
+    },
+    {
+      "path": "12_시연/06_교육결과분석/06_확장사례/08_디자인/02_NotoSansKR.woff2",
+      "sha256": "f484190a87503ac2af2cf9771ec35122128453fe0cd92f4368117562d99547e6",
+      "bytes": 3908716
+    },
+    {
+      "path": "12_시연/06_교육결과분석/07_실행환경.txt",
+      "sha256": "887826dcf5ff51a31612dac7e033e0c436808964b51dbeded59ea22303188562",
+      "bytes": 493
+    },
+    {
+      "path": "12_시연/06_교육결과분석/09_생성기록.json",
+      "sha256": "991b2e057da987ab26546a6fb86be35b45bf7654237fc6d4d6021f6ddc874e0b",
+      "bytes": 6642
+    },
+    {
+      "path": "12_시연/06_교육결과분석/15_후기프로파일/.gitattributes",
+      "sha256": "733382a449ed2b4e5cc1eb0cca8193577badb0e27464b73feb4bfea3295ae5af",
+      "bytes": 190
+    },
+    {
+      "path": "12_시연/06_교육결과분석/15_후기프로파일/00_읽기안내.md",
+      "sha256": "fcde71a103c51f2bce81df097fc2c24fc2f189e86a990a519cf2bc7ca027da4f",
+      "bytes": 7809
+    },
+    {
+      "path": "12_시연/06_교육결과분석/15_후기프로파일/01_후기프로파일.html",
+      "sha256": "5a810c36d2b1a5c6d7a9868b7a1af98186b3d2b8d1a78841ce0d4566d203be4f",
+      "bytes": 73525
+    },
+    {
+      "path": "12_시연/06_교육결과분석/15_후기프로파일/02_분석요약.json",
+      "sha256": "afdf2685446f8f390484fb4183ee2596ffae8133f3443659e7bf828955d95a10",
+      "bytes": 13346
+    },
+    {
+      "path": "12_시연/06_교육결과분석/15_후기프로파일/03_후기별결과.csv",
+      "sha256": "e77439f467f0f51419d4c2301e3b9e5c58fefadf4110b1e2653b095abb2c4353",
+      "bytes": 18736
+    },
+    {
+      "path": "12_시연/06_교육결과분석/15_후기프로파일/04_재실행.py",
+      "sha256": "7d34ce24a14d733b5486028817c87c2d699b40bc74725a3e30a0071112b09353",
+      "bytes": 11950
+    },
+    {
+      "path": "12_시연/06_교육결과분석/15_후기프로파일/05_문장별모델값.json",
+      "sha256": "6e609382e2f09598644459710f9c50985a9d82cbef914c53066d00dbdb08cd64",
+      "bytes": 136562
+    },
+    {
+      "path": "12_시연/06_교육결과분석/15_후기프로파일/06_모델추론.py",
+      "sha256": "edfd2d8f9f2084f3e23f6411cf5293ca9dd7c1645b45e1f845e461e9455c90b2",
+      "bytes": 4270
+    },
+    {
+      "path": "12_시연/06_교육결과분석/15_후기프로파일/07_군집비교.py",
+      "sha256": "40e4203fbd567d0939cb6f63f3d9f1b7dbb8ec098d4de3b0f6dc22a66fe0ab75",
+      "bytes": 2099
+    },
+    {
+      "path": "12_시연/06_교육결과분석/15_후기프로파일/08_화면생성.py",
+      "sha256": "ee1be7478bbffb95cae2b804fa68cf0c44dbc56c91b45ee1d215da5ea9adcd7b",
+      "bytes": 16698
+    },
+    {
+      "path": "12_시연/06_교육결과분석/15_후기프로파일/09_임베딩군집_스니펫.py",
+      "sha256": "1ad957b858ed48fe59c9682aaffe9c12b75bf3611fa9fe9c3cf312acfd09a7b3",
+      "bytes": 14968
+    },
+    {
+      "path": "12_시연/06_교육결과분석/15_후기프로파일/10_문장임베딩_스니펫.py",
+      "sha256": "a2c094f7f00fb53d6d3ab9518d442eed7106d14d059638336063196236083515",
+      "bytes": 3228
+    },
+    {
+      "path": "12_시연/06_교육결과분석/15_후기프로파일/11_브라우저군집_실행.js",
+      "sha256": "0d72343395b268314f64ba246de7ae9b262f616f0de28761fc01cf36c6a1c8e8",
+      "bytes": 5268
+    },
+    {
+      "path": "12_시연/06_교육결과분석/15_후기프로파일/12_Pyodide/LICENSE-CPython",
+      "sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf",
+      "bytes": 13936
+    },
+    {
+      "path": "12_시연/06_교육결과분석/15_후기프로파일/12_Pyodide/LICENSE-Emscripten",
+      "sha256": "620a78084fc7ca97c0b5dea9abf891f3ffcadfdbf305276f099c9c4e12fc1d86",
+      "bytes": 5093
+    },
+    {
+      "path": "12_시연/06_교육결과분석/15_후기프로파일/12_Pyodide/LICENSE-Pyodide",
+      "sha256": "1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5",
+      "bytes": 16725
+    },
+    {
+      "path": "12_시연/06_교육결과분석/15_후기프로파일/12_Pyodide/pyodide-lock.json",
+      "sha256": "9c45b916001a750f4102fc287494f3eab215909c7535c626a20db80fd6333e2c",
+      "bytes": 112205
+    },
+    {
+      "path": "12_시연/06_교육결과분석/15_후기프로파일/12_Pyodide/pyodide.asm.js",
+      "sha256": "6b4c90de5b7172873f04f21884d0e9d2274e305fe32116558fe3e4fbe3618d51",
+      "bytes": 1255688
+    },
+    {
+      "path": "12_시연/06_교육결과분석/15_후기프로파일/12_Pyodide/pyodide.asm.wasm",
+      "sha256": "a50dd1843f805a0b7c45b61037ee0d7b26dfe85efe0e18ef95a34ad24e401f5f",
+      "bytes": 10105545
+    },
+    {
+      "path": "12_시연/06_교육결과분석/15_후기프로파일/12_Pyodide/pyodide.js",
+      "sha256": "b4cb23a53aba19c221659b9fb40a2f18281d685691dc06647fb0afd0681baf98",
+      "bytes": 14913
+    },
+    {
+      "path": "12_시연/06_교육결과분석/15_후기프로파일/12_Pyodide/python_stdlib.zip",
+      "sha256": "16611534726e5d8ac2bd8f926410b2dcb8d6f49aa24913463533b457a2115c16",
+      "bytes": 2360737
+    },
+    {
+      "path": "12_시연/06_교육결과분석/15_후기프로파일/13_군집시각화.js",
+      "sha256": "7f5cdae6b387f1a166d7f9c0d4263f62e2434285bffeb8293daf93be657e146f",
+      "bytes": 8534
+    },
+    {
+      "path": "12_시연/06_교육결과분석/15_후기프로파일/14_군집시각화.css",
+      "sha256": "cfd2f00f8f3e8003efdac43eb7af94188b3a906f14b3df8aa4cd3d5001171cce",
+      "bytes": 5144
+    },
+    {
+      "path": "12_시연/06_교육결과분석/15_후기프로파일/15_병합과정.js",
+      "sha256": "94cb7237d105bf9e2051ef477341e64a0de378a972d77eca2cc3afd82f0a317b",
+      "bytes": 7993
+    },
+    {
+      "path": "12_시연/06_교육결과분석/15_후기프로파일/16_후기군집_미리보기.svg",
+      "sha256": "12e88b5a242659ec801c8c574305552fc847c3f0a0519678024c041102844cab",
+      "bytes": 7285
+    },
+    {
+      "path": "12_시연/06_교육결과분석/16_평가방법_시연/01_평가방법_시연.html",
+      "sha256": "04814bec8d03a43e5a903ece00a763fee7bef3bbbbaa50eed7366dd3e3de5b10",
+      "bytes": 21249
+    },
+    {
+      "path": "12_시연/06_교육결과분석/16_평가방법_시연/02_구조방정식_실습.R",
+      "sha256": "8edafe77781ea9bb43b7f21a32e4f9cbe0a423fc83502c39003821db9c5eb795",
+      "bytes": 1375
+    },
+    {
+      "path": "12_시연/07_결과보고/01_진행안내.md",
+      "sha256": "970cdb1aa50b909be195ccac5f2847d0d540ea8628e056b0cff135251fc74645",
+      "bytes": 2468
+    },
+    {
+      "path": "12_시연/07_결과보고/02_준비자료/01_교육요구분석_보고서.md",
+      "sha256": "7610c8294e3c14ba639467357cdec272e359949ad4139c0529fbad68eeaf079a",
+      "bytes": 9135
+    },
+    {
+      "path": "12_시연/07_결과보고/02_준비자료/02_교육과정_설계안.md",
+      "sha256": "8cec8697e92cc94973bccc71ee6677ea3ab6d733de9e1e8a8b74343d8b6c5995",
+      "bytes": 9515
+    },
+    {
+      "path": "12_시연/07_결과보고/02_준비자료/03_교육운영_요약.json",
+      "sha256": "0f429a89184fd30406099a3e0df9aaaf913bb93f83cc8d36320b7e807192259c",
+      "bytes": 1147
+    },
+    {
+      "path": "12_시연/07_결과보고/02_준비자료/04_평가요약.json",
+      "sha256": "6f64fac93ff633f68752d12a4a92902632b791a1dea422d639684cd6767ff448",
+      "bytes": 32980
+    },
+    {
+      "path": "12_시연/07_결과보고/02_준비자료/05_개선안_작성기준.md",
+      "sha256": "9ea5d0afdf64a4bbec4f6757849634c50f4d231494e759d2906628d1d549e5b8",
+      "bytes": 2765
+    },
+    {
+      "path": "12_시연/07_결과보고/02_준비자료/06_반응_원문검토초안.csv",
+      "sha256": "91cd932a8bd7099a98d509c4822ed25364f7a431fe3056eed0a5686c026d198d",
+      "bytes": 13244
+    },
+    {
+      "path": "12_시연/07_결과보고/02_준비자료/07_후기프로파일_분석요약.json",
+      "sha256": "afdf2685446f8f390484fb4183ee2596ffae8133f3443659e7bf828955d95a10",
+      "bytes": 13346
+    },
+    {
+      "path": "12_시연/07_결과보고/02_준비자료/08_후기별_모델결과.csv",
+      "sha256": "e77439f467f0f51419d4c2301e3b9e5c58fefadf4110b1e2653b095abb2c4353",
+      "bytes": 18736
+    },
+    {
+      "path": "12_시연/07_결과보고/03_AI요청문.md",
+      "sha256": "f477be500de58ce8300a1dd5f8e330f6d06aa10dcad88e02f3e66c549d987983",
+      "bytes": 5346
+    },
+    {
+      "path": "12_시연/07_결과보고/04_완성자료/01_최종결과보고서.md",
+      "sha256": "339c409534cec03a06e4af774614c202dd988b25f5fa08b7b5790b40f03d120c",
+      "bytes": 10296
+    },
+    {
+      "path": "12_시연/07_결과보고/04_완성자료/02_최종결과보고서.html",
+      "sha256": "e8e876a6910a3b787494b4908449b555623b3e19440f7233d92e82248f3da39d",
+      "bytes": 15062
+    },
+    {
+      "path": "12_시연/07_결과보고/04_완성자료/03_최종결과보고서.docx",
+      "sha256": "7f579aed8c9cb1b4b6155c1d7de9f086d0a3d3d3347adb110e367c615ab32b3a",
+      "bytes": 44165
+    },
+    {
+      "path": "12_시연/07_결과보고/04_완성자료/05_차기활동지_개정예시.md",
+      "sha256": "c252c4df1eef950a197e20331d2a286231e42f87e292517214c7512395afe744",
+      "bytes": 6500
+    },
+    {
+      "path": "12_시연/07_결과보고/05_직접실행하기.md",
+      "sha256": "3e404d0b5d99adec0718ba4c5c3573e8bfd7bf6c61b6dd320fd4da4c4a71c505",
+      "bytes": 1629
+    },
+    {
+      "path": "12_시연/07_결과보고/06_보고서제작.py",
+      "sha256": "af1833f411a80f1669e3fa4eefa56b972950fcc2a6611dd6846e414653107e20",
+      "bytes": 23039
+    },
+    {
+      "path": "12_시연/08_실습공통/01_표항목_대응.csv",
+      "sha256": "798997296c6071ac8d60e1f53ef3c3feacf2dfbf6f6c878ea10f478f8a874989",
+      "bytes": 8565
+    },
+    {
+      "path": "12_시연/08_실습공통/표입출력.py",
+      "sha256": "86d9e309b2e30d1b26444b422e9c705947573dfe2ec35a87b4b16eeea968ec6f",
+      "bytes": 11717
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "cd16069a060383c1f29e25ddf2defc35fac2dce4fbff2792212c75fcffd80ceb",
+      "bytes": 2292
+    },
+    {
+      "path": "README.md",
+      "sha256": "4e6a93aa6267f33cd6ddee5deafa77db119d94b4fe29775ef871350410869627",
+      "bytes": 7053
+    }
+  ]
+}

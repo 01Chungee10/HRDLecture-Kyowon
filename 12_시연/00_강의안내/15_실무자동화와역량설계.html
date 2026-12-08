@@ -1,0 +1,36 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>HRD 실무 시연 | 브라우저·Copilot·메일·역량</title>
+<style>:root{font:17px/1.65 system-ui,sans-serif;color:#211b17;background:#fcfaf7}body{margin:0}main{max-width:70rem;margin:auto;padding:clamp(1rem,4vw,3rem)}header{border-bottom:4px solid #b24b24;padding-bottom:1.4rem}h1{line-height:1.2;font-size:clamp(2rem,4vw,3.3rem);letter-spacing:-.04em}section{padding:1.7rem 0;border-bottom:1px solid #e2d8cf}nav,.actions{display:flex;flex-wrap:wrap;gap:.65rem 1.2rem}a{color:#8a3518;text-underline-offset:.22em}p{max-width:78ch}textarea{box-sizing:border-box;width:100%;min-height:10.5rem;background:#fff;border:1px solid #c8b8a9;border-radius:.5rem;padding:.75rem;font:inherit}button{font:inherit;background:#8a3518;color:#fff;border:0;border-radius:.35rem;padding:.5rem .8rem;cursor:pointer}select{font:inherit;padding:.35rem}button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #b24b24;outline-offset:3px}.scroll{overflow:auto}table{width:100%;border-collapse:collapse;min-width:52rem;text-align:left}th,td{padding:.65rem;border-bottom:1px solid #d9cec4;vertical-align:top}.example{background:#fff4e8;padding:1rem 1.25rem;border-left:4px solid #b24b24}</style></head><body>
+<main><header><a href="02_시연따라보기.html">강의 흐름</a><h1>HRD 실무 시연</h1><nav aria-label="실무 시연"><a href="#browser">브라우저 자동화</a><a href="#copilot">Copilot 연계</a><a href="#mail">개인화 메일</a><a href="#skills">직무 역량 설계</a></nav></header>
+<section id="browser"><h2>ego(lite)와 Codex로 안내 페이지 확인하기</h2><ol><li>ego(lite) 초기 설정을 마치고 Codex에 브라우저 연동이 들어왔는지 확인합니다. Codex에서 로컬 브라우저 조작 요청을 검토하고, 사용할 Space와 공개 실습 주소를 지정합니다.</li><li>읽기 시연에서는 운영 안내를 열어 일정, 준비물, 활동지 링크를 찾아 표로 받습니다. 표의 내용과 화면을 한 항목씩 대조합니다.</li><li>반자동 시연에서는 공지 초안까지 작성하게 합니다. 담당자가 초안과 참가자 미리보기를 확인한 뒤 적용 여부를 결정합니다.</li></ol>
+<textarea id="browser-prompt" readonly aria-label="브라우저 자동화 요청문">ego(lite)의 워크숍 시연 Space에서 공개 강의자료의 ‘워크숍 운영 시연’을 열어 주세요. 참가자 화면에 보이는 시작 시간·준비물·활동지 링크를 표로 적어 주세요. 공지의 준비물과 실제 연결된 파일이 다른지 확인하고, 바꿀 문장은 초안으로 보여 주세요. 초안을 제출한 시점에서 멈추세요.</textarea><div class="actions"><button data-copy="browser-prompt">요청문 복사</button><a href="../05_교육운영/07_운영페이지_시연/01_워크숍_운영시연.html">실습 대상 페이지</a><a href="https://www.egolite.ai/document/ko/docs/codex" target="_blank" rel="noopener">ego(lite) 공식 설정 안내</a></div></section>
+<section id="copilot"><h2>Codex에서 Microsoft 365 Copilot 작업 이어가기</h2><p>기관에서 사용이 승인된 브라우저 화면과 예제 자료를 엽니다. Codex는 입력과 결과 양식을 준비합니다. Copilot에는 해당 계정으로 읽을 수 있는 견본 문서를 찾아 표로 정리하도록 요청하고, 결과에서 필요한 항목만 Codex로 가져와 검토합니다.</p>
+<textarea id="copilot-prompt" readonly aria-label="Copilot 작업 연계 요청문">진행자가 열어 둔 Microsoft 365 Copilot 화면의 교육용 문서만 사용해 주세요. 활동지에서 참가자가 준비할 파일, 보고서의 기준일, 누락을 발견했을 때 할 일을 표로 정리하도록 Copilot에 요청하세요. 결과는 항목, 설명, 근거 문서, 위치 열로 가져오세요. 근거 문서나 위치를 확인하지 못한 행은 확인 필요로 표시하고 검토용 초안에서 멈추세요.</textarea><div class="actions"><button data-copy="copilot-prompt">요청문 복사</button><a href="https://learn.microsoft.com/copilot/microsoft-365/microsoft-365-copilot-architecture-data-protection-auditing" target="_blank" rel="noopener">Microsoft 365 자료 접근과 권한</a></div><p class="example">화면에서 확인할 결과는 열 네 개의 근거표입니다. 권한이 없는 자료는 확인할 담당자와 질문을 기록합니다. 기관 계정에 의존하는 단계는 현장에서 사용 권한을 함께 확인합니다.</p></section>
+<section id="mail"><h2>엑셀멀티메일로 안내·답장 초안 만들기</h2><p>운영 안내는 공개 엑셀멀티메일 파일의 발송리스트에 참가자·차수·준비물을 넣고, 메일내용 시트의 HTML 자리표시자와 연결합니다. 교육 후에는 질문 원문과 참가자가 시도한 일을 읽고, 그 사람의 다음 행동과 확인 자료가 들어간 답장 초안을 만듭니다.</p><div class="actions"><a href="../05_교육운영/07_운영페이지_시연/02_개인화_메일시연.html">엑셀멀티메일 사용 순서와 미리보기</a><a href="https://xlworks.net/mail-send-using-outlook/" target="_blank" rel="noopener">엑셀멀티메일 원본과 사용법</a></div></section>
+<section id="skills"><h2>직무기술서와 성과목표를 잇고 역량 후보 만들기</h2><p>운영지원팀장 직무기술서, 오류 재작업을 줄이려는 성과목표, 확인된 작업 기록을 함께 봅니다. 맡은 일에서 필요한 지식·기술·태도와 행동을 추정하고, 어떤 기록으로 확인할지 붙입니다.</p><p class="example"><strong>영향 가설</strong>　원본을 대조하고 보류하는 연습 → 보고서에 출처를 남기고 누락을 문의하는 행동 → 보고 건당 시간과 최종 오류율 변화. 접근 승인, 공통 양식, 업무량도 함께 확인합니다.</p>
+<label for="skill-filter">검토할 항목</label> <select id="skill-filter"><option value="">전체</option><option>지식</option><option>기술</option><option>태도·행동</option></select>
+<div class="scroll"><table><thead><tr><th scope="col">역량 후보</th><th scope="col">직무·성과목표의 근거</th><th scope="col">관찰된 행동</th><th scope="col">다음 확인</th></tr></thead><tbody id="skill-rows"></tbody></table></div>
+<p>업무 행동에 대한 근거와 더 확인할 조건을 팀장과 함께 검토하고, 확인한 항목을 개인 학습계획에 넣습니다.</p>
+<textarea id="skill-prompt" readonly aria-label="직무 역량 후보 구성 요청문">첨부한 직무기술서와 성과목표에서 수행해야 하는 행동을 먼저 뽑아 주세요. 업무기록에서 확인되는 행동을 각각 연결하고, 필요한 지식·기술·태도와 행동을 역량 후보로 적어 주세요. 표에는 역량 후보, 직무 근거, 성과목표 근거, 관찰 근거, 추가 확인 방법을 넣으세요. 관찰 근거가 없는 항목은 확인 필요로 표시하고, 교육으로 연습할 것과 업무 여건을 먼저 정비할 것을 구분하세요. 마지막에는 학습, 현업 행동, 업무 지표의 연결 가설과 함께 확인할 조건을 적으세요.</textarea>
+<div class="actions"><button data-copy="skill-prompt">요청문 복사</button><a href="16_직무역량_예시.json" download>직무 역량 예시 JSON</a></div></section>
+<p id="copy-status" role="status"></p>
+</main><script type="application/json" id="skill-data">{"version": 1, "role": "운영지원팀장", "purpose": "교육 필요 확인과 학습계획", "sources": ["직무기술서 예시", "개인 성과목표 예시", "업무 수행기록 예시"], "skills": [{"역량": "보고 수치의 원본 대조", "유형": "기술", "직무 근거": "부서별 실적표를 취합하고 보고 전 오류를 확인", "목표 근거": "보고서 오류 재작업 감소, 월 마감 준수", "관찰 근거": "승인 원본의 위치를 표에 남긴 작업 사례 1건", "판단": "추가 확인", "확인 활동": "서식이 다른 자료 3행에서 원본 위치와 단위를 적기"}, {"역량": "기준일·단위·승인 기준 이해", "유형": "지식", "직무 근거": "보고서의 집계 기준과 승인 절차 관리", "목표 근거": "월 마감 전 수치의 기준일과 단위 일치", "관찰 근거": "설명이나 작업 표본 미수집", "판단": "추가 확인", "확인 활동": "기준일이 다른 원본 두 개에서 사용할 자료와 이유 설명"}, {"역량": "확인되지 않은 값의 보류와 문의", "유형": "태도·행동", "직무 근거": "누락 및 예외를 표시하고 담당 부서에 재확인", "목표 근거": "근거 없는 수치 제출 방지", "관찰 근거": "누락 행을 보류하고 담당자에게 확인을 요청한 기록 1건", "판단": "사례 확인", "확인 활동": "누락이 반복되는 월간 보고에서 문의 경로를 실제로 확인"}], "impact_hypothesis": {"learning": "원본 대조와 보류 판단", "behavior": "보고서에 출처를 남기고 누락 값은 담당자에게 확인", "indicator": "건당 보고 시간·최종 오류율", "conditions": ["파일 접근 승인", "집계 기준과 최종검토자", "보고서 난이도와 업무량"]}}</script><script>
+const skillData=JSON.parse(document.getElementById('skill-data').textContent);
+const body=document.getElementById('skill-rows');
+const filter=document.getElementById('skill-filter');
+function render(){
+ const list=skillData.skills.filter(row=>!filter.value || row.유형===filter.value);
+ body.replaceChildren(...list.map(row=>{
+  const tr=document.createElement('tr');
+  for(const value of [row.유형+' · '+row.역량,row['직무 근거']+' / '+row['목표 근거'],row['관찰 근거'],row.판단+' · '+row['확인 활동']]){
+   const td=document.createElement('td');td.textContent=value;tr.append(td);
+  }
+  return tr;
+ }));
+}
+filter.addEventListener('change',render);render();
+document.querySelectorAll('[data-copy]').forEach(button=>button.addEventListener('click',async()=>{
+ const field=document.getElementById(button.dataset.copy);
+ try { await navigator.clipboard.writeText(field.value);button.textContent='복사했습니다'; }
+ catch { field.focus();field.select();document.getElementById('copy-status').textContent='선택한 요청문을 복사하세요.'; }
+}));
+</script></body></html>

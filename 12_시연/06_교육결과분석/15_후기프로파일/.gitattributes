@@ -1,0 +1,5 @@
+# Preserve the exact bytes of the pinned browser runtime on Windows.
+12_Pyodide/** -text
+12_Pyodide/pyodide*.js -diff
+# Keep upstream license text verbatim.
+12_Pyodide/LICENSE-* -whitespace

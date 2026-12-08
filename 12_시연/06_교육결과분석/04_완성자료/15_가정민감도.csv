@@ -1,0 +1,7 @@
+﻿비교번호,교육없이발생할변화차이가정,보정추정값,가정보정95%구간하한,가정보정95%구간상한,해석
+behavior_primary,-2.0000000000,5.4363977089,3.8638666949,7.0089287229,illustrative fixed-bias scenario; not estimated bias and not a robust causal interval
+behavior_primary,0.0000000000,3.4363977089,1.8638666949,5.0089287229,illustrative fixed-bias scenario; not estimated bias and not a robust causal interval
+behavior_primary,2.0000000000,1.4363977089,-0.1361333051,3.0089287229,illustrative fixed-bias scenario; not estimated bias and not a robust causal interval
+productivity_primary,-5.0000000000,-7.2147617988,-10.7401261431,-3.6893974545,illustrative fixed-bias scenario; not estimated bias and not a robust causal interval
+productivity_primary,0.0000000000,-12.2147617988,-15.7401261431,-8.6893974545,illustrative fixed-bias scenario; not estimated bias and not a robust causal interval
+productivity_primary,5.0000000000,-17.2147617988,-20.7401261431,-13.6893974545,illustrative fixed-bias scenario; not estimated bias and not a robust causal interval

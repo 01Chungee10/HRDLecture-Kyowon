@@ -1,0 +1,57 @@
+[
+  {
+    "id": "KOTE_PAPER",
+    "title": "User Guide for KOTE: Korean Online That-gul Emotions Dataset",
+    "authors": "Jeon, D., Lee, J., & Kim, C.",
+    "year": 2024,
+    "url": "https://aclanthology.org/2024.lrec-main.1499/",
+    "verified": "2026-12-01",
+    "use": "43개 정서와 없음, 한국어 온라인 댓글 자료, 도메인과 편향 검토의 근거",
+    "local_copy": "없음; 서지와 해석만 보관"
+  },
+  {
+    "id": "KOTE_IMPLEMENTATION",
+    "title": "KOTE official author repository",
+    "url": "https://github.com/searle-j/KOTE",
+    "verified": "2026-12-01",
+    "license": "MIT",
+    "use": "원저자 배포 Hugging Face 모델과 sigmoid 다중 정서 추론 방식",
+    "local_copy": "없음; 사용 코드 자체 작성"
+  },
+  {
+    "id": "KOTE_MODEL",
+    "title": "searle-j/kote_for_easygoing_people",
+    "url": "https://huggingface.co/searle-j/kote_for_easygoing_people",
+    "verified": "2026-12-01",
+    "license": "MIT (model card)",
+    "revision": "0d493bc0cbd30923751a1ae7aa34ccfbee08b88d",
+    "use": "실제 추론 모델",
+    "local_copy": "프로젝트 private 캐시에 다운로드; Git에 가중치 미포함"
+  },
+  {
+    "id": "STM_PAPER",
+    "title": "stm: An R Package for Structural Topic Models",
+    "authors": "Roberts, M. E., Stewart, B. M., & Tingley, D.",
+    "year": 2019,
+    "url": "https://www.jstatsoft.org/article/view/v091i02",
+    "doi": "10.18637/jss.v091.i02",
+    "verified": "2026-12-01",
+    "use": "토픽 모형에 문서 메타데이터를 포함하고 불확실성을 평가하는 흐름"
+  },
+  {
+    "id": "STM_DOC",
+    "title": "stm official CRAN reference manual",
+    "url": "https://cran.r-project.org/web/packages/stm/refman/stm.html",
+    "verified": "2026-12-01",
+    "version_seen": "1.3.10",
+    "license": "MIT + file LICENSE",
+    "use": "stm, estimateEffect, content, findThoughts, semanticCoherence, exclusivity API"
+  },
+  {
+    "id": "STM_VIGNETTE",
+    "title": "Author-maintained STM vignette",
+    "url": "https://github.com/bstewart/stm/blob/master/vignettes/stmVignette.Rnw",
+    "verified": "2026-12-01",
+    "use": "prevalence와 content 구분, content 별도 모형의 주제 재확인"
+  }
+]

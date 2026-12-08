@@ -1,0 +1,37 @@
+EXT01 | 실제 외부자료 · 영문 원문발췌 (전체 PDF가 아닙니다)
+
+출처: Gmyrek, P., Berg, J., Kamiński, K., Konopczyński, F., Ładna, A., Nafradi, B., Rosłaniec, K., Troszyński, M. (2025). Generative AI and Jobs: A Refined Global Index of Occupational Exposure. ILO Working Paper 140. Geneva: International Labour Office. © ILO.
+발행일: 2025-05-20
+공식 소개: https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure
+완전본 PDF: https://www.ilo.org/sites/default/files/2025-05/WP140_web.pdf
+DOI: https://doi.org/10.54394/HETP0387
+열람 확인일: 2026-12-01
+이용허락: Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+허락 근거: 원본 PDF의 2번째 페이지에 CC BY 4.0 명시.
+발췌 범위: PDF의 4번째 페이지, 인쇄 쪽수 01, Abstract 전체.
+변경 사항: Abstract만 발췌. PDF 텍스트 추출의 줄바꿈과 단어 중간 제어문자를 정리했습니다. 원문의 어휘·수치·표현은 유지했습니다. 번역본이나 생성한 조사 결과가 아닙니다. 원본 PDF 파일 자체는 이 저장소에 포함하지 않았습니다.
+사용 구분: 보고서의 실제 국제 노동시장 분석을 읽기 위한 자료입니다. 사례 속 조직의 진단 결과나 미래 교육성과를 측정한 자료가 아닙니다.
+
+[EXT01-A | Abstract | PDF 4/76 · 인쇄 01]
+This study updates the ILO’s 2023 Global Index of Occupational Exposure to Generative AI (GenAI),
+incorporating recent advances in the technology and increasing user familiarity with GenAI tools.
+Using a representative sample from the 29,753 tasks in the Polish occupational classification system and a survey of 1,640 people employed in each 1-digit ISCO-08 groups, we collect 52,558 data
+points regarding perceive potential of automation for 2,861 tasks. We then compare this input
+with a survey and several rounds of Delphi-style discussions among a smaller group of international experts. Based on this process, we create a repository of knowledge about task automation that goes beyond national specificities and use it to develop an AI assistant able to predict
+scores for tasks in the technical documentation of ISCO-08.
+Our 2025 scores are presented in a revised framework of four progressively increasing exposure
+gradients, with a new set of global estimates of employment shares exposed to GenAI. Clerical
+occupations continue to have the highest exposure levels. Additionally, some strongly digitized
+occupations have increased exposure, highlighting the expanding abilities of GenAI regarding
+specialized tasks in professional and technical roles.
+Globally, one in four workers are in an occupation with some GenAI exposure. 3.3% of global
+employment falls into the highest exposure category, albeit with significant differences between
+female (4.7%) and male employment (2.4%). These differences increase with countries’ income
+(9.6% female vs 3.5% male in Gradient 4 in HICs), and so does the overall exposure (11% of total
+employment in LICs vs 34% in HICs). As most occupations consist of tasks that require human
+input, transformation of jobs is the most likely impact of GenAI. Linking our refined index with
+national micro data enables precise projections of such transformations, offering a foundation
+for social dialogue and targeted policy responses to manage the transition.
+
+[발췌 끝]
+

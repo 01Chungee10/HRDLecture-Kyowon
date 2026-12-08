@@ -1,0 +1,13 @@
+﻿변수명,유형,의미,분석용도
+is_synthetic,boolean,모든 행이 가상 자료임을 표시,자료 구분
+scenario_id,string,기존 240명 사례와 다른 RDD 교육배정 시나리오,자료 구분
+person_id,string,RD로 시작하는 가상 개인 ID,유일키
+baseline_date,date,가상 사전 측정일,시점 확인
+followup_date,date,가상 사후 측정일,시점 확인
+need_score,continuous,사전에 정한 지원 필요 점수 30~90점,배정 변수
+assignment_cutoff,continuous,지원 필요 점수 60점 이상이면 교육 배정,배정 기준점
+assigned,binary,기준점 이상 배정 1 미만 0,처치 배정
+participated,binary,이 사례에서는 배정과 완전히 일치하는 참석,sharp RD 준수 확인
+tenure_years_pre,continuous,교육 전 리더 경력 년,사전 공변량 연속성 점검
+behavior_score_pre,continuous,교육 전 가상 행동평가 0~100점,사전 결과 연속성 점검
+behavior_score_post,continuous,교육 후 가상 행동평가 0~100점,분석 결과변수

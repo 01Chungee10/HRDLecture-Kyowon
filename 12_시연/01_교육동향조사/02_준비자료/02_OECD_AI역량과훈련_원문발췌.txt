@@ -1,0 +1,49 @@
+EXT02 | 실제 외부자료 · 영문 원문발췌 (전체 PDF가 아닙니다)
+
+출처: OECD (2025), “Bridging the AI skills gap: Is training keeping up?”, OECD Publishing, Paris. © OECD 2025.
+발행일: 2025-04-24
+공식 소개: https://www.oecd.org/en/publications/bridging-the-ai-skills-gap_66d0702e-en.html
+완전본 PDF: https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/04/bridging-the-ai-skills-gap_b43c7c4a/66d0702e-en.pdf
+DOI: https://doi.org/10.1787/66d0702e-en
+열람 확인일: 2026-12-01
+이용허락: Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+허락 근거: 원본 PDF 6쪽에 CC BY 4.0 명시.
+발췌 범위: PDF 1쪽 Key messages 전체; PDF 2쪽의 일반 AI 리터러시 필요성과 분석 범위를 설명하는 두 문단.
+변경 사항: 해당 구간만 발췌하고 제목·출처 안내를 덧붙였습니다. PDF 줄바꿈은 유지했습니다. 원문의 어휘·수치·표현은 유지했습니다. 번역본이나 생성한 조사 결과가 아닙니다. 원본 PDF 파일 자체는 이 저장소에 포함하지 않았습니다.
+사용 구분: 국제 AI 교육 공급의 맥락을 읽기 위한 자료입니다. 사례 속 조직에서 어떤 역량이 부족한지는 별도의 교육요구 조사 자료를 확인해야 합니다.
+
+[EXT02-A | Key messages | PDF 1/6]
+Key messages
+• Artificial intelligence (AI) is becoming increasingly important in the workplace. The spread of AI
+is driving a heightened need for both specialised AI professionals and workers with a more
+general understanding of AI.
+• An increasing number of OECD countries are implementing strategies and policies to support
+upskilling and reskilling for AI adoption, including the introduction of publicly-funded AI‐
+related training programmes. However, more can be done to ensure training programmes are
+well suited to prepare adults for the future AI-driven workplace.
+• Analysis from a subset of OECD countries reveals that only a small percentage of training
+courses currently deliver AI content, signalling a need to scale-up supply.
+• The majority of programmes with some AI content currently focus on advanced AI skills. Most
+countries could benefit from offering a broader range of courses to promote general AI
+literacy.
+• Policymakers should consider expanding and better targeting initiatives to develop both
+general AI literacy and advanced AI skills, including using financial and non-financial incentives,
+collaboration with industry, and the development of more inclusive learning pathways.
+
+[EXT02-B | General AI literacy and analysis scope | PDF 2/6]
+However, the vast majority of workers exposed to AI will not require specialised AI skills. Most
+workers across the OECD only require a general understanding of AI. Therefore, in addition to advanced
+AI skills, training programmes must also address general AI literacy to ensure workers can effectively use
+and interact with AI systems. AI literacy helps workers to develop a more fundamental understanding of
+AI, enabling them to communicate and collaborate effectively with AI technologies. This can involve training
+on AI ethics, fostering awareness of potential risks and harms, and equipping individuals to critically
+evaluate AI technologies as they use them.
+A new OECD report sheds light on the current supply of training and assesses the readiness of
+adult learning systems for the AI transition. Policy analysis of 21 countries provides new insights into
+existing government initiatives related to AI training. Additionally, novel analysis of training course
+catalogues in Australia, Germany, Singapore and the United States examines the share of courses with AI
+content, as well as their accessibility and flexibility across various characteristics. More information on the
+methodology is available in OECD (2024[1]).
+
+[발췌 끝]
+

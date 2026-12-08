@@ -1,0 +1,13 @@
+﻿변수명,의미,측정시기,활용과한계
+document_id,문서 고유 ID,후기,후기 600건의 문서별 고유 ID
+respondent_id,"가상 응답자 ID, 1인 1문서",후기,가상 참여자 내부 식별자
+course_id,별도 텍스트 확장 과정,설계,SYN_TEXT_REVIEW_2027_V1
+is_synthetic,가상 자료 표시 1,생성,학습용 가상 자료
+role_pre,사전 직무 office/frontline,교육 전 2027-07-20,STM prevalence와 content에 사용
+prior_ai_experience_pre,사전 AI 사용 경험 0/1,교육 전 2027-07-20,STM 사전 공변량
+tenure_years_pre,사전 근속연수,교육 전 2027-07-20,STM 공변량
+covariate_measured_at,사전 공변량 기준일,교육 전,사전 공변량의 측정 시점
+feedback_at,가상 후기 작성일,교육 후 2027-08-08,가상 교육 후 시점
+rater_type,participant_self_feedback,교육 후,교육 참여자의 자기보고
+text,가상 후기 원문,교육 후,KOTE와 원문 검토에 사용
+tokens,사전 정규식으로 원문에서 추출한 어휘,분석 전처리,관측된 원문 어휘로 STM 입력 구성

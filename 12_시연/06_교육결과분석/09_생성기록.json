@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "is_synthetic": true,
+  "course_id": "과정01",
+  "scenario_id": "자료01",
+  "seed": 2026120201,
+  "seed_attempts": 1,
+  "seed_selection": "fixed before inspecting outcomes; no reroll to obtain effect size or significance",
+  "rng": "NumPy default_rng; SHA256-derived independent named streams",
+  "source_data": "new independent simulation; no old numeric input, matching or outcome reused",
+  "baseline": "2027-07-27",
+  "waves": {
+    "PRE1": "2027-06-29",
+    "PRE2": "2027-07-27",
+    "POST1": "2027-09-07",
+    "FOLLOWUP": "2027-11-02"
+  },
+  "n_leaders": 240,
+  "n_teams": 240,
+  "n_units": 24,
+  "n_needs": 120,
+  "n_invited": 96,
+  "n_attended": 90,
+  "n_reaction": 72,
+  "n_multirater_planned_forms": 6720,
+  "n_behavior_panel_rows": 960,
+  "n_productivity_panel_rows": 960,
+  "representative_team": {
+    "team_id": "AX_T001",
+    "wave_id": "PRE2",
+    "reports": 20,
+    "hours": 44,
+    "errors": 4,
+    "minutes_per_report": 132,
+    "rework_hours_included": 6,
+    "condition": "predeclared teaching vignette; later outcomes are generated, not fixed to a target"
+  },
+  "needs_candidate_counts": {
+    "C1": 62,
+    "C2": 36,
+    "C3": 22
+  },
+  "needs_mean_importance": 4.158333333333333,
+  "needs_mean_current_skill": 2.925,
+  "needs_barriers": {
+    "검토 기준 불명확": 28,
+    "공통 양식 부재": 27,
+    "업무자료 접근권한": 27,
+    "실험 시간 부족": 24,
+    "기초 활용 역량": 14
+  },
+  "ps_rule_predeclared": "PRE2 covariates only; logistic MLE; common support; caliper 0.2 pooled logit SD; descending treated logit; exact unit; 1:1 no replacement; no outcome-based rematching",
+  "primary_outcomes_predeclared": [
+    "external behavior score PRE2→FOLLOWUP",
+    "team minutes per report PRE2→FOLLOWUP"
+  ],
+  "secondary_outcomes_predeclared": [
+    "POST1 endpoints",
+    "final error rate percent",
+    "throughput reports per hour"
+  ],
+  "missingness": "blank is unobserved, never zero; whole-wave and rater nonresponse; outcome complete-case comparisons report attrition",
+  "generating_parameters_are_not_estimates": true,
+  "software": {
+    "python": "3.12.13",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  },
+  "generator_sha256": "a0ae4485a85b89c5df5da5f48081c14490652f4ffff1b5047393a06dd062827f",
+  "files_sha256": {
+    "12_시연/02_교육요구분석/02_준비자료/01_팀장과팀_사전명부.csv": "1921e2c7122965d6b23003411bf3fbf1634873f314c464b686cdd0272eb54dd3",
+    "12_시연/02_교육요구분석/02_준비자료/02_부서별_교육요청.csv": "e1b0a78521cc042632cac7a662fa251923d2db6ef93518f2b05512d0e6d0534c",
+    "12_시연/02_교육요구분석/02_준비자료/03_교육요구조사.csv": "d57073516cfb3b8410dac9c5110b3d7f0c8549de4aacac48b0b54e943c3c7011",
+    "12_시연/02_교육요구분석/02_준비자료/04_팀장_인터뷰.csv": "0bfd07c12aeef3433fd7c1f6377e3927545db48915cb91b4c16591fd7431eb86",
+    "12_시연/02_교육요구분석/02_준비자료/05_팀업무_사전기록.csv": "460edda6b3c4a9cc10e0892c75126824ebeb794120e16e50a06b9dab0f08129e",
+    "12_시연/02_교육요구분석/02_준비자료/06_업무지표_정의.csv": "7f9e59ae4004ec5658e66bd97cdf0875af0278d79e674f4b675b1aa9ce5fa0f1",
+    "12_시연/06_교육결과분석/02_준비자료/01_교육참여.csv": "34b981ae54f64974d304820a5450dafcf9f65141b4cdacc1b6eb079b766cb4fb",
+    "12_시연/06_교육결과분석/02_준비자료/02_교육후_설문.csv": "04726aff8edab5178f5d34ec58aa0e843243c63704ce9df22189544f97737e4a",
+    "12_시연/06_교육결과분석/02_준비자료/03_다면평가.csv": "aabf1a8039f8f43983462e73f5afa339340c348c2beb55698766061b866395a0",
+    "12_시연/06_교육결과분석/02_준비자료/04_행동점수_패널.csv": "d66b021e511fd89b190ad2a4c0c972751d389a3a20d3a7416f781be52661b809",
+    "12_시연/06_교육결과분석/02_준비자료/05_팀업무지표_패널.csv": "f68ec890a1a3abbe09ed65ec4d01b0b4559f5e123d6a8cb5edcfc4ab5b6cedc3",
+    "12_시연/06_교육결과분석/02_준비자료/06_사전명부_분석용.csv": "1921e2c7122965d6b23003411bf3fbf1634873f314c464b686cdd0272eb54dd3"
+  },
+  "editorial_revision": {
+    "date": "2026-12-03",
+    "change": "aggregation_rule 설명 1개와 생성 원천의 동일 문구 정리",
+    "dictionary_path": "12_시연/02_교육요구분석/02_준비자료/06_업무지표_정의.csv",
+    "previous_hashes": {
+      "generator_sha256": "d68437df6262793b633698c013ab488c6ffef8a9b3ed34662ce26eb84908c8d8",
+      "dictionary_sha256": "2ab4d89afa943f183ad620436a425263f9ab6b4a57b4a147b0af9bb99fa80258"
+    },
+    "observational_data_changed": false
+  },
+  "original_files_sha256": {
+    "12_시연/02_교육요구분석/02_준비자료/01_팀장과팀_사전명부.csv": "b68ffeb1d7dfe1619c5c8052414b7192f8edcaf72635af8b96cfabf4766f6432",
+    "12_시연/02_교육요구분석/02_준비자료/02_부서별_교육요청.csv": "726ac86f1c99f5085c6ed134c0bc744404c197afbbfdd8994afadb7361805b0d",
+    "12_시연/02_교육요구분석/02_준비자료/03_교육요구조사.csv": "af5aaff4b18b4722351735c60a0a3e9ea78fafdceaf96b4fc8cf557f64a0fca1",
+    "12_시연/02_교육요구분석/02_준비자료/04_팀장_인터뷰.csv": "15e4a285c75d5e7f1fa9e56708086492c8eb521c62ff057921eff4820d2ff1f7",
+    "12_시연/02_교육요구분석/02_준비자료/05_팀업무_사전기록.csv": "8cca3c69589d94cef114160a3f58d7aa52980665164ccef035457c766fad5dc9",
+    "12_시연/02_교육요구분석/02_준비자료/06_업무지표_정의.csv": "61690041e4f87a8a3998e227d0a6baf6060f33013918a24dd87656c41a01ec04",
+    "12_시연/06_교육결과분석/02_준비자료/01_교육참여.csv": "28252291a676a6ca68c6c52846334ff7eda2eacadfce2fa0e7bcf62012b825cf",
+    "12_시연/06_교육결과분석/02_준비자료/02_교육후_설문.csv": "497998521b5534747c212b892f159ec2ca2b95a4fb5b9bc93ee8dacee453de1f",
+    "12_시연/06_교육결과분석/02_준비자료/03_다면평가.csv": "1d89ee054fb9c2d405006c116a9e9c6ca4f4beda661822c8a4e7116d2c0f89a9",
+    "12_시연/06_교육결과분석/02_준비자료/04_행동점수_패널.csv": "12f497ac15d4771ff9720695650691a5df68e8be6eb2011bd28ae6b75e6c7888",
+    "12_시연/06_교육결과분석/02_준비자료/05_팀업무지표_패널.csv": "eddd9885a222d9e7b2a10d9935e1969e32951cbee71e24069a9ee17cbc5e6db7",
+    "12_시연/06_교육결과분석/02_준비자료/06_사전명부_분석용.csv": "b68ffeb1d7dfe1619c5c8052414b7192f8edcaf72635af8b96cfabf4766f6432"
+  },
+  "table_header_migration": {
+    "change": "한글 항목명과 UTF-8 BOM 적용",
+    "data_rows_changed": false,
+    "mapping": "12_시연/08_실습공통/01_표항목_대응.csv"
+  }
+}

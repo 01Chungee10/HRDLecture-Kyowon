@@ -1,0 +1,20 @@
+
+/* AX content adaptation. The established runtime and theme remain in use. */
+body{font-size:1rem}
+*{min-inline-size:0}
+p,li,label,dt,dd,summary,input,textarea,button,.small,.muted,.state,.resource p,.resource>span,.room-meta,.room-meta button,.question .meta,.deliverable span,.deliverable strong,.schedule-item p,.schedule-date span,.preparation-list span,.header-link,.section-nav a,#notice{font-size:1rem}
+.site-header{min-block-size:4.5rem;height:auto;padding-block:1rem;flex-wrap:wrap;gap:1rem}
+.brand-sub{font-size:1rem}
+.site-header .header-link{margin-inline-start:auto}
+.section-nav{top:var(--ops-header,4.5rem)}
+html{scroll-padding-block-start:var(--ops-anchor,9rem)}
+.intro h1{font-size:clamp(2rem,4vw,3.5rem);overflow-wrap:anywhere;word-break:keep-all}
+.intro{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:3rem}
+.form-grid,.work-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.resource-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.astryx-button{font-size:1rem;min-block-size:2.75rem;max-inline-size:100%;white-space:normal}
+.astryx-button span{white-space:normal;overflow-wrap:anywhere}
+#room-title,.course-summary dd,.resource,.schedule-item h3{overflow-wrap:anywhere}
+section[tabindex="-1"]:focus:not(:focus-visible){outline:none}
+@media(max-width:60rem){.work-grid{grid-template-columns:minmax(0,1fr)}.resource-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:41rem){.intro,.form-grid{grid-template-columns:minmax(0,1fr)}.intro h1{font-size:2rem}.resource-grid{grid-template-columns:minmax(0,1fr)}.site-header{padding-inline:1rem}.brand{font-size:1.125rem}.brand-sub{font-size:1rem}.section-nav a{font-size:1rem}.connection-bar{flex-wrap:wrap}.bar-row{grid-template-columns:6.25rem minmax(0,1fr) 2.75rem;gap:.5rem;font-size:1rem}.room-meta button,.state,.connection-bar button{font-size:1rem}}

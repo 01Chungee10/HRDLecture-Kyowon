@@ -1,0 +1,9 @@
+# Preserve teaching sources byte for byte: their provenance hashes include line endings.
+# Existing sources intentionally include both LF and CRLF; do not normalize them globally.
+* -text
+
+# The six AX input CSV files are stored as LF and must remain LF on Windows.
+12_시연/06_교육결과분석/02_준비자료/*.csv text eol=lf
+
+# Windows launchers require command-prompt line endings on every checkout.
+*.cmd text eol=crlf

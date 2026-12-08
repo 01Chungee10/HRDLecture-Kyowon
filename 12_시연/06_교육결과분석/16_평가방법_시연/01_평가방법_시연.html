@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>교육 평가 시연 | HRD 업무의 생성형 인공지능 활용</title>
+  <style>
+    :root{--ink:#172827;--muted:#46605c;--green:#175344;--pale:#e9f4ed;--paper:#fbfaf6;--line:#d8dfd8;--gold:#b9512b;font-family:"Noto Sans KR","Malgun Gothic",sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}
+    *{box-sizing:border-box}body{margin:0}a{color:var(--green);text-underline-offset:3px}a:hover{text-decoration-thickness:2px}
+    button,input,textarea{font:inherit}button{cursor:pointer;border:1px solid var(--green);border-radius:8px;background:#fff;color:var(--green);padding:.6rem .9rem;font-weight:700}button.primary{background:var(--green);color:#fff}button:hover{filter:brightness(.95)}
+    :focus-visible{outline:3px solid #c15d36;outline-offset:3px}header,main,footer{max-width:1120px;margin:auto;padding:0 min(4vw,36px)}header{padding-top:3.3rem;padding-bottom:2.4rem}
+    header p,.body-copy{max-width:76ch}header p{margin:.8rem 0 0}.eyebrow{color:var(--green);font-weight:800}h1,h2,h3{line-height:1.34;letter-spacing:-.035em}h1{font-size:clamp(2.1rem,5vw,3.5rem);margin:.4rem 0 .9rem;max-width:22ch}h2{font-size:clamp(1.6rem,3vw,2.2rem);margin:0 0 .65rem}h3{margin:0 0 .55rem;font-size:1.18rem}
+    .nav-wrap{position:sticky;top:0;background:var(--paper);border-block:1px solid var(--line);z-index:2}.nav-wrap nav{max-width:1120px;margin:auto;padding:.55rem min(4vw,36px);display:flex;gap:.45rem;overflow:auto;white-space:nowrap}.nav-wrap a{padding:.42rem .65rem;border-radius:6px;text-decoration:none;font-weight:700}.nav-wrap a:hover{background:var(--pale)}
+    section{padding:2.1rem 0;border-bottom:1px solid var(--line);scroll-margin-top:60px}p{margin:.55rem 0 1rem}.panel{border:1px solid var(--line);background:white;border-radius:14px;padding:1.05rem 1.2rem;margin:.85rem 0}.panel p:last-child{margin-bottom:0}.highlight{border-left:4px solid var(--gold);background:#fff4ea;padding:.85rem 1rem}.muted{color:var(--muted)}.row{display:flex;flex-wrap:wrap;gap:.65rem;align-items:center}
+    fieldset{border:0;padding:0;margin:0 0 .65rem}fieldset legend{font-weight:800;margin-bottom:.3rem}label{display:inline-flex;align-items:center;gap:.4rem;padding:.25rem .45rem}input[type="checkbox"]{width:1.05rem;height:1.05rem;accent-color:var(--green)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:.9rem}.grid>.panel{margin:0}.stats{display:grid;gap:.6rem;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));margin:.65rem 0 .8rem;list-style:none;padding:0}.stats li{padding:.7rem .8rem;background:var(--pale);border-radius:8px}.stats strong{display:block;font-size:1.42rem;color:var(--green);font-variant-numeric:tabular-nums}.stats small{font-size:.85rem}
+    .table-wrap{overflow:auto;border:1px solid var(--line);border-radius:10px}table{width:100%;border-collapse:collapse;background:#fff}caption{text-align:left;font-weight:700;padding:.5rem .65rem;background:var(--pale)}th,td{padding:.48rem .65rem;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}thead th{background:#eef3ee;white-space:nowrap}tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}tbody th{white-space:nowrap}.number{font-variant-numeric:tabular-nums;white-space:nowrap}
+    details{margin:.8rem 0}summary{cursor:pointer;font-weight:750;color:var(--green)}pre{padding:1rem;background:#122c25;color:#eaf6ef;border-radius:10px;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,monospace}textarea{width:100%;padding:.7rem;border:1px solid var(--line);border-radius:8px}footer{padding-top:1.6rem;padding-bottom:2.2rem}.skip{position:absolute;left:1rem;top:-100px;background:#fff;padding:.55rem}.skip:focus{top:1rem}
+    @media(max-width:540px){header{padding-top:2rem}main,header,footer{padding-inline:14px}section{padding-block:1.6rem}.panel{padding:.85rem}.stats{grid-template-columns:1fr 1fr}}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#evaluation">평가 본문으로 이동</a>
+  <header>
+    <p class="eyebrow">ADDIE · 교육 평가</p>
+    <h1>다음 기수의 실습을 어디서 바꿀까?</h1>
+    <p>운영지원팀의 월간 보고 실습을 마쳤습니다. 웹 설문과 QR 응답을 합쳐 수강 의견을 확인하고, 교육 전후의 보고 시간과 오류율로 현업 변화까지 살펴봅니다.</p>
+    <p><a href="../../00_강의안내/02_시연따라보기.html">전체 강의 흐름으로 돌아가기</a></p>
+  </header>
+  <div class="nav-wrap"><nav aria-label="평가 시연 목차"><a href="#evaluation">응답 합치기</a><a href="#text">후기 읽기</a><a href="#effects">효과 비교</a><a href="#sem">구조방정식</a><a href="#handoff">개선안 쓰기</a></nav></div>
+  <main>
+    <section id="evaluation" aria-labelledby="merge-title">
+      <h2 id="merge-title">웹 설문과 QR 응답을 합치기</h2>
+      <p class="body-copy">교육 담당자가 같은 회차에 받은 두 설문에는 공통 문항 ‘실습 진행 속도가 적절했다’가 있습니다. 참석 명부의 익명 번호로 확인한 뒤, 한 사람이 같은 문항에 다시 답했다면 마지막으로 기록된 유효값을 씁니다. 빈칸은 이전 응답을 지우지 않습니다. 운영일지는 현장 상황을 설명하는 근거로 읽습니다.</p>
+      <div class="panel">
+        <fieldset><legend>포함할 응답 출처</legend>
+          <label><input type="checkbox" id="include-web" checked> 웹 설문</label>
+          <label><input type="checkbox" id="include-qr" checked> QR 설문</label>
+        </fieldset>
+        <div class="row"><button type="button" class="primary" id="aggregate">다시 집계하기</button><button type="button" id="download-csv">통합표 CSV 저장</button><button type="button" id="download-json">요약 JSON 저장</button></div>
+        <p class="muted" id="merge-status" role="status"></p>
+        <ul class="stats" aria-label="응답 집계">
+          <li><strong id="response-rate">—</strong><small>응답률</small></li>
+          <li><strong id="mean-score">—</strong><small>진행 속도 평균 · 5점 척도</small></li>
+          <li><strong id="positive-rate">—</strong><small>4~5점 비율</small></li>
+          <li><strong id="valid-score">—</strong><small>유효 점수 · 결측</small></li>
+        </ul>
+        <details><summary>제출 7건과 운영일지 원문 보기</summary>
+          <div class="table-wrap"><table><caption>실습 예제 제출 원장</caption><thead><tr><th scope="col">제출 순서</th><th scope="col">번호</th><th scope="col">출처</th><th scope="col">점수</th><th scope="col">후기</th></tr></thead><tbody id="raw-rows"></tbody></table></div>
+          <ul><li><strong>실습 중</strong>　원본 표를 확인하는 도중 다음 화면으로 넘어감.</li><li><strong>마무리</strong>　자료 접근 승인 절차를 묻는 질문이 나옴.</li></ul>
+        </details>
+        <div class="table-wrap"><table><caption>참석 명부와 대조한 통합표</caption><thead><tr><th scope="col">번호</th><th scope="col">점수</th><th scope="col">후기</th><th scope="col">출처</th></tr></thead><tbody id="merged-rows"></tbody></table></div>
+        <p class="muted">이 집계는 참석자 6명의 즉석 예제입니다. 보고서의 실습 데이터 90명과 합산하지 않습니다. 응답률 분모는 참석자 수이고, 평균과 4~5점 비율의 분모는 점수가 있는 응답자 수입니다.</p>
+      </div>
+      <div class="highlight"><strong>강의에서 보여줄 장면.</strong> QR 설문을 켜고 응답 01의 점수가 2점에서 3점으로 바뀌는 것을 봅니다. 참석 명부에 없는 응답 99와 운영일지 두 건은 개인 응답 집계에서 제외합니다.</div>
+    </section>
+    <section id="text" aria-labelledby="text-title">
+      <h2 id="text-title">같은 후기에서 감정과 주제 읽기</h2>
+      <div class="grid">
+        <article class="panel">
+          <h3>KOTE 감정 분석</h3>
+          <p>한국어 온라인 댓글에 43개 감정과 ‘감정 없음’을 표시한 데이터셋으로 학습한 분류기를 사용합니다. 한 후기에 여러 감정 후보가 붙을 수 있습니다.</p>
+          <p>팀장 과정의 계산 결과는 주관식 응답 68건을 바탕으로 합니다. 같은 문장을 묶은 15개 원문에 모델을 적용해 응답별 결과를 냈습니다. 응답 4번을 열어 화면 전환이 빠르다는 대목과 감정 점수를 대조해 보세요.</p>
+          <p class="muted">감정 점수는 모델의 분류 결과입니다. 교육 후기라는 맥락에 맞는지는 담당자가 원문을 읽고 판단합니다.</p>
+          <a href="../15_후기프로파일/01_후기프로파일.html">후기 원문과 KOTE 계산 결과 보기</a>
+        </article>
+        <article class="panel">
+          <h3>구조적 주제 모델링(STM)</h3>
+          <p>많은 후기에 반복되는 주제를 찾고, 사전 AI 경험과 직무에 따라 그 주제가 언급되는 비중이 어떻게 다른지 봅니다.</p>
+          <p>별도 후기 600건을 주제 4개로 분석한 결과에서 사전 AI 경험이 있는 집단의 ‘기초·단계·설명’ 주제 비중 추정치는 14.12%p 낮았습니다. 대표 단어와 후기 원문으로 이 이름이 맞는지 검토합니다.</p>
+          <p class="muted">후기 600건은 다른 실습 표본입니다. 이 차이는 별도 표본 안에서 사전 경험과 주제 비중 사이의 관련성을 보여줍니다.</p>
+          <a href="../06_확장사례/01_후기600건_실행본/10_텍스트결과보기.html">STM 계산 결과와 주제별 대표 후기 보기</a>
+        </article>
+      </div>
+      <p>첫 링크에서는 미리 계산한 감정 점수를 확인하고, 같은 화면에서 사전에 만든 문장 벡터의 군집을 다시 계산할 수 있습니다. STM은 기존 R 계산 결과를 보여 줍니다.</p>
+    </section>
+    <section id="effects" aria-labelledby="effects-title">
+      <h2 id="effects-title">보고 시간과 오류율의 변화를 비교하기</h2>
+      <p class="body-copy">참여팀과 비교팀의 월간 보고 기록을 사용합니다. 건당 보고 시간은 총 투입시간을 보고 건수로, 최종 오류율은 최종 오류가 있는 보고 건수를 전체 보고 건수로 나눕니다.</p>
+      <div class="grid">
+        <article class="panel"><h3>성향점수 매칭(PSM)</h3><p>교육 전 보고 시간, AI 학습 경험 등 기록된 특성이 비슷한 참여팀과 비교팀을 짝짓습니다. 짝짓기 전에 점수가 겹치는 범위를 확인하고, 짝지은 뒤에도 특성 차이가 남는지 봅니다.</p><p>실습 자료에서는 30쌍을 짝지었지만, 사전 특성의 최대 표준화 차이가 0.425에서 0.695로 커졌습니다. 매칭 뒤에도 비교집단의 구성을 다시 점검해야 합니다.</p></article>
+        <article class="panel"><h3>이중차분(DID)</h3><p>각 집단의 교육 전후 변화량을 구해 서로 뺍니다. 교육이 없었다면 두 집단이 비슷한 추세를 보였을지 검토하고, 같은 시기에 일어난 자동화·업무 범위 변경과 기록 누락도 확인합니다.</p><p>두 시점이 모두 남은 25쌍에서 참여팀 보고 시간은 18.19분, 비교팀은 5.98분 줄었습니다. 변화량의 차이는 <strong>건당 −12.21분</strong>입니다.</p></article>
+      </div>
+      <div class="highlight"><strong>보고서에 쓸 문장.</strong> 비교 가능한 25쌍에서 참여팀의 보고 시간이 더 줄었습니다. 최종 오류율의 변화 차이는 −4.23%p이며, 95% 구간이 −8.67~+0.21%p로 0을 포함해 오류 개선 여부는 판단을 보류합니다.</div>
+      <p><a href="../04_완성자료/02_평가질문별결과.html">행동점수·보고 시간·오류율 실행 결과</a> · <a href="../05_직접실행하기.md">Python 재실행 방법</a></p>
+    </section>
+    <section id="sem" aria-labelledby="sem-title">
+      <h2 id="sem-title">왜 현업에 적용했는지 살펴보기</h2>
+      <p class="body-copy">구조방정식은 문항 여러 개로 구성한 개념 사이의 관계를 검토할 때 씁니다. 예를 들어 절차 이해·도구 사용 자신감·오류 수정 자신감으로 ‘실습 자신감’을, 양식 적용·원본 대조·예외 기록으로 ‘현업 적용’을 측정할 수 있습니다.</p>
+      <div class="panel">
+        <h3>분석 전에 필요한 자료</h3>
+        <p>개념별 문항과 측정 시점을 먼저 정합니다. 같은 사람을 추적할 수 있는 익명 번호, 응답 척도와 결측 처리 기준이 필요합니다. 요인 구조와 적합도를 확인한 뒤 경로계수와 불확실성을 해석합니다. 단면 설문의 경로계수는 문항으로 측정한 개념 사이의 관련성으로 해석합니다.</p>
+        <pre><code>confidence =~ procedure + tool + correction
+transfer   =~ template + source_check + exception_log
+transfer   ~ confidence</code></pre>
+        <p>아래 R 코드는 300명의 수업용 모의값으로 측정모형과 경로를 계산합니다. 실습 자신감과 현업 적용의 표준화 경로계수는 0.311(95% 구간 0.189~0.434)이었습니다. R 4.6.1과 lavaan 0.7-4에서 실행한 모의자료 결과입니다.</p>
+        <a href="02_구조방정식_실습.R" download>R 실습 코드 저장</a>
+      </div>
+    </section>
+    <section id="handoff" aria-labelledby="handoff-title">
+      <h2 id="handoff-title">평가 결과를 다음 기수의 수정안으로 연결하기</h2>
+      <p class="body-copy">통합표와 운영일지를 함께 읽으면 ‘화면 전환 전에 원본 확인 시간을 두자’는 제안을 검토할 수 있습니다. 다음 회차에는 결과 확인 시간을 기록하고, 같은 속도 문항과 누락값 표시 과제로 수정안을 점검합니다.</p>
+      <label for="prompt">평가 메모 작성 요청문</label>
+      <textarea id="prompt" rows="6" readonly>첨부한 평가 요약 JSON, 후기 원문, 운영일지로 다음 기수 개선안을 작성해 주세요. 브라우저의 6명 예제, 팀장 과정 결과, STM 분석용 600건 사례를 구분해 주세요.
+각 개선안에는 관찰 내용, 근거 파일과 행, 해석 범위, 바꿀 활동, 담당자, 다음 회차 확인 지표를 적어 주세요.
+설문 수치에는 유효응답 분모를 붙이고, 후기에는 원문과 모델 점수를 구분해 주세요. 보고 시간과 오류율의 비교 결과에는 표본, 구간, 교육 전 두 집단의 차이를 함께 적어 주세요.
+자료에 없거나 점검이 필요한 항목은 확인 필요로 표시해 주세요.</textarea>
+      <div class="row"><button type="button" id="copy-prompt">요청문 복사</button><span id="copy-status" role="status"></span></div>
+    </section>
+  </main>
+  <footer aria-label="방법론 참고 문헌">
+    <strong>방법론 참고</strong>
+    <p><a href="https://aclanthology.org/2024.lrec-main.1499/">Jeon·Lee·Kim의 KOTE 안내</a> · <a href="https://www.jstatsoft.org/article/view/v091i02">Roberts·Stewart·Tingley의 STM 논문</a> · <a href="https://doi.org/10.1093/biomet/70.1.41">Rosenbaum·Rubin의 성향점수 논문</a> · <a href="https://bcallaway11.github.io/did/">Callaway·Sant’Anna의 DID 안내</a> · <a href="https://lavaan.ugent.be/tutorial/sem.html">lavaan의 SEM 예제</a></p>
+  </footer>
+  <script>
+    "use strict";
+    const roster = ["01", "02", "03", "04", "05", "06"];
+    const submissions = [
+      { order: 1, id: "01", channel: "웹 설문", score: 2, comment: "원본을 대조하는 중에 화면이 넘어갔습니다." },
+      { order: 2, id: "02", channel: "웹 설문", score: 4, comment: "문서와 표를 같은 칸에 모으니 작업 순서가 분명했습니다." },
+      { order: 3, id: "03", channel: "웹 설문", score: null, comment: "교육 뒤 자료 접근 승인을 어디서 받아야 할지 모르겠습니다." },
+      { order: 4, id: "04", channel: "웹 설문", score: 3, comment: "" },
+      { order: 5, id: "01", channel: "QR 설문", score: 3, comment: "" },
+      { order: 6, id: "05", channel: "QR 설문", score: 2, comment: "완성된 예시를 조금 더 보고 싶습니다." },
+      { order: 7, id: "99", channel: "QR 설문", score: 5, comment: "" },
+    ];
+    const $ = (id) => document.getElementById(id);
+    const percent = (n, total) => total > 0 ? (n / total * 100).toFixed(1) + "%" : "—";
+    let activeResult;
+
+    function integrate(rows) {
+      const known = new Set(roster);
+      const byPerson = new Map();
+      let unmatched = 0;
+      let repeated = 0;
+      for (const row of rows) {
+        if (!known.has(row.id)) {
+          unmatched++;
+          continue;
+        }
+        let item = byPerson.get(row.id);
+        if (item) {
+          repeated++;
+        } else {
+          item = { id: row.id, score: null, comment: "", channels: new Set() };
+          byPerson.set(row.id, item);
+        }
+        item.channels.add(row.channel);
+        if (Number.isInteger(row.score) && row.score >= 1 && row.score <= 5) item.score = row.score;
+        if (row.comment.trim()) item.comment = row.comment;
+      }
+      const responders = Array.from(byPerson.values(), (item) => ({ ...item, channels: Array.from(item.channels) }));
+      const scores = responders.filter((item) => item.score !== null).map((item) => item.score);
+      const counts = {
+        attendees: roster.length,
+        responses: responders.length,
+        validScores: scores.length,
+        missingScores: responders.length - scores.length,
+        positiveScores: scores.filter((score) => score >= 4).length,
+        mean: scores.length > 0 ? scores.reduce((sum, score) => sum + score, 0) / scores.length : null,
+        comments: responders.filter((item) => item.comment !== "").length,
+        repeated, unmatched,
+      };
+      return { counts, responders };
+    }
+
+    function row(values) {
+      const tr = document.createElement("tr");
+      for (const value of values) {
+        const td = document.createElement("td");
+        td.textContent = value ?? "—";
+        tr.append(td);
+      }
+      return tr;
+    }
+
+    function render() {
+      const channels = [];
+      if ($("include-web").checked) channels.push("웹 설문");
+      if ($("include-qr").checked) channels.push("QR 설문");
+      const rows = submissions.filter((item) => channels.includes(item.channel));
+      activeResult = { scope: "교육용 브라우저 예제", channels, ...integrate(rows) };
+      const c = activeResult.counts;
+      $("response-rate").textContent = percent(c.responses, c.attendees);
+      $("mean-score").textContent = c.mean === null ? "—" : c.mean.toFixed(2);
+      $("positive-rate").textContent = percent(c.positiveScores, c.validScores);
+      $("valid-score").textContent = c.validScores + "명 · " + c.missingScores + "명";
+      $("merge-status").textContent = "참석 " + c.attendees + "명 중 " + c.responses + "명 응답 · 같은 사람의 추가 제출 " + c.repeated + "건 · 명부 밖 " + c.unmatched + "건 제외 · 후기 " + c.comments + "건";
+      $("merged-rows").replaceChildren(...activeResult.responders.map((item) => row(["응답 " + item.id, item.score, item.comment || "—", item.channels.join(" · ")])));
+    }
+
+    function download(name, type, content) {
+      const url = URL.createObjectURL(new Blob([content], { type }));
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = name;
+      a.click();
+      window.setTimeout(() => URL.revokeObjectURL(url), 2000);
+    }
+
+    function csvValue(value) {
+      return '"' + String(value ?? "").replaceAll('"', '""') + '"';
+    }
+
+    $("raw-rows").replaceChildren(...submissions.map((item) => row([item.order, "응답 " + item.id, item.channel, item.score, item.comment || "—"])));
+    $("aggregate").addEventListener("click", render);
+    $("include-web").addEventListener("change", render);
+    $("include-qr").addEventListener("change", render);
+    $("download-csv").addEventListener("click", () => {
+      const rows = [["응답 번호","속도 점수","후기","출처"], ...activeResult.responders.map((item) => ["응답 " + item.id, item.score, item.comment, item.channels.join(" · ")])];
+      download("평가_응답통합.csv", "text/csv;charset=utf-8", "\ufeff" + rows.map((entry) => entry.map(csvValue).join(",")).join("\r\n"));
+    });
+    $("download-json").addEventListener("click", () => download("평가_집계요약.json", "application/json;charset=utf-8", JSON.stringify(activeResult, null, 2)));
+    $("copy-prompt").addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText($("prompt").value);
+        $("copy-status").textContent = "요청문을 복사했습니다.";
+      } catch {
+        $("prompt").focus();
+        $("prompt").select();
+        $("copy-status").textContent = "선택된 요청문을 복사해 주세요.";
+      }
+    });
+    render();
+  </script>
+</body>
+</html>

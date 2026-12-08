@@ -1,0 +1,88 @@
+{
+  "repository": "K-Dense-AI/scientific-agent-skills",
+  "commit": "4c84072e38c381581b8217a314211d24cc20a4d3",
+  "skill_name": "literature-review",
+  "skill_version": "1.11",
+  "license": "MIT",
+  "checked_date": "2026-12-01",
+  "files": [
+    {
+      "upstream_path": "LICENSE.md",
+      "installed_path": "LICENSE.md",
+      "bytes": 1068,
+      "sha256": "09b02a3c9df3053c55531d503357a9c7cde275970e6c3ceaa1ddf5f0e90b40c1"
+    },
+    {
+      "upstream_path": "skills/literature-review/SKILL.md",
+      "installed_path": "SKILL.md",
+      "bytes": 12869,
+      "sha256": "16a9e85bcdcb9bb859e1646bf836e51b22900445ba2e367d8d75be05b5a5cba8"
+    },
+    {
+      "upstream_path": "skills/literature-review/assets/review_template.md",
+      "installed_path": "assets/review_template.md",
+      "bytes": 13769,
+      "sha256": "08671516976d01a7004f8ae7c944a50c253877504720c15d5fa24eed90889819"
+    },
+    {
+      "upstream_path": "skills/literature-review/references/citation_styles.md",
+      "installed_path": "references/citation_styles.md",
+      "bytes": 7627,
+      "sha256": "2a50e43b18c2fff781e04406deb66186ba8f91ed28af32004aba63c63dcc1789"
+    },
+    {
+      "upstream_path": "skills/literature-review/references/core_workflow.md",
+      "installed_path": "references/core_workflow.md",
+      "bytes": 11876,
+      "sha256": "4d63f1087c98efeec7c7bf622bed6e0456a9c7c3defe584995917f2de6f2c601"
+    },
+    {
+      "upstream_path": "skills/literature-review/references/database_strategies.md",
+      "installed_path": "references/database_strategies.md",
+      "bytes": 10431,
+      "sha256": "24b56cd88128a9016520ed6b5e2abb79e19dc9b86cbf064927e9056aa1504f48"
+    },
+    {
+      "upstream_path": "skills/literature-review/references/example_workflow.md",
+      "installed_path": "references/example_workflow.md",
+      "bytes": 3078,
+      "sha256": "86336c42f78ff282430a6cdd2282a99562cc9d5e46b62e70a33bd839f9ab726a"
+    },
+    {
+      "upstream_path": "skills/literature-review/references/search_and_citation.md",
+      "installed_path": "references/search_and_citation.md",
+      "bytes": 4685,
+      "sha256": "f33d671351989ee86066b9a21bdbf630a1f60001ada92fda4c942006d37b74fe"
+    },
+    {
+      "upstream_path": "skills/literature-review/scripts/generate_pdf.py",
+      "installed_path": "scripts/generate_pdf.py",
+      "bytes": 4990,
+      "sha256": "0ba1b16b196b64d4966e5f055a289f0c17e3579a84254abe47ff63be95b4f136"
+    },
+    {
+      "upstream_path": "skills/literature-review/scripts/generate_schematic.py",
+      "installed_path": "scripts/generate_schematic.py",
+      "bytes": 7782,
+      "sha256": "0c81ce099d5ab9aa3d3c486aa9bd3e81ee1117e18a54db14bb0a68de61eaa4bc"
+    },
+    {
+      "upstream_path": "skills/literature-review/scripts/generate_schematic_ai.py",
+      "installed_path": "scripts/generate_schematic_ai.py",
+      "bytes": 35684,
+      "sha256": "7316f2df92f442b8c60a5dd2bd8b504e17449d4be89352e5af24be2239700046"
+    },
+    {
+      "upstream_path": "skills/literature-review/scripts/search_databases.py",
+      "installed_path": "scripts/search_databases.py",
+      "bytes": 8769,
+      "sha256": "76f47fd18ca28df4985ffc6d30d5ad659e67c8058bb3de8f385c2443752f4eaf"
+    },
+    {
+      "upstream_path": "skills/literature-review/scripts/verify_citations.py",
+      "installed_path": "scripts/verify_citations.py",
+      "bytes": 9960,
+      "sha256": "4c8e8377718ddd47e9cd7cef706935b04910af5d13bfd920970dcf41d4ef3706"
+    }
+  ]
+}

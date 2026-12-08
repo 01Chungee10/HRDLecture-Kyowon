@@ -1,0 +1,3 @@
+﻿사전변수,기준점주변분석범위,표본수,기준점에서의차이,신뢰구간하한,신뢰구간상한,해석,실습용가상자료여부
+behavior_score_pre,12,314,-0.7412620888,-3.5518871336,2.0693629560,continuity check; non-significance does not establish validity,True
+tenure_years_pre,12,314,-0.3715528622,-1.2776418352,0.5345361108,continuity check; non-significance does not establish validity,True

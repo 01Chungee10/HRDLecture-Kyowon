@@ -1,0 +1,52 @@
+{
+  "status": "executed_on_mac_and_results_transferred",
+  "synthetic_documents": 600,
+  "separate_from_leader_240": true,
+  "viewer": "10_텍스트결과보기.html",
+  "kote": {
+    "model": "searle-j/kote_for_easygoing_people",
+    "revision": "0d493bc0cbd30923751a1ae7aa34ccfbee08b88d",
+    "documents": 600,
+    "labels": 44,
+    "seconds": 17.89,
+    "examples_seconds": 1.21,
+    "threshold": 0.4,
+    "meaning": "다중 정서 점수; 만족도나 긍정률이 아님"
+  },
+  "stm": {
+    "version": "1.3.10",
+    "documents": 600,
+    "vocabulary": 61,
+    "K": 4,
+    "seconds": 28.1938,
+    "all_checked_models_converged": true,
+    "topic3_difference_pp": 10.16,
+    "topic3_interval_pp": [
+      6.38,
+      13.96
+    ],
+    "topic4_difference_pp": -14.12,
+    "topic4_interval_pp": [
+      -17.79,
+      -10.34
+    ],
+    "meaning": "직무·근속을 포함한 합성 자료에서 사전 AI 경험 1−0과 토픽 비중의 관련성"
+  },
+  "joint_file": "07_실행결과/05_결합검토/01_문서별_정서토픽공변량.csv",
+  "checks": [
+    "600 unique source document IDs",
+    "source SHA256 and MD5 match actual run",
+    "all KOTE outputs 44 labels and range0to1",
+    "600 STM proportions sum to1",
+    "600 exact IDs across source/KOTE/STM",
+    "JS syntax check",
+    "plot PNG visual inspection"
+  ],
+  "browser_interaction_verified": false,
+  "sources": [
+    "https://aclanthology.org/2024.lrec-main.1499/",
+    "https://github.com/searle-j/KOTE",
+    "https://cran.r-project.org/web/packages/stm/refman/stm.html",
+    "https://www.jstatsoft.org/article/view/v091i02"
+  ]
+}

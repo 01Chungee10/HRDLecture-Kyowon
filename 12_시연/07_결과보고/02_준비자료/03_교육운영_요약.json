@@ -1,0 +1,52 @@
+{
+  "course_id": "과정01",
+  "is_synthetic": true,
+  "status": "assumed_completed_course_not_live_workshop",
+  "sessions": [
+    "2027-08-03",
+    "2027-08-04",
+    "2027-08-06",
+    "2027-08-07"
+  ],
+  "learning_hours": 12,
+  "population": {
+    "leaders": 240,
+    "teams": 240,
+    "unit_clusters": 24,
+    "invited": 96,
+    "attended": 90,
+    "nonattended": 150,
+    "completed": 76,
+    "partial": 14
+  },
+  "reaction": {
+    "eligible": 90,
+    "responses": 72,
+    "groups": [
+      {
+        "status": "completed",
+        "eligible": 76,
+        "respondents": 62,
+        "nonrespondents": 14
+      },
+      {
+        "status": "partial",
+        "eligible": 14,
+        "respondents": 10,
+        "nonrespondents": 4
+      }
+    ]
+  },
+  "operation_features": [
+    "공지",
+    "질의응답",
+    "투표",
+    "퀴즈"
+  ],
+  "excluded_features": [
+    "과제제출",
+    "강사피드백"
+  ],
+  "note": "실습용 참여 자료와 평가 요약에서 작성한 운영 요약. 실제 서버의 질문·투표 기록과 결합하지 않음.",
+  "source": "12_시연/06_교육결과분석/02_준비자료/01_교육참여.csv"
+}

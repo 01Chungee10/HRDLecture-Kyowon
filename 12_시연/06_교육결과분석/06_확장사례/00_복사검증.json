@@ -1,0 +1,404 @@
+{
+  "status": "source_and_public_copy_hashes_verified",
+  "copied_at_utc": "2026-12-04T05:38:54.075609+00:00",
+  "not_new_model_execution": true,
+  "AX_course_id": "과정01",
+  "cases": [
+    {
+      "case_id": "SYN_TEXT_REVIEW_2027_V1",
+      "n": 600
+    },
+    {
+      "case_id": "SYN_RDD_LEADER_2027_DEMO_01",
+      "n": 800
+    }
+  ],
+  "files": [
+    {
+      "source": "11_시연강의/05_텍스트분석/00_시연안내.md",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/00_시연안내.md",
+      "sha256": "d0ce9c13a2f63a980bf33951cd20a4260bc1cc0431ba7c617fef060fbbedc87f",
+      "byte_identical": false,
+      "copy_sha256": "81552bd7865560d978232eea67ed730801aa0f22a97b634b5999853cd4ecb3d9"
+    },
+    {
+      "source": "11_시연강의/05_텍스트분석/01_가상코퍼스_생성.py",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/01_후기자료_생성.py",
+      "sha256": "3cb23f787747fff85f5d6f2e4af68fe3a205994da959835ecfabaab80c74e2fc",
+      "byte_identical": false,
+      "copy_sha256": "12650e0fc2de933f61ff241b999b2fbb54668e8ebb201d920a56cc67ced3a490"
+    },
+    {
+      "source": "11_시연강의/05_텍스트분석/02_가상교육후기.csv",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/02_교육후기.csv",
+      "sha256": "80c7c6499bb51f94228799136c0f3ab8cab263c7df8888ba435dd154c212cf6e",
+      "byte_identical": false,
+      "copy_sha256": "cb42b68912c88bc57d04dd5a6a6607359267a8777568f721578149183befdb66"
+    },
+    {
+      "source": "11_시연강의/05_텍스트분석/03_전처리사전.csv",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/03_전처리사전.csv",
+      "sha256": "5272f08a37e18314df77c48eacbf14ba6a45406fae1cc82a92737f963b05b38d",
+      "byte_identical": false,
+      "copy_sha256": "e31062ffae3d62abbff473204beb40252a504d7365ad9ad6c245f863e0268e51"
+    },
+    {
+      "source": "11_시연강의/05_텍스트분석/04_감정검토_예문.csv",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/04_감정검토_예문.csv",
+      "sha256": "29162b319bb837108c29d9b1480b6a1dd83b26a42e0928f38607f0d79038b409",
+      "byte_identical": false,
+      "copy_sha256": "b01142d052676e2213da39c132355addab37f324a242b221786b668dca35d642"
+    },
+    {
+      "source": "11_시연강의/05_텍스트분석/05_KOTE_실행.py",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/05_KOTE_실행.py",
+      "sha256": "ac9b2e3aa2af4ccc3ed7b5a318773a5be0fc34d7f802fb5d0afa8ebc09d3f7e3",
+      "byte_identical": false,
+      "copy_sha256": "2f562d72222ce40aba626c4e6cf74a558399f8632a99b339008a0111c971b604"
+    },
+    {
+      "source": "11_시연강의/05_텍스트분석/06_STM_실행.R",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/06_STM_실행.R",
+      "sha256": "4029fa9103929e1cc14a8fdc09a895ae4579228dc972b9b55b8f4d3daa49b95d",
+      "byte_identical": false,
+      "copy_sha256": "e9143ab888a0a4b79d05861cab8c1c7e92e5e29c1896aa4cdccc403e7d4f849e"
+    },
+    {
+      "source": "11_시연강의/05_텍스트분석/07_실행결과/01_KOTE/01_KOTE_문서별결과.json",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/01_KOTE/01_KOTE_문서별결과.json",
+      "sha256": "3121a01b6f2ac848e1a30d0a6cff17657dfc37948760d6ed574a5ea322879572",
+      "byte_identical": true,
+      "copy_sha256": "3121a01b6f2ac848e1a30d0a6cff17657dfc37948760d6ed574a5ea322879572"
+    },
+    {
+      "source": "11_시연강의/05_텍스트분석/07_실행결과/01_KOTE/02_KOTE_감정별집계.csv",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/01_KOTE/02_KOTE_감정별집계.csv",
+      "sha256": "45478b561d609285ea08bd18da7c31de2cb56b53a77654996bc841257b4eae8c",
+      "byte_identical": false,
+      "copy_sha256": "e1acd35d6fdb64dcf73ac3c24b72d821007dac270362806901c8f4d53c579562"
+    },
+    {
+      "source": "11_시연강의/05_텍스트분석/07_실행결과/01_KOTE/03_KOTE_실행요약.json",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/01_KOTE/03_KOTE_실행요약.json",
+      "sha256": "3bc333055eee9c7d827d0dc4ce82ba2505522be61c9c37639ba3940b1be3f68e",
+      "byte_identical": false,
+      "copy_sha256": "6fb8d1ce78ad4a243384154b1ac7c06cf2f53e5e260db5b5f1837f57e24ebdcd"
+    },
+    {
+      "source": "11_시연강의/05_텍스트분석/07_실행결과/02_STM/01_토픽_상위단어.csv",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/02_STM/01_토픽_상위단어.csv",
+      "sha256": "d36f37073251837e34c6bb92ff657931a3714eb67148e6b6d43188aa85a90c2e",
+      "byte_identical": false,
+      "copy_sha256": "32dc826d65dd393a7ae4e019dcb2f1912b5f0926d294d597428f1f908d353741"
+    },
+    {
+      "source": "11_시연강의/05_텍스트분석/07_실행결과/02_STM/02_사전경험_토픽비중차이.csv",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/02_STM/02_사전경험_토픽비중차이.csv",
+      "sha256": "57361a3719b58b93830ab9ffa571b208d6a4e54bb7e73c5acf29b8a91e0eae6f",
+      "byte_identical": false,
+      "copy_sha256": "b657a483315436d436f564d0d0fb6e15ac9c0ec49c0b24033763232050fec654"
+    },
+    {
+      "source": "11_시연강의/05_텍스트분석/07_실행결과/02_STM/03_문서별토픽비중.csv",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/02_STM/03_문서별토픽비중.csv",
+      "sha256": "b5f279eb25bffccd7c44a9a6857c639b6805120592e7ec84aede97273f32316f",
+      "byte_identical": false,
+      "copy_sha256": "05142fedc9a7761e5bc55d16554b781574db56d55f8f4535c9828cc3702be6de"
+    },
+    {
+      "source": "11_시연강의/05_텍스트분석/07_실행결과/02_STM/04_토픽별대표원문.csv",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/02_STM/04_토픽별대표원문.csv",
+      "sha256": "b641c2376c6620653308fe710c58905839f30c8802c1f984fa8a3b08c14e06db",
+      "byte_identical": false,
+      "copy_sha256": "c78963d8032f9323e9e7d5791d48cd6f495927073d2b6bb84020d63a0d57a6db"
+    },
+    {
+      "source": "11_시연강의/05_텍스트분석/07_실행결과/02_STM/05_직무별표현_별도모형.csv",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/02_STM/05_직무별표현_별도모형.csv",
+      "sha256": "8eef468bff39f6267a9f88c844bd9bc899c15fe3049fe581f24568e8b3ea9c29",
+      "byte_identical": false,
+      "copy_sha256": "98ca609df772cc5da85665b6f0db1ab889d7c74607f0001803f98174b8eb4321"
+    },
+    {
+      "source": "11_시연강의/05_텍스트분석/07_실행결과/02_STM/06_K비교_진단.csv",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/02_STM/06_K비교_진단.csv",
+      "sha256": "0faab295033dc5e01efa0a9dadfe2dbc0f4e3990b5d1872eb214f7736ca5d33c",
+      "byte_identical": false,
+      "copy_sha256": "558a8b4a0f3216084008ad7ad92adb6a8aa88ea9d7c5114bfcbbf5fe467001a7"
+    },
+    {
+      "source": "11_시연강의/05_텍스트분석/07_실행결과/02_STM/08_R_실행환경.txt",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/02_STM/08_R_실행환경.txt",
+      "sha256": "2baae2900c298c2703cc76755fcd0b83bfadc6f07cee879177419603fa1943ec",
+      "byte_identical": true,
+      "copy_sha256": "2baae2900c298c2703cc76755fcd0b83bfadc6f07cee879177419603fa1943ec"
+    },
+    {
+      "source": "11_시연강의/05_텍스트분석/07_실행결과/02_STM/09_STM_실행요약.json",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/02_STM/09_STM_실행요약.json",
+      "sha256": "19c9d3930660b025a95b1e8c712efd511c955b728aab2a5b2a705d25db8ee9ec",
+      "byte_identical": true,
+      "copy_sha256": "19c9d3930660b025a95b1e8c712efd511c955b728aab2a5b2a705d25db8ee9ec"
+    },
+    {
+      "source": "11_시연강의/05_텍스트분석/07_실행결과/03_KOTE_예문/01_KOTE_문서별결과.json",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/03_KOTE_예문/01_KOTE_문서별결과.json",
+      "sha256": "fd0255c855d065e6f9a093819dcc8b14bb1e78cf6aaa5d91724a9c5491eb4877",
+      "byte_identical": true,
+      "copy_sha256": "fd0255c855d065e6f9a093819dcc8b14bb1e78cf6aaa5d91724a9c5491eb4877"
+    },
+    {
+      "source": "11_시연강의/05_텍스트분석/07_실행결과/03_KOTE_예문/02_KOTE_감정별집계.csv",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/03_KOTE_예문/02_KOTE_감정별집계.csv",
+      "sha256": "f7a06329077eb05e5ce866e511aed1738ec18c54c7fa9307129326a42e347a8f",
+      "byte_identical": false,
+      "copy_sha256": "46aa359de92efcc553780908416b8bb3a64f453d6793814dbb925fb42db0423d"
+    },
+    {
+      "source": "11_시연강의/05_텍스트분석/07_실행결과/03_KOTE_예문/03_KOTE_실행요약.json",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/03_KOTE_예문/03_KOTE_실행요약.json",
+      "sha256": "06c84142cdda3f8d777fe555e4f72220cd2be272c281c58f127b01f0d82b6f34",
+      "byte_identical": true,
+      "copy_sha256": "06c84142cdda3f8d777fe555e4f72220cd2be272c281c58f127b01f0d82b6f34"
+    },
+    {
+      "source": "11_시연강의/05_텍스트분석/07_실행결과/04_차트/01_KOTE_상위정서.png",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/04_차트/01_KOTE_상위정서.png",
+      "sha256": "9a22bb4fbc3e118b87f24c340eff6445df4995ec157c088cff3379cd0b595707",
+      "byte_identical": true,
+      "copy_sha256": "9a22bb4fbc3e118b87f24c340eff6445df4995ec157c088cff3379cd0b595707"
+    },
+    {
+      "source": "11_시연강의/05_텍스트분석/07_실행결과/04_차트/01_KOTE_상위정서.svg",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/04_차트/01_KOTE_상위정서.svg",
+      "sha256": "b3327d98bae16578a360cf867441dc7f1e42fd6d570eeafbe9cc5c3b441a33ab",
+      "byte_identical": true,
+      "copy_sha256": "b3327d98bae16578a360cf867441dc7f1e42fd6d570eeafbe9cc5c3b441a33ab"
+    },
+    {
+      "source": "11_시연강의/05_텍스트분석/07_실행결과/04_차트/02_STM_사전경험차이.png",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/04_차트/02_STM_사전경험차이.png",
+      "sha256": "20478f7a047c5b71d97642b43eb64685aa6c71311db848a9b55de552936b6a07",
+      "byte_identical": true,
+      "copy_sha256": "20478f7a047c5b71d97642b43eb64685aa6c71311db848a9b55de552936b6a07"
+    },
+    {
+      "source": "11_시연강의/05_텍스트분석/07_실행결과/04_차트/02_STM_사전경험차이.svg",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/04_차트/02_STM_사전경험차이.svg",
+      "sha256": "06ee91f4126aa72d7cc8a2a4f71fea3adf9780363ee248c687630c7c1c6691ad",
+      "byte_identical": true,
+      "copy_sha256": "06ee91f4126aa72d7cc8a2a4f71fea3adf9780363ee248c687630c7c1c6691ad"
+    },
+    {
+      "source": "11_시연강의/05_텍스트분석/07_실행결과/05_결합검토/01_문서별_정서토픽공변량.csv",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/05_결합검토/01_문서별_정서토픽공변량.csv",
+      "sha256": "227dc3bb49f9a15572538a66cd3a031709940b232a651707a498fdbd97542d35",
+      "byte_identical": false,
+      "copy_sha256": "e222a3b513e41210b6aad3bc0e976b20b49bcf2c4eaa56579de47e4c110bf433"
+    },
+    {
+      "source": "11_시연강의/05_텍스트분석/07_실행결과/05_결합검토/02_집단별_기술요약.json",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/05_결합검토/02_집단별_기술요약.json",
+      "sha256": "f1a45f6d5ab903261089af7999c9e2ec950bb0e454b2e32ba1ceb56ed8cb25e1",
+      "byte_identical": true,
+      "copy_sha256": "f1a45f6d5ab903261089af7999c9e2ec950bb0e454b2e32ba1ceb56ed8cb25e1"
+    },
+    {
+      "source": "11_시연강의/05_텍스트분석/08_결과화면_생성.py",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/08_결과화면_생성.py",
+      "sha256": "6603bfcd0dd4042e10f3b0c6b5198ae80ff6a76a2d3f18e1ff8bf61d7ecf7541",
+      "byte_identical": false,
+      "copy_sha256": "5f280963923f1a5224ce80637b5ceb12b5603d16fe74425a51315e85f6ac1740"
+    },
+    {
+      "source": "11_시연강의/05_텍스트분석/09_생성기록.json",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/09_생성기록.json",
+      "sha256": "07eb53964b16c02dfedc2e25d210a81b32dc9631a4bc40dae479626d86a94641",
+      "byte_identical": false,
+      "copy_sha256": "590d03ab3c6c598e34257238c3efc1d84105309903c23c2ba5885c87dd4eeee4"
+    },
+    {
+      "source": "11_시연강의/05_텍스트분석/10_텍스트결과보기.html",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/10_텍스트결과보기.html",
+      "sha256": "6001c77172755e37ad57754a1482c578cb67e2cdaa667f13bd8c7fbe13c63cbd",
+      "byte_identical": false,
+      "copy_sha256": "0d28d2057106e0e7c491a251a9485abd54423a1b565dca1b49fc3df07f971433"
+    },
+    {
+      "source": "11_시연강의/05_텍스트분석/11_변수사전.csv",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/11_변수사전.csv",
+      "sha256": "3fd2f79daca90f6f9cdbe729d0a800b8aa88c3bedc8fa2eeb17961848fa1df5d",
+      "byte_identical": false,
+      "copy_sha256": "ec247f453daa4bbc79595d0c0562a58de64fa36ed60cac5a417a875f49dea85a"
+    },
+    {
+      "source": "11_시연강의/05_텍스트분석/12_출처.json",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/12_출처.json",
+      "sha256": "9cb6033b41915a3c840edab7a54b70d8daff13d4fc47bdcb0d73016f867878b0",
+      "byte_identical": true,
+      "copy_sha256": "9cb6033b41915a3c840edab7a54b70d8daff13d4fc47bdcb0d73016f867878b0"
+    },
+    {
+      "source": "11_시연강의/05_텍스트분석/13_결과검토_프롬프트.md",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/13_결과검토_프롬프트.md",
+      "sha256": "d4f06442c36dcadb52e29b06e5f5092a98d71d48e3b53584653042c726624ed5",
+      "byte_identical": false,
+      "copy_sha256": "5228346c85fc4bc7b5073b9b71f5f28fd36727e2b526b576c89d7bfcfd49aa21"
+    },
+    {
+      "source": "11_시연강의/05_텍스트분석/14_Python_의존성.txt",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/14_Python_의존성.txt",
+      "sha256": "d1611e237868f7bd3026596bf199eb4468cac0076b982cd68c0537e7e0ee96be",
+      "byte_identical": true,
+      "copy_sha256": "d1611e237868f7bd3026596bf199eb4468cac0076b982cd68c0537e7e0ee96be"
+    },
+    {
+      "source": "11_시연강의/05_텍스트분석/15_환경준비.md",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/15_환경준비.md",
+      "sha256": "2f65f6e95c8a49836404417098f4cac1a4ef600a23d344cda8b81c91675d1ff3",
+      "byte_identical": false,
+      "copy_sha256": "376afb919d9dc5ff57bee34bfe59364d28540d01057dc4912786d2d682ac343c"
+    },
+    {
+      "source": "11_시연강의/05_텍스트분석/16_문서단위_결합.py",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/16_문서단위_결합.py",
+      "sha256": "e91fec8dded8259484226b5174a3a04d7798bfcf56715f7d7fc38883a8f85a64",
+      "byte_identical": false,
+      "copy_sha256": "a36d96dcb3bc779c809577411e228ff55957d6a4b9e8db975106ec478135132c"
+    },
+    {
+      "source": "11_시연강의/05_텍스트분석/17_발표용핵심.json",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/17_발표용핵심.json",
+      "sha256": "32544d588858b750cfdc8fe680a00fef663ec1eb2e95737eab22228e8dfd45be",
+      "byte_identical": true,
+      "copy_sha256": "32544d588858b750cfdc8fe680a00fef663ec1eb2e95737eab22228e8dfd45be"
+    },
+    {
+      "source": "11_시연강의/05_텍스트분석/18_실행검증.md",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/18_실행검증.md",
+      "sha256": "0f975401585fde2b7e3ef41bf67343dff19fe74db54f1ca0acb379ce7a263095",
+      "byte_identical": false,
+      "copy_sha256": "b452430eea5040b2baae21e0104a040dbfd6e492a86ff60d23a3132247f61de4"
+    },
+    {
+      "source": "11_시연강의/04_계량평가/01_계량평가_실행.py",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/02_지원자800명_기준점분석/01_계량평가_실행.py",
+      "sha256": "28d89f2f441756ca6662f1b59eca89665f6563bdfb3005fea02e4084247696e3",
+      "byte_identical": false,
+      "copy_sha256": "9fe8fda7e74e32df6259e77bd85ae30c7a1fd6c5728fdab6439f5e0a6db9a574"
+    },
+    {
+      "source": "11_시연강의/04_계량평가/02_RDD_가상자료_생성.py",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/02_지원자800명_기준점분석/02_RDD_실습자료_생성.py",
+      "sha256": "846eadb73c30e64976b7bfff9251798f7dbd780cb93db977fb2661304bdf9c73",
+      "byte_identical": false,
+      "copy_sha256": "2a4e07836616fafc23b2f4f97f58aded22c89bda9bf53e4fa1a32202e54762d3"
+    },
+    {
+      "source": "11_시연강의/04_계량평가/03_RDD_가상자료.csv",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/02_지원자800명_기준점분석/03_RDD_실습자료.csv",
+      "sha256": "04660cd01859456c01a5cb8e5ccb479987dbaa282d07586e09331b14c5d1b1df",
+      "byte_identical": false,
+      "copy_sha256": "fc8fcf8d5810c6f87fc32164235d201edf8acf445f90f24786c89559f8c5f40c"
+    },
+    {
+      "source": "11_시연강의/04_계량평가/04_RDD_변수사전.csv",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/02_지원자800명_기준점분석/04_RDD_변수사전.csv",
+      "sha256": "f53725b01ff6553bfc670ab7136d1862b2432eea75eb7245a2959876d1e3892d",
+      "byte_identical": false,
+      "copy_sha256": "1300cfe8130e1feb0cf79aed1e7a187b26deeeb22d689764891df34b5c81fbc7"
+    },
+    {
+      "source": "11_시연강의/04_계량평가/05_방법과출처.md",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/02_지원자800명_기준점분석/05_방법과출처.md",
+      "sha256": "88000eb67deff90770d11283da3216ac1afda0ac9b08b264ed24068d90c4b7ea",
+      "byte_identical": false,
+      "copy_sha256": "91eb37f4a2573713e56f932de01d543cd7a8ef05f0fd3ee62c879a68411b35a0"
+    },
+    {
+      "source": "11_시연강의/04_계량평가/06_분석프롬프트.md",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/02_지원자800명_기준점분석/06_분석프롬프트.md",
+      "sha256": "ec331b4ead954a60811988080c8774c30f5a2e9fc72f7f32f98d431fb48c0973",
+      "byte_identical": false,
+      "copy_sha256": "536e66e97fae7b2c177c6488dbaa60643a81ee36ecb91c4de2e9236436857234"
+    },
+    {
+      "source": "11_시연강의/04_계량평가/07_실행환경.txt",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/02_지원자800명_기준점분석/07_실행환경.txt",
+      "sha256": "de3b651ec987ed69720b4c8bb0074abe9a3873fb8be962de9720448253ce5eb6",
+      "byte_identical": true,
+      "copy_sha256": "de3b651ec987ed69720b4c8bb0074abe9a3873fb8be962de9720448253ce5eb6"
+    },
+    {
+      "source": "11_시연강의/04_계량평가/10_RDD_생성기록.json",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/02_지원자800명_기준점분석/10_RDD_생성기록.json",
+      "sha256": "125ac6f0ebb96c2c55359c8b63b9472d90829e7b7e76360f3b336a18dda53cb5",
+      "byte_identical": false,
+      "copy_sha256": "1ba0b40e8723f5c35c3bea25b57325fea8bdde8e95685f580424d424da8c32a1"
+    },
+    {
+      "source": "11_시연강의/04_계량평가/08_결과/01_발표용요약.json",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/02_지원자800명_기준점분석/08_결과/01_발표용요약.json",
+      "sha256": "5604a75f43637a13bfbb948f01a40acfc5214078e79fd00bbe94b681e64cc5a7",
+      "byte_identical": false,
+      "copy_sha256": "fcfc8c5bf0103da79f9b78648aaa5695d3fb6a0d8e7b66cd6543eae2b9dfe871"
+    },
+    {
+      "source": "11_시연강의/04_계량평가/08_결과/03_RDD_대역폭비교.csv",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/02_지원자800명_기준점분석/08_결과/03_RDD_대역폭비교.csv",
+      "sha256": "bccba2d8b2c395ebbe896585d5bd3cf6668faa22610d9c06027aeebd85dc3556",
+      "byte_identical": false,
+      "copy_sha256": "548bd1abd4cb68b559227a514576a6ac5de1cf63138f1fa7afc0b6fe4e7590ec"
+    },
+    {
+      "source": "11_시연강의/04_계량평가/08_결과/04_RDD_사전변수점검.csv",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/02_지원자800명_기준점분석/08_결과/04_RDD_사전변수점검.csv",
+      "sha256": "1d41f479afdc5a213777af869a9c82f98bc796284bd4f57dbdc7e08f784897a6",
+      "byte_identical": false,
+      "copy_sha256": "1b0d63087bbdbf134ea7c76adb749bb83a5c49b5b9f75e9e1448f71245d2c183"
+    },
+    {
+      "source": "11_시연강의/04_계량평가/08_결과/13_RDD기준점.png",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/02_지원자800명_기준점분석/08_결과/13_RDD기준점.png",
+      "sha256": "48e1f474a8adc514dc4ddeef510f1c46d44157e7840cac8cb4c9e40ef6ca0b43",
+      "byte_identical": true,
+      "copy_sha256": "48e1f474a8adc514dc4ddeef510f1c46d44157e7840cac8cb4c9e40ef6ca0b43"
+    },
+    {
+      "source": "11_시연강의/04_계량평가/08_결과/13_RDD기준점.svg",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/02_지원자800명_기준점분석/08_결과/13_RDD기준점.svg",
+      "sha256": "3baa3744b6de7f5841504f8fbc8d15a9686985a8682ea5dafcc7659f3aef1d48",
+      "byte_identical": true,
+      "copy_sha256": "3baa3744b6de7f5841504f8fbc8d15a9686985a8682ea5dafcc7659f3aef1d48"
+    },
+    {
+      "source": "11_시연강의/04_계량평가/08_결과/14_RDD대역폭.png",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/02_지원자800명_기준점분석/08_결과/14_RDD대역폭.png",
+      "sha256": "eeed9da0291ae56e235b58a29da08a032b2cd6e18bf6e16a30e5a847d3c8ddf1",
+      "byte_identical": true,
+      "copy_sha256": "eeed9da0291ae56e235b58a29da08a032b2cd6e18bf6e16a30e5a847d3c8ddf1"
+    },
+    {
+      "source": "11_시연강의/04_계량평가/08_결과/14_RDD대역폭.svg",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/02_지원자800명_기준점분석/08_결과/14_RDD대역폭.svg",
+      "sha256": "22338e9f0cf44425dcf0bdd9e80c8aaa3292ee1619d8bdb1000d09b6ce76984c",
+      "byte_identical": true,
+      "copy_sha256": "22338e9f0cf44425dcf0bdd9e80c8aaa3292ee1619d8bdb1000d09b6ce76984c"
+    },
+    {
+      "source": "11_시연강의/04_계량평가/08_결과/17_재현검증.json",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/02_지원자800명_기준점분석/08_결과/17_재현검증.json",
+      "sha256": "0fa8a2273a89c3cf0503106d1d48087e8008b1064c9b716c599b254625d35d3b",
+      "byte_identical": true,
+      "copy_sha256": "0fa8a2273a89c3cf0503106d1d48087e8008b1064c9b716c599b254625d35d3b"
+    }
+  ],
+  "table_header_migration": {
+    "headers": "Korean",
+    "original_data_values_preserved": true,
+    "source_sha256_preserved": true,
+    "copy_sha256": "current learner copy; includes Korean table I/O and Windows guidance",
+    "model_execution": "not rerun during header migration"
+  },
+  "distribution_note": "source는 최초 원본의 제작 저장소 경로입니다. 현재 실습 파일은 copy에 포함되며 배포 명세가 현재 해시를 검증합니다."
+}

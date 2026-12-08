@@ -1,0 +1,21 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+node_modules/
+__pycache__/
+data/private/
+private/
+_site/
+_learner/
+*.pyc
+.text-venv/
+.venv-ax/
+.model-cache/
+.r-library/
+
+.research-venv/
+
+# Personal AX practice results; shared examples are in 12_시연.
+08_실습산출물/05_AX시연/*
+!08_실습산출물/05_AX시연/00_저장안내.md

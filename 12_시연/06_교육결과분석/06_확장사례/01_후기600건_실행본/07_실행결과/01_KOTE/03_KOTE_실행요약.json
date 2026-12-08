@@ -1,0 +1,103 @@
+{
+  "status": "executed",
+  "model": "searle-j/kote_for_easygoing_people",
+  "revision": "0d493bc0cbd30923751a1ae7aa34ccfbee08b88d",
+  "documents": 600,
+  "input_file": "02_교육후기.csv",
+  "input_sha256": "80c7c6499bb51f94228799136c0f3ab8cab263c7df8888ba435dd154c212cf6e",
+  "threshold": 0.4,
+  "activation": "sigmoid (multi-label)",
+  "labels": [
+    "불평/불만",
+    "환영/호의",
+    "감동/감탄",
+    "지긋지긋",
+    "고마움",
+    "슬픔",
+    "화남/분노",
+    "존경",
+    "기대감",
+    "우쭐댐/무시함",
+    "안타까움/실망",
+    "비장함",
+    "의심/불신",
+    "뿌듯함",
+    "편안/쾌적",
+    "신기함/관심",
+    "아껴주는",
+    "부끄러움",
+    "공포/무서움",
+    "절망",
+    "한심함",
+    "역겨움/징그러움",
+    "짜증",
+    "어이없음",
+    "없음",
+    "패배/자기혐오",
+    "귀찮음",
+    "힘듦/지침",
+    "즐거움/신남",
+    "깨달음",
+    "죄책감",
+    "증오/혐오",
+    "흐뭇함(귀여움/예쁨)",
+    "당황/난처",
+    "경악",
+    "부담/안_내킴",
+    "서러움",
+    "재미없음",
+    "불쌍함/연민",
+    "놀람",
+    "행복",
+    "불안/걱정",
+    "기쁨",
+    "안심/신뢰"
+  ],
+  "not_a_satisfaction_score": true,
+  "threshold_is_demo_setting_not_validated_cutoff": true,
+  "domain_validation": "not performed; synthetic training feedback differs from online comments",
+  "long_texts_truncated_at_512_tokens": 0,
+  "device": "mps",
+  "elapsed_seconds": 17.89,
+  "versions": {
+    "torch": "2.15.0",
+    "transformers": "4.57.6",
+    "numpy": "2.5.5"
+  },
+  "top_emotions": [
+    {
+      "label": "기대감",
+      "documents": 595
+    },
+    {
+      "label": "안심/신뢰",
+      "documents": 576
+    },
+    {
+      "label": "환영/호의",
+      "documents": 501
+    },
+    {
+      "label": "편안/쾌적",
+      "documents": 336
+    },
+    {
+      "label": "깨달음",
+      "documents": 332
+    },
+    {
+      "label": "고마움",
+      "documents": 321
+    },
+    {
+      "label": "기쁨",
+      "documents": 314
+    },
+    {
+      "label": "감동/감탄",
+      "documents": 310
+    }
+  ],
+  "no_label_documents": 0,
+  "multiple_label_documents": 600
+}

@@ -1,0 +1,481 @@
+{
+  "course_id": "과정01",
+  "synthetic": true,
+  "n_total": 72,
+  "n_valid": 68,
+  "n_unique": 15,
+  "n_missing": 4,
+  "input_file": "02_교육후_설문.csv",
+  "input_sha256": "04726aff8edab5178f5d34ec58aa0e843243c63704ce9df22189544f97737e4a",
+  "kote_model": "searle-j/kote_for_easygoing_people",
+  "embedding_model": "intfloat/multilingual-e5-small",
+  "provenance": {
+    "kote_revision": "0d493bc0cbd30923751a1ae7aa34ccfbee08b88d",
+    "embedding_revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "checkpoint_loading": {
+      "kote": {
+        "missing_keys": [],
+        "unexpected_keys": [],
+        "mismatched_keys": [],
+        "error_msgs": []
+      },
+      "embedding": {
+        "missing_keys": [],
+        "unexpected_keys": [],
+        "mismatched_keys": [],
+        "error_msgs": []
+      }
+    },
+    "device": "cpu",
+    "dtype": "float32",
+    "max_length": 512,
+    "batch_size": 16,
+    "kote_max_observed_tokens": 20,
+    "embedding_max_observed_tokens": 25,
+    "kote_truncated": 0,
+    "embedding_truncated": 0,
+    "embedding_prefix": "query: ",
+    "embedding_pooling": "masked arithmetic mean, L2 normalization",
+    "python": "3.12.13",
+    "versions": {
+      "torch": "2.15.0",
+      "transformers": "4.57.6",
+      "numpy": "2.5.5"
+    },
+    "source_sha256": "04726aff8edab5178f5d34ec58aa0e843243c63704ce9df22189544f97737e4a",
+    "original_source_sha256": "cf99072f2e8efd22c942a0b9345eab5ffdf04944e1b7256eade41797661dc053",
+    "table_header_migration": {
+      "input_header": "한글 항목명",
+      "texts_emotions_embeddings_changed": false
+    }
+  },
+  "kote": {
+    "threshold": 0.4,
+    "n_unlabeled": 0,
+    "n_multilabel": 68,
+    "n_none_with_others": 34,
+    "top_labels": [
+      {
+        "label": "안타까움/실망",
+        "n_responses": 45,
+        "n_unique": 10
+      },
+      {
+        "label": "기대감",
+        "n_responses": 41,
+        "n_unique": 9
+      },
+      {
+        "label": "없음",
+        "n_responses": 34,
+        "n_unique": 7
+      },
+      {
+        "label": "당황/난처",
+        "n_responses": 32,
+        "n_unique": 7
+      },
+      {
+        "label": "불평/불만",
+        "n_responses": 26,
+        "n_unique": 6
+      },
+      {
+        "label": "안심/신뢰",
+        "n_responses": 24,
+        "n_unique": 5
+      },
+      {
+        "label": "고마움",
+        "n_responses": 19,
+        "n_unique": 4
+      },
+      {
+        "label": "편안/쾌적",
+        "n_responses": 19,
+        "n_unique": 4
+      },
+      {
+        "label": "불안/걱정",
+        "n_responses": 18,
+        "n_unique": 4
+      },
+      {
+        "label": "환영/호의",
+        "n_responses": 18,
+        "n_unique": 4
+      },
+      {
+        "label": "의심/불신",
+        "n_responses": 17,
+        "n_unique": 4
+      },
+      {
+        "label": "깨달음",
+        "n_responses": 15,
+        "n_unique": 3
+      },
+      {
+        "label": "감동/감탄",
+        "n_responses": 14,
+        "n_unique": 3
+      },
+      {
+        "label": "기쁨",
+        "n_responses": 14,
+        "n_unique": 3
+      },
+      {
+        "label": "뿌듯함",
+        "n_responses": 14,
+        "n_unique": 3
+      },
+      {
+        "label": "행복",
+        "n_responses": 10,
+        "n_unique": 2
+      },
+      {
+        "label": "즐거움/신남",
+        "n_responses": 9,
+        "n_unique": 2
+      },
+      {
+        "label": "신기함/관심",
+        "n_responses": 4,
+        "n_unique": 1
+      }
+    ],
+    "sensitivity": [
+      {
+        "threshold": 0.5,
+        "n_unlabeled": 0,
+        "n_multilabel": 68,
+        "n_none_with_others": 29,
+        "top_labels": [
+          {
+            "label": "안타까움/실망",
+            "n_responses": 40,
+            "n_unique": 9
+          },
+          {
+            "label": "없음",
+            "n_responses": 29,
+            "n_unique": 6
+          },
+          {
+            "label": "당황/난처",
+            "n_responses": 23,
+            "n_unique": 5
+          },
+          {
+            "label": "불평/불만",
+            "n_responses": 22,
+            "n_unique": 5
+          },
+          {
+            "label": "안심/신뢰",
+            "n_responses": 19,
+            "n_unique": 4
+          },
+          {
+            "label": "기쁨",
+            "n_responses": 14,
+            "n_unique": 3
+          },
+          {
+            "label": "뿌듯함",
+            "n_responses": 14,
+            "n_unique": 3
+          },
+          {
+            "label": "편안/쾌적",
+            "n_responses": 14,
+            "n_unique": 3
+          },
+          {
+            "label": "기대감",
+            "n_responses": 13,
+            "n_unique": 3
+          },
+          {
+            "label": "불안/걱정",
+            "n_responses": 13,
+            "n_unique": 3
+          },
+          {
+            "label": "의심/불신",
+            "n_responses": 13,
+            "n_unique": 3
+          },
+          {
+            "label": "깨달음",
+            "n_responses": 10,
+            "n_unique": 2
+          },
+          {
+            "label": "고마움",
+            "n_responses": 9,
+            "n_unique": 2
+          },
+          {
+            "label": "환영/호의",
+            "n_responses": 8,
+            "n_unique": 2
+          },
+          {
+            "label": "행복",
+            "n_responses": 5,
+            "n_unique": 1
+          },
+          {
+            "label": "감동/감탄",
+            "n_responses": 4,
+            "n_unique": 1
+          },
+          {
+            "label": "신기함/관심",
+            "n_responses": 4,
+            "n_unique": 1
+          }
+        ]
+      },
+      {
+        "threshold": 0.6,
+        "n_unlabeled": 0,
+        "n_multilabel": 53,
+        "n_none_with_others": 10,
+        "top_labels": [
+          {
+            "label": "안타까움/실망",
+            "n_responses": 35,
+            "n_unique": 8
+          },
+          {
+            "label": "없음",
+            "n_responses": 20,
+            "n_unique": 4
+          },
+          {
+            "label": "안심/신뢰",
+            "n_responses": 19,
+            "n_unique": 4
+          },
+          {
+            "label": "기쁨",
+            "n_responses": 14,
+            "n_unique": 3
+          },
+          {
+            "label": "편안/쾌적",
+            "n_responses": 14,
+            "n_unique": 3
+          },
+          {
+            "label": "당황/난처",
+            "n_responses": 13,
+            "n_unique": 3
+          },
+          {
+            "label": "불안/걱정",
+            "n_responses": 13,
+            "n_unique": 3
+          },
+          {
+            "label": "불평/불만",
+            "n_responses": 13,
+            "n_unique": 3
+          },
+          {
+            "label": "기대감",
+            "n_responses": 9,
+            "n_unique": 2
+          },
+          {
+            "label": "의심/불신",
+            "n_responses": 9,
+            "n_unique": 2
+          },
+          {
+            "label": "뿌듯함",
+            "n_responses": 5,
+            "n_unique": 1
+          },
+          {
+            "label": "감동/감탄",
+            "n_responses": 4,
+            "n_unique": 1
+          },
+          {
+            "label": "고마움",
+            "n_responses": 4,
+            "n_unique": 1
+          },
+          {
+            "label": "신기함/관심",
+            "n_responses": 4,
+            "n_unique": 1
+          },
+          {
+            "label": "환영/호의",
+            "n_responses": 4,
+            "n_unique": 1
+          }
+        ]
+      }
+    ]
+  },
+  "clustering": {
+    "k": 2,
+    "silhouette": 0.08560063847179039,
+    "candidates": [
+      {
+        "k": 2,
+        "min_unique": 3,
+        "silhouette": 0.08560063847179039
+      },
+      {
+        "k": 3,
+        "min_unique": 1,
+        "silhouette": 0.05189141576122328
+      },
+      {
+        "k": 4,
+        "min_unique": 1,
+        "silhouette": 0.044433890575634405
+      },
+      {
+        "k": 5,
+        "min_unique": 1,
+        "silhouette": 0.07415864262287797
+      }
+    ],
+    "loo_ari_mean": 0.8880942447785014,
+    "loo_ari_min": 0.34374999999999994,
+    "loo_ari_max": 1.0,
+    "loo_ari_by_omitted_text": [
+      0.5687203791469194,
+      1.0,
+      1.0,
+      0.704471646265301,
+      1.0,
+      0.704471646265301,
+      1.0,
+      0.34374999999999994,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "method": "코사인 거리·평균연결·결정론적 계층 군집",
+    "selection": "각 군집 고유 2문장 이상인 분할 중 실루엣 최대. 전부 단일문장 군집 포함 시 모든 후보 비교. 동률 시 작은 k."
+  },
+  "profiles": [
+    {
+      "id": "G1",
+      "name": "업무 절차·양식 확인",
+      "interpretation": "자료를 모으는 순서와 초안을 원본에 대조하는 법을 짚은 후기입니다. 양식을 확인했다고만 답한 사람도 있어 실제로 써 보았는지는 따로 확인해야 합니다.",
+      "action": "후속 과제에 원본과 초안을 대조한 예시, 작업 순서표 제공",
+      "owner": "과정설계 담당",
+      "indicator": "30일 후 제출 과제 가운데 원본 대조 기록이 있는 과제의 비율",
+      "n_unique": 3,
+      "n_responses": 15,
+      "representative_id": "AX_S001",
+      "representative_text": "자료를 취합하는 순서를 나누니 시작할 업무가 분명해졌습니다.",
+      "members": [
+        {
+          "example_id": "AX_S001",
+          "text": "자료를 취합하는 순서를 나누니 시작할 업무가 분명해졌습니다.",
+          "n_responses": 5
+        },
+        {
+          "example_id": "AX_S002",
+          "text": "원본 수치와 초안을 대조하는 기준이 도움이 되었습니다.",
+          "n_responses": 5
+        },
+        {
+          "example_id": "AX_S007",
+          "text": "교육을 들었고 제공된 양식을 확인했습니다.",
+          "n_responses": 5
+        }
+      ]
+    },
+    {
+      "id": "G2",
+      "name": "실습·현업 적용에 대한 기대와 제약",
+      "interpretation": "초안 작성과 측정 기준에 기대를 보인 후기도 있고, 오류 검토 연습이나 자료 접근, 시험할 시간을 요청한 후기도 있습니다. 같은 묶음 안에서도 필요한 지원은 의견마다 다릅니다.",
+      "action": "실습 중 초안 오류를 확인할 시간 배정, 팀별 시험 일정과 자료 접근 권한 사전 협의",
+      "owner": "운영 담당·현업 팀장",
+      "indicator": "30일 후 실험 예정 팀 가운데 시험 시간과 자료 접근 권한을 모두 확보한 팀의 비율",
+      "n_unique": 12,
+      "n_responses": 53,
+      "representative_id": "AX_S006",
+      "representative_text": "보고 초안은 빨리 만들 수 있었지만 오류 검토는 더 연습해야겠습니다.",
+      "members": [
+        {
+          "example_id": "AX_S003",
+          "text": "예시는 이해했지만 우리 팀 자료에 적용하려면 접근권한이 필요합니다.",
+          "n_responses": 5
+        },
+        {
+          "example_id": "AX_S004",
+          "text": "연습은 유용했지만 화면 전환이 빨라 다시 확인할 시간이 부족했습니다.",
+          "n_responses": 5
+        },
+        {
+          "example_id": "AX_S005",
+          "text": "팀 업무 후보를 비교했지만 다음 달 실험 시간은 아직 정하지 못했습니다.",
+          "n_responses": 5
+        },
+        {
+          "example_id": "AX_S006",
+          "text": "보고 초안은 빨리 만들 수 있었지만 오류 검토는 더 연습해야겠습니다.",
+          "n_responses": 5
+        },
+        {
+          "example_id": "AX_S008",
+          "text": "현재 방식과 새 방식을 비교할 자료가 아직 부족합니다.",
+          "n_responses": 5
+        },
+        {
+          "example_id": "AX_S009",
+          "text": "기초 설명이 짧아 실습의 첫 단계를 따라가기 어려웠습니다.",
+          "n_responses": 4
+        },
+        {
+          "example_id": "AX_S010",
+          "text": "좋다는 평가는 들었지만 우리 업무에서 효과가 있을지는 모르겠습니다.",
+          "n_responses": 4
+        },
+        {
+          "example_id": "AX_S011",
+          "text": "관리자와 측정 기준을 합의할 수 있을 것 같아 기대됩니다.",
+          "n_responses": 4
+        },
+        {
+          "example_id": "AX_S012",
+          "text": "권한과 표준 양식이 해결되지 않아 현업 적용이 걱정됩니다.",
+          "n_responses": 4
+        },
+        {
+          "example_id": "AX_S013",
+          "text": "시간만 줄이지 않고 오류율도 함께 확인하겠다는 점이 좋았습니다.",
+          "n_responses": 4
+        },
+        {
+          "example_id": "AX_S014",
+          "text": "과제 도출은 쉬워졌지만 월말 일정 때문에 적용은 어렵습니다.",
+          "n_responses": 4
+        },
+        {
+          "example_id": "AX_S015",
+          "text": "만족한다고만 답하기는 어렵습니다. 예시는 좋았지만 검토 기준은 더 필요합니다.",
+          "n_responses": 4
+        }
+      ]
+    }
+  ]
+}

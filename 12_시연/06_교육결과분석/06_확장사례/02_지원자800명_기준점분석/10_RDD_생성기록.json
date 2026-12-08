@@ -1,0 +1,33 @@
+{
+  "is_synthetic": true,
+  "scenario_id": "SYN_RDD_LEADER_2027_DEMO_01",
+  "seed": 20261209,
+  "n": 800,
+  "generator": "02_RDD_실습자료_생성.py",
+  "generator_sha256": "846eadb73c30e64976b7bfff9251798f7dbd780cb93db977fb2661304bdf9c73",
+  "data_sha256": "fc8fcf8d5810c6f87fc32164235d201edf8acf445f90f24786c89559f8c5f40c",
+  "assignment": "need_score >= 60; perfect compliance; no other cutoff intervention",
+  "running_variable_distribution": "Uniform(30,90), unrounded continuous score",
+  "instructor_known_simulated_jump": 4.0,
+  "instructor_parameter_usage": "generation only; not read by the analysis estimator",
+  "mean_baseline": "63 - 0.22*(need-60) + 0.32*tenure",
+  "mean_followup": "62 - 0.18*(need-60) + 0.28*tenure + 4*assigned",
+  "independent_normal_noise_sd": {
+    "baseline": 6.0,
+    "followup": 6.5
+  },
+  "predeclared_bandwidths": [
+    8,
+    12,
+    16
+  ],
+  "primary_bandwidth": 12,
+  "relationship_to_240_leader_case": "independent alternative assignment scenario; do not join IDs or pool results",
+  "original_data_sha256": "04660cd01859456c01a5cb8e5ccb479987dbaa282d07586e09331b14c5d1b1df",
+  "table_header_migration": {
+    "headers": "Korean",
+    "data_values_preserved": true,
+    "model_rerun": false,
+    "mapping": "12_시연/08_실습공통/01_표항목_대응.csv"
+  }
+}

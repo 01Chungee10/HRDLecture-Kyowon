@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="엑셀웍스 XLMultimail로 팀장 워크숍 초대와 개인별 질문 답변 메일을 준비합니다.">
+<title>XLMultimail로 개인별 메일 준비하기</title>
+<style>
+:root{color-scheme:light;--ink:#222324;--muted:#525653;--line:#dcded8;--paper:#fff;--wash:#f7f7f2;--accent:#a84414;--tint:#f9e8dc;--focus:#1757a5}
+*{box-sizing:border-box}
+body{margin:0;background:var(--wash);color:var(--ink);font:1rem/1.6 "Noto Sans KR","Malgun Gothic",system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+h1,h2,h3,p,dd{margin:0}
+h1{font-size:clamp(1.9rem,4.9vw,3.45rem);line-height:1.16;letter-spacing:-.05em}
+h2{font-size:1.45rem;line-height:1.35;letter-spacing:-.032em}
+h3{font-size:1.08rem}
+a{color:var(--accent);text-underline-offset:.2em}
+button,select,textarea{font:inherit}
+button{cursor:pointer;min-height:2.65rem;padding:.45rem .78rem;border:1px solid #b5b8ae;border-radius:.4rem;background:var(--paper);color:var(--ink);font-weight:650}
+button:hover:not(:disabled){border-color:var(--accent)}
+button:disabled{opacity:.52;cursor:not-allowed}
+.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+.primary:hover:not(:disabled){background:#89340d}
+.source-link{display:inline-block;font-weight:700}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.shell{width:min(1150px,100% - 2rem);margin-inline:auto}
+header{border-top:.3rem solid var(--accent);padding:1.65rem 0;background:var(--paper);border-bottom:1px solid var(--line)}
+.eyebrow{margin:.6rem 0 .4rem;color:var(--accent);font-weight:750}
+.intro{max-width:47rem;margin-top:.55rem;color:var(--muted)}
+main{padding:1.25rem 0 2rem;display:grid;gap:1rem}
+.panel{min-width:0;padding:clamp(1rem,2.4vw,1.45rem);border:1px solid var(--line);background:var(--paper);border-radius:.62rem}
+.stack{display:grid;grid-template-columns:minmax(0,1fr);gap:.75rem}
+.actions{display:flex;align-items:center;gap:.45rem;flex-wrap:wrap}
+.hint,.status{color:var(--muted)}
+.status:empty{display:none}
+label,legend,dt{font-weight:650}
+textarea{min-height:7rem;width:100%;padding:.6rem .7rem;resize:vertical;border:1px solid #9d9f96;border-radius:.35rem;color:var(--ink);background:#fff}
+#xl-subject{min-height:2.7rem}
+select{min-height:2.6rem;max-width:100%;padding:.3rem .55rem;color:var(--ink);background:#fff;border:1px solid #9d9f96;border-radius:.35rem}
+details{border-top:1px solid var(--line);padding-top:.65rem}
+summary{cursor:pointer;font-weight:700;color:var(--accent)}
+.table-scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:27rem;margin-top:.45rem;text-align:left}
+th,td{border-bottom:1px solid var(--line);padding:.36rem .55rem;vertical-align:top}
+th{background:var(--wash)}
+tr[data-invalid=true] td:last-child{color:#883511}
+.preview-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.8fr);gap:1rem;align-items:start}
+.field{display:grid;gap:.2rem}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+.choices{display:flex;gap:.4rem .9rem;flex-wrap:wrap}
+.choices label{font-weight:500}
+input[type=radio]{accent-color:var(--accent)}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:.25rem .65rem;border-top:1px solid var(--line);margin:.2rem 0 0;padding-top:.6rem;font-size:.94rem}
+dt{color:var(--muted)}
+iframe{display:block;width:100%;min-height:390px;border:1px solid var(--line);border-radius:.35rem;background:#faf8f4}
+[hidden]{display:none!important}
+@media(max-width:790px){.preview-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:430px){.shell{width:calc(100% - 1.15rem)}header{padding:1.2rem 0}iframe{min-height:420px}table{min-width:23rem}}
+</style>
+</head>
+<body>
+<header><div class="shell">
+<a href="01_워크숍_운영시연.html#operator">워크숍 운영 시연으로</a>
+<p class="eyebrow">교육 운영</p>
+<h1>XLMultimail로 개인별 메일 준비하기</h1>
+<p class="intro">엑셀웍스에서 공개한 통합문서로 팀장 워크숍 초대 메일과 개인별 질문 답변을 만듭니다. AI가 작성한 초안을 확인하고 엑셀 명단을 연결한 뒤 받는 사람마다 달라지는 내용을 대조합니다.</p>
+</div></header>
+<main class="shell">
+  <section class="panel stack" aria-labelledby="xl-title">
+    <h2 id="xl-title">엑셀웍스 원본으로 시연하기</h2>
+    <p><a class="source-link" href="https://xlworks.net/mail-send-using-outlook/" target="_blank" rel="noopener">XLMultimail 3.0 한글판 다운로드와 사용법</a></p>
+    <p class="hint">제작사 페이지에서 ZIP을 내려받아 압축을 풀고 Windows용 데스크톱 Excel과 Outlook 환경에서 파일을 엽니다. 매크로가 제한된 환경에서는 아래 브라우저 미리보기에서 확인할 수 있습니다.</p>
+    <div class="stack">
+      <h3>AI에 초안 요청하기</h3>
+      <p>참가자별 준비 항목과 질문·검토 메모를 주고 초대 안내와 질문 답변의 제목·HTML 본문을 각각 요청합니다.</p>
+      <details><summary>AI 요청문 예시</summary><p>팀장 워크숍 2차시의 초대 메일과 질문 답변 메일을 각각 작성해 주세요. 수신자 이름은 {4}, 담당 업무는 {5}, 준비 항목은 {6}, 참가자 질문은 {7}, 검토 답변은 {8}로 표시하세요. 두 버전의 제목과 HTML 본문을 각각 제시해 주세요. 질문 답변은 운영자 메모의 근거를 따르고, 판단이 남은 내용은 무엇을 확인할지 적어 주세요.</p></details>
+      <h3>Mail List에 수신자와 대체값 넣기</h3>
+      <div class="table-scroll" role="region" aria-label="XLMultimail 열과 대체값" tabindex="0">
+        <table>
+          <thead><tr><th scope="col">열</th><th scope="col">입력값</th><th scope="col">제목·본문에서 부르는 번호</th></tr></thead>
+          <tbody>
+            <tr><td>A~D</td><td>발송여부, 수신자, 참조, 비밀참조. 시연용 행은 발송여부를 No로 두고 참조·비밀참조는 비워 둡니다.</td><td>B {1}, C {2}, D {3}</td></tr>
+            <tr><td>E~G</td><td>참가자 별칭, 담당 업무, 준비 항목</td><td>{4}, {5}, {6}</td></tr>
+            <tr><td>H~I</td><td>참가자 질문, 운영자가 검토한 답변</td><td>{7}, {8}</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>아래 복사 버튼은 실습용 주소를 담은 행을 만듭니다. Mail List의 머리글은 두고 A2부터 붙여넣습니다.</p>
+      <h3>Mail Contents에 제목과 HTML 본문 넣기</h3>
+      <p>‘메일 제목’과 ‘메일 본문’에 아래 초안을 옮기고, ‘HTML사용/메일본문 폰트 지정’을 YES로 선택합니다. 초대와 질문 답변은 제목과 본문이 다르므로 한 종류씩 확인합니다.</p>
+      <div class="field"><label for="xl-mode">엑셀에 옮길 메일 종류</label><select id="xl-mode"><option value="invite">초대·준비 안내</option><option value="reply">질문 답변</option></select></div>
+      <div class="field"><label for="xl-subject">메일 제목</label><textarea id="xl-subject" rows="1" readonly></textarea></div>
+      <details><summary>Mail Contents에 넣을 HTML 코드 보기</summary><textarea id="xl-body" aria-label="XLMultimail HTML 본문 코드" readonly></textarea></details>
+      <div class="actions"><button class="primary" id="xl-copy-rows" type="button">Mail List 실습 행 복사</button><button id="xl-copy-subject" type="button">제목 복사</button><button id="xl-copy-body" type="button">HTML 코드 복사</button></div>
+      <p id="xl-status" class="status" role="status"></p>
+      <div id="xl-manual" class="field" hidden><label for="xl-manual-text">직접 복사할 내용</label><textarea id="xl-manual-text" readonly></textarea></div>
+      <h3>미리보기에서 두 사람의 내용 대조하기</h3>
+      <p>솔의 초대장에 ‘승인된 실적표 열기’가, 온의 초대장에는 ‘지난달 보고 초안의 근거 표시 확인’이 들어가는지 봅니다. 질문 답변으로 바꿔 각각 자기 질문과 검토 답변을 받는지도 확인합니다. 실제 통합문서 화면은 제작사가 안내한 ‘보내기전에 한건만 미리보기’에서 확인합니다. 시연은 미리보기까지 진행합니다.</p>
+      <p><a href="#local-preview">브라우저 미리보기로 대조하기</a> · <a href="https://xlworks.net/html-howto/" target="_blank" rel="noopener">제작사 HTML 작성 예시</a> · <a href="https://xlworks.net/xlmultimail-version-3-0/" target="_blank" rel="noopener">3.0 사전검사 안내</a></p>
+    </div>
+  </section>
+  <section class="panel stack" id="local-roster" aria-labelledby="list-title">
+    <h2 id="list-title">명단 확인</h2>
+    <p class="hint">아래는 시연용 명단 입력창입니다. 엑셀에서 제목 행과 자료를 복사해 붙여넣거나 예제 CSV를 사용하세요. 수신 별칭은 실습용 주소로 바뀝니다.</p>
+    <form id="roster-form" class="stack">
+      <div class="field"><label for="roster">수신자별 자료</label><textarea id="roster" spellcheck="false" required></textarea></div>
+      <div class="actions"><button type="submit" class="primary">명단 반영</button><button id="reset-example" type="button">예제 다시 불러오기</button><button id="example-csv" type="button">예제 CSV 내려받기</button></div>
+    </form>
+    <p id="roster-status" class="status" role="status"></p>
+    <details id="row-review" open>
+      <summary>행별 검토 결과</summary>
+      <div class="table-scroll" role="region" aria-label="명단 확인 표" tabindex="0">
+        <table><thead><tr><th scope="col">행</th><th scope="col">별칭</th><th scope="col">수신 주소 예시</th><th scope="col">확인 결과</th></tr></thead><tbody id="reviews"></tbody></table>
+      </div>
+    </details>
+  </section>
+  <section class="panel stack" id="local-preview" aria-labelledby="preview-title">
+    <h2 id="preview-title">브라우저 미리보기 · 수신자별 메일</h2>
+    <p class="hint">받는 사람, 준비 항목, 답변 근거를 확인해 주세요. 이 화면에서는 메일을 복사하거나 파일로 저장합니다.</p>
+    <div class="preview-grid">
+      <div class="stack">
+        <div class="field"><label for="recipient">받는 사람</label><select id="recipient"></select></div>
+        <fieldset id="mail-modes"><legend>메일 종류</legend><div class="choices">
+          <label><input type="radio" name="mode" value="invite" checked> 초대·준비 안내</label>
+          <label><input type="radio" name="mode" value="reply"> 질문 답변</label>
+        </div></fieldset>
+        <p id="reply-status" class="status" aria-live="polite"></p>
+        <dl aria-label="수신자별 입력값">
+          <dt>수신 주소</dt><dd id="mail-to"></dd>
+          <dt>제목</dt><dd id="mail-subject"></dd>
+          <dt>담당 업무</dt><dd id="task-value"></dd>
+          <dt>준비 항목</dt><dd id="prep-value"></dd>
+          <dt>남긴 질문</dt><dd id="question-value"></dd>
+          <dt>검토 메모</dt><dd id="memo-value"></dd>
+        </dl>
+        <div class="actions">
+          <button id="copy-rich" class="primary" type="button" data-output>HTML 본문 복사</button>
+          <button id="copy-text" type="button" data-output>텍스트 복사</button>
+          <button id="download-rich" type="button" data-output>HTML 내려받기</button>
+          <button id="download-text" type="button" data-output>TXT 내려받기</button>
+        </div>
+        <p class="status" id="output-status" role="status"></p>
+        <div class="field" id="manual-copy" hidden><label for="manual-text">직접 복사할 본문</label><textarea id="manual-text" readonly></textarea></div>
+      </div>
+      <iframe id="mail-preview" title="선택한 수신자의 메일 본문" sandbox="" referrerpolicy="no-referrer"></iframe>
+    </div>
+  </section>
+</main>
+<script>
+'use strict';
+
+const byId = (id) => document.getElementById(id);
+const headers = ['별칭', '수신 별칭', '담당 업무', '준비 항목', '질문', '검토 메모'];
+const sampleCsv = [
+  headers.join(','),
+  '솔,sol,월간 실적표 취합,승인된 실적표 열기,합계에 매출 반품 금액을 포함하나요?,원본의 집계 기준에서 반품을 차감하는지 먼저 확인해 주세요. 기준을 확인하기 전에는 합계에 반영하지 않습니다.',
+  '온,on,월간 보고 초안 작성,지난달 보고 초안의 근거 표시 확인,초안의 수치를 어디에서 대조하나요?,월말 승인 실적표에서 해당 항목과 단위를 찾아 대조하세요. 자료 경로와 행 이름을 초안에 남겨 주세요.',
+  '마루,maru,보고서 최종 검토,최근 오류 기록 한 건 펼쳐 보기,승인된 값을 열 수 없으면 어떻게 하나요?,해당 값은 보류로 표시하고 실적표 담당자에게 읽기 권한을 요청하세요. 담당자가 승인 여부를 확인하면 합계를 다시 계산합니다.',
+  '이음,,월간 실적표 취합,원본 대조 활동지 열기,,'
+].join('\r\n');
+
+const outputs = [...document.querySelectorAll('[data-output]')];
+let recipients = [];
+let current = null;
+
+function parseTable(source) {
+  const text = source.replace(/^\ufeff/, '').replace(/\r\n?/g, '\n');
+  const delimiter = text.split('\n', 1)[0].includes('\t') ? '\t' : ',';
+  const records = [];
+  let cells = [], field = '', quoted = false, afterQuote = false;
+  for (let i = 0; i <= text.length; i++) {
+    const char = i === text.length ? '\n' : text[i];
+    if (quoted) {
+      if (char === '"' && text[i + 1] === '"') { field += '"'; i++; }
+      else if (char === '"') { quoted = false; afterQuote = true; }
+      else field += char;
+    } else if (char === delimiter || char === '\n') {
+      cells.push(field.trim());
+      field = '';
+      afterQuote = false;
+      if (char === '\n') {
+        records.push(cells);
+        cells = [];
+      }
+    } else {
+      if (afterQuote) throw new Error('닫는 큰따옴표 뒤에서 열 구분 문자가 필요합니다.');
+      if (char === '"' && field === '') quoted = true;
+      else field += char;
+    }
+  }
+  if (quoted) throw new Error('큰따옴표로 시작한 셀이 닫히지 않았습니다.');
+  return records;
+}
+
+function recipientAddress(account) {
+  return account + String.fromCharCode(64) + 'example.invalid';
+}
+
+function reviewRows(records) {
+  const rows = records.slice(1).map((cells, index) => ({ cells, row: index + 2 }))
+    .filter(({ cells }) => cells.some(Boolean));
+  const counts = new Map();
+  for (const { cells } of rows) {
+    const account = cells[1]?.toLowerCase();
+    if (account) counts.set(account, (counts.get(account) || 0) + 1);
+  }
+  return rows.map(({ cells, row }) => {
+    const [name = '', inputAccount = '', task = '', prep = '', question = '', memo = ''] = cells;
+    const account = inputAccount.toLowerCase();
+    let issue = '';
+    if (cells.length !== headers.length) issue = '열 개수가 다릅니다';
+    else if (!name || !account || !task || !prep) issue = '별칭·수신 별칭·업무·준비 중 빈 칸';
+    else if (!/^[a-z0-9][a-z0-9._-]{0,38}$/.test(account)) issue = '수신 별칭은 영문·숫자로 시작';
+    else if (counts.get(account) > 1) issue = '수신 별칭 중복';
+    return { row, name, account, task, prep, question, memo, issue };
+  });
+}
+
+function showReview(rows) {
+  const nodes = rows.map(({ row, name, account, issue, question, memo }) => {
+    const tr = document.createElement('tr');
+    tr.dataset.invalid = String(Boolean(issue));
+    const status = issue ? '제외 · ' + issue : question && memo ? '초대·질문 답변 작성 가능' : '초대만 작성 가능';
+    for (const value of [row, name || '—', issue ? '—' : recipientAddress(account), status]) {
+      tr.insertCell().textContent = value;
+    }
+    return tr;
+  });
+  byId('reviews').replaceChildren(...nodes);
+}
+
+function importRoster() {
+  let rows = [];
+  try {
+    const records = parseTable(byId('roster').value);
+    if (records[0].length !== headers.length || !headers.every((header, index) => records[0][index] === header)) {
+      throw new Error('제목 행의 순서를 확인하세요. ' + headers.join(' · '));
+    }
+    rows = reviewRows(records);
+    recipients = rows.filter(({ issue }) => !issue);
+    byId('roster-status').textContent = '작성 가능 ' + recipients.length + '명 · 제외 ' + (rows.length - recipients.length) + '행';
+  } catch (error) {
+    recipients = [];
+    byId('roster-status').textContent = error.message + ' 명단을 고친 뒤 다시 반영하세요.';
+  }
+  showReview(rows);
+  byId('recipient').replaceChildren(...recipients.map(({ name, row }, index) => new Option(name + ' · ' + row + '행', String(index))));
+  byId('recipient').disabled = !recipients.length;
+  byId('mail-modes').disabled = !recipients.length;
+  renderMail();
+}
+
+const escapeHtml = (text) => String(text).replace(/[&<>"']/g, (char) => ({
+  '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+})[char]);
+
+function makeMail(row, mode) {
+  const reply = mode === 'reply';
+  const to = recipientAddress(row.account);
+  const subject = '[팀장 워크숍] ' + row.name + ' 님의 ' + (reply ? '질문에 답변드립니다' : '2차시 준비 안내');
+  const tag = reply ? '실습 질문 답변' : '8월 4일 · 팀장 교육 2차시';
+  const opening = reply ? '남겨 주신 질문과 검토한 내용을 보내드립니다.' : '월간 보고 자료에서 승인된 값과 보류할 값을 구분하는 30분 실습을 진행합니다.';
+  const boxes = reply ? [['남긴 질문', row.question], ['검토 후 답변', row.memo]] : [['실습에서 맡은 업무', row.task], ['참여 전에 확인할 자료', row.prep]];
+  const closing = reply ? '실습 중 같은 상황이 생기면 확인한 근거와 남은 질문을 함께 적어 주세요.' : '준비 자료에서 원본 대조 활동지를 열고, 확인할 원본 위치를 적어 오세요.';
+  const paragraph = (text) => escapeHtml(text).replace(/\n/g, '<br>');
+  const fragment = '<table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="width:100%;background:#f7f3ec;color:#222324;font-family:Malgun Gothic,Arial,sans-serif"><tr><td align="center" style="padding:18px 10px"><table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="width:100%;max-width:580px;background:#fff;border:1px solid #e4ded3"><tr><td style="padding:23px 22px 14px;border-top:5px solid #a84414"><p style="margin:0;color:#9a4014;font-size:14px;font-weight:bold">' + paragraph(tag) + '</p><h1 style="margin:8px 0 0;font-size:23px;line-height:1.35">' + paragraph(row.name) + ' 님, 안녕하세요.</h1></td></tr><tr><td style="padding:0 22px 21px;font-size:16px;line-height:1.65;overflow-wrap:anywhere"><p style="margin:0 0 15px">' + paragraph(opening) + '</p>' +
+    boxes.map(([label, value]) => '<p style="margin:0 0 9px;padding:10px 12px;background:#f7f3ec"><strong>' + paragraph(label) + '</strong><br>' + paragraph(value) + '</p>').join('') +
+    '<p style="margin:14px 0 0">' + paragraph(closing) + '</p><p style="margin:13px 0 0;color:#545655;font-size:14px">팀장 워크숍 운영팀</p></td></tr></table></td></tr></table>';
+  const html = '<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>' + escapeHtml(subject) + '</title></head><body style="margin:0;background:#f7f3ec">' + fragment + '</body></html>';
+  const plain = [row.name + ' 님, 안녕하세요.', '', opening, '', ...boxes.flatMap(([label, value]) => [label, value, '']), closing, '팀장 워크숍 운영팀'].join('\n');
+  return { to, subject, fragment, html, plain, output: '팀장워크숍_' + row.account + '_' + (reply ? '질문답변' : '초대안내') };
+}
+
+function showWorkbookTemplate() {
+  const mode = byId('xl-mode').value;
+  const template = makeMail({ name: '{4}', account: 'example', task: '{5}', prep: '{6}', question: '{7}', memo: '{8}' }, mode);
+  byId('xl-subject').value = template.subject;
+  byId('xl-body').value = template.fragment;
+  byId('xl-status').textContent = '';
+  byId('xl-manual').hidden = true;
+}
+
+async function copyWorkbookValue(value, status) {
+  if (!value) {
+    byId('xl-status').textContent = '선택한 종류의 메일을 만들 수 있는 행부터 명단에 반영하세요.';
+    return;
+  }
+  byId('xl-manual').hidden = true;
+  try {
+    await navigator.clipboard.writeText(value);
+    byId('xl-status').textContent = status;
+  } catch {
+    byId('xl-manual').hidden = false;
+    byId('xl-manual-text').value = value;
+    byId('xl-manual-text').focus();
+    byId('xl-manual-text').select();
+    byId('xl-status').textContent = '선택된 내용을 Ctrl+C 또는 ⌘C로 복사하세요.';
+  }
+}
+
+function excelCell(value) {
+  const text = /^[=+\-]/.test(value) || value.startsWith(String.fromCharCode(64)) ? "'" + value : value;
+  return /[\t\r\n"]/.test(text) ? '"' + text.replace(/"/g, '""') + '"' : text;
+}
+
+function copyWorkbookRows() {
+  const reply = byId('xl-mode').value === 'reply';
+  const rows = recipients.filter(({ question, memo }) => !reply || (question && memo));
+  const tsv = rows.map(({ account, name, task, prep, question, memo }) => [
+    'No', recipientAddress(account), '', '', name, task, prep, question, memo
+  ].map(excelCell).join('\t')).join('\r\n');
+  return copyWorkbookValue(tsv, rows.length + '개 실습 행을 복사했습니다. Mail List의 A2부터 붙여넣으세요.');
+}
+
+function renderMail() {
+  const row = recipients[Number(byId('recipient').value)];
+  const invite = document.querySelector('[name=mode][value=invite]');
+  const reply = document.querySelector('[name=mode][value=reply]');
+  const canReply = Boolean(row?.question && row?.memo);
+  reply.disabled = !canReply;
+  if (!canReply) invite.checked = true;
+  current = row ? makeMail(row, reply.checked ? 'reply' : 'invite') : null;
+  byId('reply-status').textContent = row && !canReply ? '질문과 검토 메모가 모두 있어야 답변을 작성할 수 있습니다.' : '';
+  byId('mail-to').textContent = current?.to || '—';
+  byId('mail-subject').textContent = current?.subject || '—';
+  byId('task-value').textContent = row?.task || '—';
+  byId('prep-value').textContent = row?.prep || '—';
+  byId('question-value').textContent = row?.question || '—';
+  byId('memo-value').textContent = row?.memo || '—';
+  byId('mail-preview').srcdoc = current?.html || '<p lang="ko" style="font:16px system-ui;margin:20px">작성할 수신자가 없습니다.</p>';
+  byId('output-status').textContent = '';
+  byId('manual-copy').hidden = true;
+  for (const button of outputs) button.disabled = !current;
+}
+
+function download(name, type, data) {
+  const url = URL.createObjectURL(new Blob([data], { type }));
+  const link = document.createElement('a');
+  link.href = url;
+  link.download = name;
+  document.body.append(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+function fullText(mail) {
+  return '받는 사람: ' + mail.to + '\n제목: ' + mail.subject + '\n\n' + mail.plain;
+}
+
+async function copyMail(rich) {
+  const mail = current;
+  if (!mail) return;
+  const text = rich ? mail.plain : fullText(mail);
+  try {
+    if (rich) {
+      await navigator.clipboard.write([new ClipboardItem({
+        'text/html': new Blob([mail.fragment], { type: 'text/html' }),
+        'text/plain': new Blob([text], { type: 'text/plain' })
+      })]);
+    } else {
+      await navigator.clipboard.writeText(text);
+    }
+    byId('output-status').textContent = rich ? '서식이 포함된 본문을 복사했습니다.' : '수신 주소·제목·본문을 복사했습니다.';
+  } catch {
+    byId('manual-copy').hidden = false;
+    byId('manual-text').value = text;
+    byId('manual-text').focus();
+    byId('manual-text').select();
+    byId('output-status').textContent = rich ? '텍스트를 직접 복사하거나 서식이 필요하면 HTML로 내려받으세요.' : '선택된 내용을 Ctrl+C 또는 ⌘C로 복사하세요.';
+  }
+}
+
+byId('roster-form').addEventListener('submit', (event) => {
+  event.preventDefault();
+  importRoster();
+});
+byId('xl-mode').addEventListener('change', showWorkbookTemplate);
+byId('xl-copy-rows').addEventListener('click', copyWorkbookRows);
+byId('xl-copy-subject').addEventListener('click', () => copyWorkbookValue(byId('xl-subject').value, '메일 제목을 복사했습니다.'));
+byId('xl-copy-body').addEventListener('click', () => copyWorkbookValue(byId('xl-body').value, 'HTML 코드를 복사했습니다.'));
+byId('reset-example').addEventListener('click', () => {
+  byId('roster').value = sampleCsv;
+  importRoster();
+});
+byId('example-csv').addEventListener('click', () => download('01_발송연습_예제명단.csv', 'text/csv;charset=utf-8', '\ufeff' + sampleCsv));
+byId('recipient').addEventListener('change', renderMail);
+byId('mail-modes').addEventListener('change', renderMail);
+byId('copy-rich').addEventListener('click', () => copyMail(true));
+byId('copy-text').addEventListener('click', () => copyMail(false));
+byId('download-rich').addEventListener('click', () => {
+  if (current) download(current.output + '.html', 'text/html;charset=utf-8', current.html);
+});
+byId('download-text').addEventListener('click', () => {
+  if (current) download(current.output + '.txt', 'text/plain;charset=utf-8', fullText(current));
+});
+byId('roster').value = sampleCsv;
+importRoster();
+showWorkbookTemplate();
+</script>
+</body>
+</html>

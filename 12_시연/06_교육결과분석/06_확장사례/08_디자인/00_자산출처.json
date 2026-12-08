@@ -1,0 +1,17 @@
+{
+  "purpose": "preserve archived HTML relative theme/font references without modifying archived numeric/code/chart files",
+  "files": [
+    {
+      "source": "11_시연강의/08_디자인/01_교원테마.css",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/08_디자인/01_교원테마.css",
+      "sha256": "bee12494cb986d4126de0d21aeef2c10f5c97e789bf68c89b9f4a78546cc537d",
+      "byte_identical": true
+    },
+    {
+      "source": "11_시연강의/08_디자인/02_NotoSansKR.woff2",
+      "copy": "12_시연/06_교육결과분석/06_확장사례/08_디자인/02_NotoSansKR.woff2",
+      "sha256": "f484190a87503ac2af2cf9771ec35122128453fe0cd92f4368117562d99547e6",
+      "byte_identical": true
+    }
+  ]
+}
