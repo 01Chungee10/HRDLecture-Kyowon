@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import errno
 import hashlib
 import http.client
 import importlib.util
@@ -10,6 +11,7 @@ import json
 import os
 from pathlib import Path, PurePosixPath
 import re
+import socket
 import sys
 from urllib.parse import urlsplit
 import webbrowser
@@ -166,6 +168,22 @@ def identity(root):
 
 
 def existing_server(root, port):
+    # A closed Windows loopback port can time out instead of refusing HTTP.
+    # Only a successful bind proves that this exact local address is available.
+    try:
+        with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as probe:
+            if os.name == "nt":
+                probe.setsockopt(socket.SOL_SOCKET, socket.SO_EXCLUSIVEADDRUSE, 1)
+            probe.bind(("127.0.0.1", port))
+    except OSError as error:
+        # Windows may report a reserved/busy port as WSAEACCES (10013).
+        # Neither access denied nor address in use is evidence of a free port.
+        busy_codes = (errno.EADDRINUSE, errno.EACCES, 10048, 10013)
+        if error.errno not in busy_codes and getattr(error, "winerror", None) not in busy_codes:
+            raise RuntimeError("The local port could not be checked.") from error
+    else:
+        return False
+
     connection = http.client.HTTPConnection("127.0.0.1", port, timeout=2)
     try:
         connection.request("GET", IDENTITY_PATH, headers={"Accept": "application/json"})
@@ -180,10 +198,8 @@ def existing_server(root, port):
         if actual != identity(root):
             raise RuntimeError("The port is used by another folder or an unverified server.")
         return True
-    except ConnectionRefusedError:
-        return False
     except (OSError, http.client.HTTPException) as error:
-        raise RuntimeError("The existing service could not be identified.") from error
+        raise RuntimeError("The port is unavailable and its service could not be identified.") from error
     finally:
         connection.close()
 
