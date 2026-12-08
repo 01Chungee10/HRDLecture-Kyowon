@@ -7,6 +7,7 @@ import hashlib
 import json
 from pathlib import Path, PurePosixPath
 import shutil
+import sys
 import tempfile
 from urllib.request import Request, urlopen
 
@@ -21,6 +22,10 @@ def digest(data: bytes) -> str:
 
 
 def main() -> None:
+    # Windows 파이프/로그의 기본 코드 페이지와 관계없이 한글 안내를 출력합니다.
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8", errors="backslashreplace")
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--target", type=Path, default=REPO,
                         help="스킬을 적용할 프로젝트 폴더. 기본값은 현재 HRDLecture 저장소")

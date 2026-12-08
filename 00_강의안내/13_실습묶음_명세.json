@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source_repository": "https://github.com/01Chungee10/HRDLecture",
-  "source_revision": "6238c1cce369001bc633995cad21ebf957b6d33a",
+  "source_revision": "b7271aa84b9e12e156e8891fca5c0e94cf89efb6",
   "source_worktree_modified": false,
   "course": "교원그룹 인재개발팀 · HRD 업무 수행과정에서 생성형 인공지능 활용하기",
   "canonical_entry": "12_시연/00_강의안내/02_시연따라보기.html",
@@ -1102,8 +1102,8 @@
     },
     {
       "path": "12_시연/01_교육동향조사/02_준비자료/07_공개리서치스킬/01_프로젝트스킬_준비.py",
-      "sha256": "bd51b881b0155d70d71c86559019400a77732226d1aa13f006f08b5840480bb8",
-      "bytes": 3760
+      "sha256": "6061ef07b10ed3548defb03c1df3d514132d581ce0efefc0d22415f0d69a59e8",
+      "bytes": 4042
     },
     {
       "path": "12_시연/01_교육동향조사/02_준비자료/07_공개리서치스킬/02_고정원본_목록.json",
