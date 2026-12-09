@@ -1,0 +1,504 @@
+{
+  "source": "https://github.com/kstost/script-to-motion",
+  "revision": "b791213792c13de1dbbbf180deffc2e8adf0d0c9",
+  "license": "MIT",
+  "original_files": 99,
+  "note": "Unmodified upstream checkout files bundled for the lecture project. Program installation, optional model/media downloads and narration credentials are separate.",
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "15beb94e9f06e0fdba648f565b31a0e82587b773970444883d6ca6deb81517a1",
+      "bytes": 71
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "ebd34accb9b48b8b56a5e7e97b936531236f91c28d33506e507744996e4d41ad",
+      "bytes": 1063
+    },
+    {
+      "path": "README.md",
+      "sha256": "9dbc53d1acab306a72e8d7b2b8213e8715712eaf09f5efb4a6d17810c2d65db1",
+      "bytes": 33944
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "667f2ecd459572e8df98ffdaa371bca111050f33ea0813717475c7b68ae4f80a",
+      "bytes": 97091
+    },
+    {
+      "path": "assets/fonts/catalog.json",
+      "sha256": "953114969beb2259f0939233013a0974580992de59057ab0a70c8667455c0de6",
+      "bytes": 62422
+    },
+    {
+      "path": "assets/template/css/fxkit.css",
+      "sha256": "81e7a74f6ffccd6205fb38384e84012c8e3defa8d4ffedf3be7567a076584e7f",
+      "bytes": 3489
+    },
+    {
+      "path": "assets/template/css/look.css",
+      "sha256": "ea04aa241aebd5f8d5331483b0335dbe29f9984c850075e2c2b89877341f1a00",
+      "bytes": 4859
+    },
+    {
+      "path": "assets/template/css/player.css",
+      "sha256": "a449a7fe849940425d9973e15dc827d1677c0e14fd1f9d68774a627b32d40e0b",
+      "bytes": 7785
+    },
+    {
+      "path": "assets/template/css/reckit.css",
+      "sha256": "1eb2062f7faaa98ddd27b6a65996ccfd00f6c0d76eb306b4f91115c645e2d521",
+      "bytes": 5218
+    },
+    {
+      "path": "assets/template/css/style.css",
+      "sha256": "68a2fb67b75fb26cde8dc045c3d63ee67647ca22ba685d175d8f0a4989a84d6d",
+      "bytes": 1006
+    },
+    {
+      "path": "assets/template/css/typefx.css",
+      "sha256": "b9495216e23a3c6c374621f34d45c90acc03fd3a0ffe97155a24f6d1a76236b3",
+      "bytes": 1721
+    },
+    {
+      "path": "assets/template/fonts/noto-sans-kr/noto-sans-kr-700.css",
+      "sha256": "7f2c33b58e66a01385421f2ac56599c135a738296dfa5aab5ea283c9b51d866d",
+      "bytes": 84222
+    },
+    {
+      "path": "assets/template/index.html",
+      "sha256": "8c89bd0ba889b8eda654e8b45086476751c9d18e05b80f5ac8ce70a297b7067b",
+      "bytes": 2417
+    },
+    {
+      "path": "assets/template/js/art/core.js",
+      "sha256": "61449c9d9476969aeb77177e4e49f6c6bf845ff37a2c8bc6be2c4537cb03478a",
+      "bytes": 3034
+    },
+    {
+      "path": "assets/template/js/fxkit.js",
+      "sha256": "7bfd42cd28de1a1c665bf903642ab847d30be65d2070fade354c8c9d77f65ecb",
+      "bytes": 26966
+    },
+    {
+      "path": "assets/template/js/media-src.js",
+      "sha256": "d82017debd678afa6c854ee0a42abf607a8edb63ee1b2529b221e166e6f463a2",
+      "bytes": 490
+    },
+    {
+      "path": "assets/template/js/media.js",
+      "sha256": "5b3b945bf59487a550cc4071cfb7b04e9783674359c008be2933c4200f53fc68",
+      "bytes": 9939
+    },
+    {
+      "path": "assets/template/js/player.js",
+      "sha256": "94202c2f7b34f3e29257eb80e30403496470e9c97685b19b0cbe2eabb6e5cf4d",
+      "bytes": 40040
+    },
+    {
+      "path": "assets/template/js/reckit.js",
+      "sha256": "0dc38e1f8ba9a33f6464452283eb0c35b2512a650ee7412641b0f9523766ea3c",
+      "bytes": 14257
+    },
+    {
+      "path": "assets/template/js/scenes.js",
+      "sha256": "9900649e41636e385f1a03950d0b4b378efba8e8fbc5fbb9051eb9601f29d520",
+      "bytes": 1461
+    },
+    {
+      "path": "assets/template/js/sync.js",
+      "sha256": "b3eb8cd68c862fd4901cb20070ef7f10d7bc9bc795dfbd38fc95e3a3e6c4f74b",
+      "bytes": 107
+    },
+    {
+      "path": "assets/template/js/typefx.js",
+      "sha256": "4b8ce72f265f76d358caddaf321b02f3e96804bde52948d519493cf89bb93baa",
+      "bytes": 67261
+    },
+    {
+      "path": "assets/template/render.py",
+      "sha256": "9cc15c0f01023f88522ff90ea29bfaf2a58a5f2a9e67d47e6076c00a1ad9bdf5",
+      "bytes": 136817
+    },
+    {
+      "path": "assets/three/stage3d.js",
+      "sha256": "13b75ca928c0797aaf700c795ac83779aae2adabbe1e0df73e37b4b413107022",
+      "bytes": 3975
+    },
+    {
+      "path": "assets/three/stagefx.js",
+      "sha256": "aa923bfb21cd4c95900896675679145e7d49d428214feac4de08f5bc3eccec37",
+      "bytes": 7819
+    },
+    {
+      "path": "assets/three/three.LICENSE",
+      "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+      "bytes": 1081
+    },
+    {
+      "path": "assets/three/three.bundle.entry.js",
+      "sha256": "75d6a9009807172c534ffa748e85b2fe270a9e65ad02a7edc663c9be5c8e33f1",
+      "bytes": 465
+    },
+    {
+      "path": "assets/three/three.bundle.min.js",
+      "sha256": "0b274f4be4f303da8050e4ae8decccf810b890bb7c11418073d6b4a57267e8bc",
+      "bytes": 797500
+    },
+    {
+      "path": "assets/three/three.fx.bundle.entry.js",
+      "sha256": "0f7cb4bb94f5413f3faceb371c2b6a79a7e16c8388bc16a3a39b758fd72cbe33",
+      "bytes": 3359
+    },
+    {
+      "path": "assets/three/three.fx.bundle.min.js",
+      "sha256": "01ae7ef3529216f3fa17578618481bf205ac5ae94536c79fd3f9e9a0945474de",
+      "bytes": 1293855
+    },
+    {
+      "path": "assets/vendor/catalog.json",
+      "sha256": "2a425384e259541468efe0d88b3d300a4a5b65b8dbfdad74e3bc2039b58be7db",
+      "bytes": 3745
+    },
+    {
+      "path": "docs/screenshot.md",
+      "sha256": "b9c40b3e6d17813bbfcfa3b8b16a3c7590a9eb4a110ee3761b2e0ff4d7db3111",
+      "bytes": 24732
+    },
+    {
+      "path": "evals/evals.json",
+      "sha256": "a8218c996d6c801b56f8e5e393b98afbcea6edab78143ae3c70c0eee90b8eb98",
+      "bytes": 22452
+    },
+    {
+      "path": "references/art-library.md",
+      "sha256": "cb05feeed3cc83f448ca2ce55eef8c2145062e872159e70ca4ff1a664d5e41f4",
+      "bytes": 8019
+    },
+    {
+      "path": "references/blender-mcp.md",
+      "sha256": "42d93264a33ec4ea93091679857b9d3ccb1f35b095d1e925073cba10789f18bf",
+      "bytes": 16378
+    },
+    {
+      "path": "references/browser-setup.md",
+      "sha256": "a9c6b9f16a70d5a93a9c43622f2f69009a6ef66b5c2253a7e32fdaaafbe84039",
+      "bytes": 5507
+    },
+    {
+      "path": "references/cinematic-look.md",
+      "sha256": "ff84da5e161bfda980c9fa99d9b6c2553bd413eaa4951297cdf04b6b870a7b0e",
+      "bytes": 14322
+    },
+    {
+      "path": "references/cokacmotion.md",
+      "sha256": "110337c94a084ef7a3078be8bbeb3eb263306573aea44e4aff044d8a73a23656",
+      "bytes": 12393
+    },
+    {
+      "path": "references/collaboration.md",
+      "sha256": "f3c5fb64027d94953488dc7cab674cf9a3d182fd9973a6f6f3f9565007cf2c2b",
+      "bytes": 6281
+    },
+    {
+      "path": "references/craft-notes.md",
+      "sha256": "d20197f4d5bcb31e3fb0928cd0ccfe52cadb6dfb3f12b096bcd56d59998508d0",
+      "bytes": 9802
+    },
+    {
+      "path": "references/elevate.md",
+      "sha256": "61dd7028c6623a0dd82a8621a445a66edbf6e1bcc0fdd54c319f86a2160b49f3",
+      "bytes": 10813
+    },
+    {
+      "path": "references/fish-audio.md",
+      "sha256": "66701a155508d54fa166859318ba510eedd1685395ff535740026807ba4c08c7",
+      "bytes": 14165
+    },
+    {
+      "path": "references/fonts.md",
+      "sha256": "2d7bd75d33aac547d310dc0797f1cc9bbf4124c0e56bce25ba8e9c5ad26563eb",
+      "bytes": 9160
+    },
+    {
+      "path": "references/footage.md",
+      "sha256": "6e3e61f72230db6e70882e7596f97798fd0a4e93e01da2e13352f5dc697db0da",
+      "bytes": 12490
+    },
+    {
+      "path": "references/fx-kit.md",
+      "sha256": "367c65006e2c651d49d9496f14efe68bbf659a8e27c7d995d699a1b8ea351840",
+      "bytes": 11614
+    },
+    {
+      "path": "references/long-form.md",
+      "sha256": "3aef72d36e96d7da6788c3954ff10c6b0d21e9247bff71526d8f5392cc204456",
+      "bytes": 6891
+    },
+    {
+      "path": "references/motion-design.md",
+      "sha256": "8ad6b31fea0f59ead3509c6d783344ada8daa85876a595ac557e8e3da451e1f0",
+      "bytes": 35553
+    },
+    {
+      "path": "references/player-api.md",
+      "sha256": "127c0f023e7d3ab1e5459fc0cd4c23c644ab4cb0de7ec3494f4f6f0cf5a8e4ed",
+      "bytes": 29206
+    },
+    {
+      "path": "references/render.md",
+      "sha256": "bd192e80ea90052be0a341e403a3ea778e4cdfd87faab1d739ee1e4f282969c6",
+      "bytes": 14907
+    },
+    {
+      "path": "references/script-writing.md",
+      "sha256": "ff4314cdbec2c1506ee392e9a5999db155afc9fa5fb1f52deaab5bf7b567322a",
+      "bytes": 40002
+    },
+    {
+      "path": "references/shader-fx.md",
+      "sha256": "d5e7146fac9ad55970b928d6f3a3c3934a137b514583ade4bd6f5aed0217e97a",
+      "bytes": 20230
+    },
+    {
+      "path": "references/sound.md",
+      "sha256": "d63834e0735c11773693242211d83bf8868444efd3a3a2b3241593a0d5336e4a",
+      "bytes": 12567
+    },
+    {
+      "path": "references/sponsored.md",
+      "sha256": "c179e185325f4e58fae6132caff2e4446a2b2e293a2c481d4179b08c7c8506fa",
+      "bytes": 5341
+    },
+    {
+      "path": "references/threejs-3d.md",
+      "sha256": "926c401c1b80698e17112bb287474c94c0790b3e1a33f2d77e5234b22500fd3f",
+      "bytes": 11364
+    },
+    {
+      "path": "references/type-fx.md",
+      "sha256": "956fcf06eea786c1f6085d43fe3103d175cbda643cd393b8755f6d2b224be608",
+      "bytes": 23514
+    },
+    {
+      "path": "references/visual-review.md",
+      "sha256": "212a21517109f6f918191556b0508fcd7a6af7c722baf995b288657154c5f35d",
+      "bytes": 16184
+    },
+    {
+      "path": "scripts/add_font.mjs",
+      "sha256": "de4a14af15e21220c2498bed45e9c458999f9a9672d4c1be6eab3b6303ddfe26",
+      "bytes": 8722
+    },
+    {
+      "path": "scripts/blender/bridge.py",
+      "sha256": "162ab5075ccf4073b5471f508b20d5a14c019fc6b7edec8459945b7ba1416bd3",
+      "bytes": 1132
+    },
+    {
+      "path": "scripts/blender/mcp_client.py",
+      "sha256": "402b5ddf30eb079bdd984d62cb016be7ed0b106fae8586d7373288fa6752d92c",
+      "bytes": 3006
+    },
+    {
+      "path": "scripts/blender/prelude.py",
+      "sha256": "c49eb18f3ca0a1b9d3f701bad77e710574354b01c879ba0925efa795546ca34f",
+      "bytes": 4979
+    },
+    {
+      "path": "scripts/blender_mcp.mjs",
+      "sha256": "5e9f7f2964e88b0e46b8d7b8ada46d194730382041be5734639ea9da49cb7065",
+      "bytes": 10339
+    },
+    {
+      "path": "scripts/chapters.mjs",
+      "sha256": "b49dd9364ded8e30496b6ef09f2c2c434d0a373ecb16adc7dd9abd76e64d4eaf",
+      "bytes": 3205
+    },
+    {
+      "path": "scripts/check.mjs",
+      "sha256": "659c0fc0cb37cceafd1f8755b24c4aa5f54e196af9faae38eafc9899b62f6c3f",
+      "bytes": 41794
+    },
+    {
+      "path": "scripts/check_fonts.mjs",
+      "sha256": "44335b1e3f0b7cd26718e61a09bd409ac5ec41c3b8c58251481347d5163adee6",
+      "bytes": 11140
+    },
+    {
+      "path": "scripts/cokacmotion.mjs",
+      "sha256": "2e92ea6fa8a87545a4f1e22050c2ea3f933e2856299655854156d46a082a19f3",
+      "bytes": 8142
+    },
+    {
+      "path": "scripts/dub.mjs",
+      "sha256": "e203c06e69dd0262a04b1ec78bbc6a1e5272b886bb34cf46b169351c793b7d71",
+      "bytes": 16913
+    },
+    {
+      "path": "scripts/embed_glb.mjs",
+      "sha256": "0e95df15df2d530ecacce31659a3669a4d265e00569c1447d8f9b244f0ca50eb",
+      "bytes": 5118
+    },
+    {
+      "path": "scripts/enable_3d.mjs",
+      "sha256": "5902289b22eb296c514d29cb1ebe308150cc8605b42209c3c08550f17de0e9e2",
+      "bytes": 4490
+    },
+    {
+      "path": "scripts/errscan.mjs",
+      "sha256": "09da10b5fa8b1a4a905e940cf0895a2e20afb4248ce4a77010186d783c04bb84",
+      "bytes": 1814
+    },
+    {
+      "path": "scripts/hooks/install_guard.mjs",
+      "sha256": "fb550740fd1a99f10977d1281dc623794312b8dff7310e9e5d515cb230828590",
+      "bytes": 3936
+    },
+    {
+      "path": "scripts/hooks/look_guard.py",
+      "sha256": "dd5db6796ab6a7f62378a9184ed9acf8603f40d18b391f336fa2af8b00cd29d0",
+      "bytes": 7453
+    },
+    {
+      "path": "scripts/install_vendor.mjs",
+      "sha256": "a3a3d3709f8166dfbbfc2b79c93dd3715216b05cbd5953f8569e0a94e2c531a3",
+      "bytes": 2022
+    },
+    {
+      "path": "scripts/lib/browser.mjs",
+      "sha256": "3eb972dd679cd3e597db02d0542ddfb8deb9cf17c8bcc3dc2b28fb434db4e1e4",
+      "bytes": 8704
+    },
+    {
+      "path": "scripts/lib/debs.mjs",
+      "sha256": "1c0c8937d6c886788404c1bb65d9d5af17a030032fb3b72fba30de55f7df8fc2",
+      "bytes": 8015
+    },
+    {
+      "path": "scripts/lib/env.mjs",
+      "sha256": "0d75406fe492fe911c40c760fcf2796fc672d3432ddff63adf92f3198e7e0f7c",
+      "bytes": 1681
+    },
+    {
+      "path": "scripts/lib/fontfetch.mjs",
+      "sha256": "ba4e89a2ca716b4c4a77d078fb9b535ef1ffcc85c8931be0552fb6bd364ab07b",
+      "bytes": 8236
+    },
+    {
+      "path": "scripts/lib/fonts.mjs",
+      "sha256": "c3ccae20413535ebca478740aa1238d5dd33efef1d263e867ae1fe15247b9127",
+      "bytes": 34602
+    },
+    {
+      "path": "scripts/lib/generated.mjs",
+      "sha256": "74a9bef9ea7c2f4b0889d872f9c1a2a16c9ec723620b90d1b3ac213d87b20f00",
+      "bytes": 5523
+    },
+    {
+      "path": "scripts/lib/gfonts.mjs",
+      "sha256": "a7495e39997fa279efc2d45c24503f1452e71397b35b2becf113901253397812",
+      "bytes": 8139
+    },
+    {
+      "path": "scripts/lib/glyphs.mjs",
+      "sha256": "866854cb7613bcfb2c24de8e7c0f2e5dd42cd9fc23c450a236ce3147653f0384",
+      "bytes": 8109
+    },
+    {
+      "path": "scripts/lib/phrases.mjs",
+      "sha256": "bef87224abb65a760a98e466a23976d4c7c769d4f26b9371451973ef31303a88",
+      "bytes": 2516
+    },
+    {
+      "path": "scripts/lib/scriptsig.mjs",
+      "sha256": "ad74125845d0a09afdb66006098af8565a692ddeb34ea6d434bf326b0c0fc176",
+      "bytes": 1443
+    },
+    {
+      "path": "scripts/lib/vendorfetch.mjs",
+      "sha256": "6b8d34c4cdb0554d7541b736a3bf23af02c9704a46d58e4649f200202414566a",
+      "bytes": 4311
+    },
+    {
+      "path": "scripts/media_info.mjs",
+      "sha256": "6da9dab793e5a423dde4ea6867307b891fccffe65a1992a735993df264375120",
+      "bytes": 3530
+    },
+    {
+      "path": "scripts/new_project.mjs",
+      "sha256": "ddadbdb85863fafde9b780a8b7837c8942663ce4625448ff539273e86649565f",
+      "bytes": 9238
+    },
+    {
+      "path": "scripts/package-lock.json",
+      "sha256": "49bb3c8f9e00ba1ee97e244e01a441a97fb1aeecfbb4c0a11e77eba10ebcca34",
+      "bytes": 28138
+    },
+    {
+      "path": "scripts/package.json",
+      "sha256": "3203a4059232bd4315071751459ecfb45feedbe35ed29dc3fd86426f104b640c",
+      "bytes": 572
+    },
+    {
+      "path": "scripts/preview_art.mjs",
+      "sha256": "470208a2ae59fec6c031da494dc77cda6b45fe9c4b7090bd042fa0a5040ca88a",
+      "bytes": 9459
+    },
+    {
+      "path": "scripts/setup_blender.mjs",
+      "sha256": "51893b4af5828834c5fffcdb0e98dedbe423b3d68394a7f4dec488f57d97281d",
+      "bytes": 15902
+    },
+    {
+      "path": "scripts/setup_browser.mjs",
+      "sha256": "03dd5bb4cc2fd644ad774685938868429e9d8b6970ad8fddc4d7746d6854028c",
+      "bytes": 14706
+    },
+    {
+      "path": "scripts/smoke.mjs",
+      "sha256": "92159b2403b152ae989f92a329cb38ea92245ca96300952a4402418d0056a546",
+      "bytes": 11928
+    },
+    {
+      "path": "scripts/snapshot.mjs",
+      "sha256": "978c3833519a88e81bb98c5e17ee312ba9a2891b8d6e322cda42a67c339d719d",
+      "bytes": 34819
+    },
+    {
+      "path": "scripts/stills.mjs",
+      "sha256": "aba90fe793874bd5622f951bfe3b90285884526c18ffed43ae3960dee0a6e91a",
+      "bytes": 4897
+    },
+    {
+      "path": "scripts/subs.mjs",
+      "sha256": "b204c897bc1814df82c1f4ed8a56fe0fcc8848b9a4e302fb2ef7406c894bb61d",
+      "bytes": 4253
+    },
+    {
+      "path": "scripts/sync.mjs",
+      "sha256": "553ae71178e763b6381456c943e2a5b994d6808d5bdfaf23ee065628ea059b11",
+      "bytes": 3806
+    },
+    {
+      "path": "scripts/text_to_paths.mjs",
+      "sha256": "46c417b5ccf1cc3b7cae1790432f44825698d6dfd540cfb6bd2cf274118cefa1",
+      "bytes": 19982
+    },
+    {
+      "path": "scripts/thumbnail.mjs",
+      "sha256": "7a2fe18b8ada0544de82defb10f1a802899281c7ef71947bb0e74b44bb22c36a",
+      "bytes": 5233
+    },
+    {
+      "path": "scripts/tts.mjs",
+      "sha256": "4f66553a0a129514dfacc74ff8bbe5911ba45d1ff095393b27566c40fbb1645e",
+      "bytes": 31251
+    },
+    {
+      "path": "scripts/wave.mjs",
+      "sha256": "7c87578787812a023f953c68d1341c47b452b52fd19f94d425ad4c4ed2b77039",
+      "bytes": 10809
+    }
+  ]
+}

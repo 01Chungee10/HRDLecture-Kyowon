@@ -243,7 +243,7 @@
       "copy": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/13_결과검토_프롬프트.md",
       "sha256": "d4f06442c36dcadb52e29b06e5f5092a98d71d48e3b53584653042c726624ed5",
       "byte_identical": false,
-      "copy_sha256": "5228346c85fc4bc7b5073b9b71f5f28fd36727e2b526b576c89d7bfcfd49aa21"
+      "copy_sha256": "4294f0c3cb0f9b426ff50ee1c37a79f8f4cdf2094f7465780de551c8dd33a85c"
     },
     {
       "source": "11_시연강의/05_텍스트분석/14_Python_의존성.txt",
@@ -320,7 +320,7 @@
       "copy": "12_시연/06_교육결과분석/06_확장사례/02_지원자800명_기준점분석/06_분석프롬프트.md",
       "sha256": "ec331b4ead954a60811988080c8774c30f5a2e9fc72f7f32f98d431fb48c0973",
       "byte_identical": false,
-      "copy_sha256": "536e66e97fae7b2c177c6488dbaa60643a81ee36ecb91c4de2e9236436857234"
+      "copy_sha256": "6e2e2b9532f794aaee3a9c3d576d6ed89a5fcd1f19e1b0158d68a3cd6183ca27"
     },
     {
       "source": "11_시연강의/04_계량평가/07_실행환경.txt",

@@ -1,11 +1,11 @@
 {
   "version": 1,
   "source_repository": "https://github.com/01Chungee10/HRDLecture",
-  "source_revision": "d97b575855dfa2f581fed83d7852a5050b4b43ac",
+  "source_revision": "8e575d4de358b6034aac17f66602d10cb04c2c49",
   "source_worktree_modified": false,
   "course": "교원그룹 인재개발팀 · HRD 업무 수행과정에서 생성형 인공지능 활용하기",
   "canonical_entry": "12_시연/00_강의안내/02_시연따라보기.html",
-  "scope": "선택 심화 5개를 포함한 현재 38개 강의 항목, 요청문, 입력 자료, 제공 결과, 리서치 스킬과 로컬 실행 자산",
+  "scope": "선택 심화 5개를 포함한 현재 38개 강의 항목, 요청문, 입력 자료, 제공 결과, 리서치·영상 제작 스킬, 브리핑 영상과 로컬 실행 자산",
   "not_included": [
     "이전 강의 작업 파일과 Git 이력",
     "개인 결과와 계정 정보",
@@ -91,6 +91,506 @@
       "bytes": 9960
     },
     {
+      "path": ".agents/skills/script-to-motion/.gitignore",
+      "sha256": "15beb94e9f06e0fdba648f565b31a0e82587b773970444883d6ca6deb81517a1",
+      "bytes": 71
+    },
+    {
+      "path": ".agents/skills/script-to-motion/LICENSE",
+      "sha256": "ebd34accb9b48b8b56a5e7e97b936531236f91c28d33506e507744996e4d41ad",
+      "bytes": 1063
+    },
+    {
+      "path": ".agents/skills/script-to-motion/README.md",
+      "sha256": "9dbc53d1acab306a72e8d7b2b8213e8715712eaf09f5efb4a6d17810c2d65db1",
+      "bytes": 33944
+    },
+    {
+      "path": ".agents/skills/script-to-motion/SKILL.md",
+      "sha256": "667f2ecd459572e8df98ffdaa371bca111050f33ea0813717475c7b68ae4f80a",
+      "bytes": 97091
+    },
+    {
+      "path": ".agents/skills/script-to-motion/UPSTREAM.json",
+      "sha256": "e8d296b7ece0febf29728f3abb9317f53cc7c1845849d9c878634e43bfa88a70",
+      "bytes": 16114
+    },
+    {
+      "path": ".agents/skills/script-to-motion/assets/fonts/catalog.json",
+      "sha256": "953114969beb2259f0939233013a0974580992de59057ab0a70c8667455c0de6",
+      "bytes": 62422
+    },
+    {
+      "path": ".agents/skills/script-to-motion/assets/template/css/fxkit.css",
+      "sha256": "81e7a74f6ffccd6205fb38384e84012c8e3defa8d4ffedf3be7567a076584e7f",
+      "bytes": 3489
+    },
+    {
+      "path": ".agents/skills/script-to-motion/assets/template/css/look.css",
+      "sha256": "ea04aa241aebd5f8d5331483b0335dbe29f9984c850075e2c2b89877341f1a00",
+      "bytes": 4859
+    },
+    {
+      "path": ".agents/skills/script-to-motion/assets/template/css/player.css",
+      "sha256": "a449a7fe849940425d9973e15dc827d1677c0e14fd1f9d68774a627b32d40e0b",
+      "bytes": 7785
+    },
+    {
+      "path": ".agents/skills/script-to-motion/assets/template/css/reckit.css",
+      "sha256": "1eb2062f7faaa98ddd27b6a65996ccfd00f6c0d76eb306b4f91115c645e2d521",
+      "bytes": 5218
+    },
+    {
+      "path": ".agents/skills/script-to-motion/assets/template/css/style.css",
+      "sha256": "68a2fb67b75fb26cde8dc045c3d63ee67647ca22ba685d175d8f0a4989a84d6d",
+      "bytes": 1006
+    },
+    {
+      "path": ".agents/skills/script-to-motion/assets/template/css/typefx.css",
+      "sha256": "b9495216e23a3c6c374621f34d45c90acc03fd3a0ffe97155a24f6d1a76236b3",
+      "bytes": 1721
+    },
+    {
+      "path": ".agents/skills/script-to-motion/assets/template/fonts/noto-sans-kr/noto-sans-kr-700.css",
+      "sha256": "7f2c33b58e66a01385421f2ac56599c135a738296dfa5aab5ea283c9b51d866d",
+      "bytes": 84222
+    },
+    {
+      "path": ".agents/skills/script-to-motion/assets/template/index.html",
+      "sha256": "8c89bd0ba889b8eda654e8b45086476751c9d18e05b80f5ac8ce70a297b7067b",
+      "bytes": 2417
+    },
+    {
+      "path": ".agents/skills/script-to-motion/assets/template/js/art/core.js",
+      "sha256": "61449c9d9476969aeb77177e4e49f6c6bf845ff37a2c8bc6be2c4537cb03478a",
+      "bytes": 3034
+    },
+    {
+      "path": ".agents/skills/script-to-motion/assets/template/js/fxkit.js",
+      "sha256": "7bfd42cd28de1a1c665bf903642ab847d30be65d2070fade354c8c9d77f65ecb",
+      "bytes": 26966
+    },
+    {
+      "path": ".agents/skills/script-to-motion/assets/template/js/media-src.js",
+      "sha256": "d82017debd678afa6c854ee0a42abf607a8edb63ee1b2529b221e166e6f463a2",
+      "bytes": 490
+    },
+    {
+      "path": ".agents/skills/script-to-motion/assets/template/js/media.js",
+      "sha256": "5b3b945bf59487a550cc4071cfb7b04e9783674359c008be2933c4200f53fc68",
+      "bytes": 9939
+    },
+    {
+      "path": ".agents/skills/script-to-motion/assets/template/js/player.js",
+      "sha256": "94202c2f7b34f3e29257eb80e30403496470e9c97685b19b0cbe2eabb6e5cf4d",
+      "bytes": 40040
+    },
+    {
+      "path": ".agents/skills/script-to-motion/assets/template/js/reckit.js",
+      "sha256": "0dc38e1f8ba9a33f6464452283eb0c35b2512a650ee7412641b0f9523766ea3c",
+      "bytes": 14257
+    },
+    {
+      "path": ".agents/skills/script-to-motion/assets/template/js/scenes.js",
+      "sha256": "9900649e41636e385f1a03950d0b4b378efba8e8fbc5fbb9051eb9601f29d520",
+      "bytes": 1461
+    },
+    {
+      "path": ".agents/skills/script-to-motion/assets/template/js/sync.js",
+      "sha256": "b3eb8cd68c862fd4901cb20070ef7f10d7bc9bc795dfbd38fc95e3a3e6c4f74b",
+      "bytes": 107
+    },
+    {
+      "path": ".agents/skills/script-to-motion/assets/template/js/typefx.js",
+      "sha256": "4b8ce72f265f76d358caddaf321b02f3e96804bde52948d519493cf89bb93baa",
+      "bytes": 67261
+    },
+    {
+      "path": ".agents/skills/script-to-motion/assets/template/render.py",
+      "sha256": "9cc15c0f01023f88522ff90ea29bfaf2a58a5f2a9e67d47e6076c00a1ad9bdf5",
+      "bytes": 136817
+    },
+    {
+      "path": ".agents/skills/script-to-motion/assets/three/stage3d.js",
+      "sha256": "13b75ca928c0797aaf700c795ac83779aae2adabbe1e0df73e37b4b413107022",
+      "bytes": 3975
+    },
+    {
+      "path": ".agents/skills/script-to-motion/assets/three/stagefx.js",
+      "sha256": "aa923bfb21cd4c95900896675679145e7d49d428214feac4de08f5bc3eccec37",
+      "bytes": 7819
+    },
+    {
+      "path": ".agents/skills/script-to-motion/assets/three/three.LICENSE",
+      "sha256": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc",
+      "bytes": 1081
+    },
+    {
+      "path": ".agents/skills/script-to-motion/assets/three/three.bundle.entry.js",
+      "sha256": "75d6a9009807172c534ffa748e85b2fe270a9e65ad02a7edc663c9be5c8e33f1",
+      "bytes": 465
+    },
+    {
+      "path": ".agents/skills/script-to-motion/assets/three/three.bundle.min.js",
+      "sha256": "0b274f4be4f303da8050e4ae8decccf810b890bb7c11418073d6b4a57267e8bc",
+      "bytes": 797500
+    },
+    {
+      "path": ".agents/skills/script-to-motion/assets/three/three.fx.bundle.entry.js",
+      "sha256": "0f7cb4bb94f5413f3faceb371c2b6a79a7e16c8388bc16a3a39b758fd72cbe33",
+      "bytes": 3359
+    },
+    {
+      "path": ".agents/skills/script-to-motion/assets/three/three.fx.bundle.min.js",
+      "sha256": "01ae7ef3529216f3fa17578618481bf205ac5ae94536c79fd3f9e9a0945474de",
+      "bytes": 1293855
+    },
+    {
+      "path": ".agents/skills/script-to-motion/assets/vendor/catalog.json",
+      "sha256": "2a425384e259541468efe0d88b3d300a4a5b65b8dbfdad74e3bc2039b58be7db",
+      "bytes": 3745
+    },
+    {
+      "path": ".agents/skills/script-to-motion/docs/screenshot.md",
+      "sha256": "b9c40b3e6d17813bbfcfa3b8b16a3c7590a9eb4a110ee3761b2e0ff4d7db3111",
+      "bytes": 24732
+    },
+    {
+      "path": ".agents/skills/script-to-motion/evals/evals.json",
+      "sha256": "a8218c996d6c801b56f8e5e393b98afbcea6edab78143ae3c70c0eee90b8eb98",
+      "bytes": 22452
+    },
+    {
+      "path": ".agents/skills/script-to-motion/references/art-library.md",
+      "sha256": "cb05feeed3cc83f448ca2ce55eef8c2145062e872159e70ca4ff1a664d5e41f4",
+      "bytes": 8019
+    },
+    {
+      "path": ".agents/skills/script-to-motion/references/blender-mcp.md",
+      "sha256": "42d93264a33ec4ea93091679857b9d3ccb1f35b095d1e925073cba10789f18bf",
+      "bytes": 16378
+    },
+    {
+      "path": ".agents/skills/script-to-motion/references/browser-setup.md",
+      "sha256": "a9c6b9f16a70d5a93a9c43622f2f69009a6ef66b5c2253a7e32fdaaafbe84039",
+      "bytes": 5507
+    },
+    {
+      "path": ".agents/skills/script-to-motion/references/cinematic-look.md",
+      "sha256": "ff84da5e161bfda980c9fa99d9b6c2553bd413eaa4951297cdf04b6b870a7b0e",
+      "bytes": 14322
+    },
+    {
+      "path": ".agents/skills/script-to-motion/references/cokacmotion.md",
+      "sha256": "110337c94a084ef7a3078be8bbeb3eb263306573aea44e4aff044d8a73a23656",
+      "bytes": 12393
+    },
+    {
+      "path": ".agents/skills/script-to-motion/references/collaboration.md",
+      "sha256": "f3c5fb64027d94953488dc7cab674cf9a3d182fd9973a6f6f3f9565007cf2c2b",
+      "bytes": 6281
+    },
+    {
+      "path": ".agents/skills/script-to-motion/references/craft-notes.md",
+      "sha256": "d20197f4d5bcb31e3fb0928cd0ccfe52cadb6dfb3f12b096bcd56d59998508d0",
+      "bytes": 9802
+    },
+    {
+      "path": ".agents/skills/script-to-motion/references/elevate.md",
+      "sha256": "61dd7028c6623a0dd82a8621a445a66edbf6e1bcc0fdd54c319f86a2160b49f3",
+      "bytes": 10813
+    },
+    {
+      "path": ".agents/skills/script-to-motion/references/fish-audio.md",
+      "sha256": "66701a155508d54fa166859318ba510eedd1685395ff535740026807ba4c08c7",
+      "bytes": 14165
+    },
+    {
+      "path": ".agents/skills/script-to-motion/references/fonts.md",
+      "sha256": "2d7bd75d33aac547d310dc0797f1cc9bbf4124c0e56bce25ba8e9c5ad26563eb",
+      "bytes": 9160
+    },
+    {
+      "path": ".agents/skills/script-to-motion/references/footage.md",
+      "sha256": "6e3e61f72230db6e70882e7596f97798fd0a4e93e01da2e13352f5dc697db0da",
+      "bytes": 12490
+    },
+    {
+      "path": ".agents/skills/script-to-motion/references/fx-kit.md",
+      "sha256": "367c65006e2c651d49d9496f14efe68bbf659a8e27c7d995d699a1b8ea351840",
+      "bytes": 11614
+    },
+    {
+      "path": ".agents/skills/script-to-motion/references/long-form.md",
+      "sha256": "3aef72d36e96d7da6788c3954ff10c6b0d21e9247bff71526d8f5392cc204456",
+      "bytes": 6891
+    },
+    {
+      "path": ".agents/skills/script-to-motion/references/motion-design.md",
+      "sha256": "8ad6b31fea0f59ead3509c6d783344ada8daa85876a595ac557e8e3da451e1f0",
+      "bytes": 35553
+    },
+    {
+      "path": ".agents/skills/script-to-motion/references/player-api.md",
+      "sha256": "127c0f023e7d3ab1e5459fc0cd4c23c644ab4cb0de7ec3494f4f6f0cf5a8e4ed",
+      "bytes": 29206
+    },
+    {
+      "path": ".agents/skills/script-to-motion/references/render.md",
+      "sha256": "bd192e80ea90052be0a341e403a3ea778e4cdfd87faab1d739ee1e4f282969c6",
+      "bytes": 14907
+    },
+    {
+      "path": ".agents/skills/script-to-motion/references/script-writing.md",
+      "sha256": "ff4314cdbec2c1506ee392e9a5999db155afc9fa5fb1f52deaab5bf7b567322a",
+      "bytes": 40002
+    },
+    {
+      "path": ".agents/skills/script-to-motion/references/shader-fx.md",
+      "sha256": "d5e7146fac9ad55970b928d6f3a3c3934a137b514583ade4bd6f5aed0217e97a",
+      "bytes": 20230
+    },
+    {
+      "path": ".agents/skills/script-to-motion/references/sound.md",
+      "sha256": "d63834e0735c11773693242211d83bf8868444efd3a3a2b3241593a0d5336e4a",
+      "bytes": 12567
+    },
+    {
+      "path": ".agents/skills/script-to-motion/references/sponsored.md",
+      "sha256": "c179e185325f4e58fae6132caff2e4446a2b2e293a2c481d4179b08c7c8506fa",
+      "bytes": 5341
+    },
+    {
+      "path": ".agents/skills/script-to-motion/references/threejs-3d.md",
+      "sha256": "926c401c1b80698e17112bb287474c94c0790b3e1a33f2d77e5234b22500fd3f",
+      "bytes": 11364
+    },
+    {
+      "path": ".agents/skills/script-to-motion/references/type-fx.md",
+      "sha256": "956fcf06eea786c1f6085d43fe3103d175cbda643cd393b8755f6d2b224be608",
+      "bytes": 23514
+    },
+    {
+      "path": ".agents/skills/script-to-motion/references/visual-review.md",
+      "sha256": "212a21517109f6f918191556b0508fcd7a6af7c722baf995b288657154c5f35d",
+      "bytes": 16184
+    },
+    {
+      "path": ".agents/skills/script-to-motion/scripts/add_font.mjs",
+      "sha256": "de4a14af15e21220c2498bed45e9c458999f9a9672d4c1be6eab3b6303ddfe26",
+      "bytes": 8722
+    },
+    {
+      "path": ".agents/skills/script-to-motion/scripts/blender/bridge.py",
+      "sha256": "162ab5075ccf4073b5471f508b20d5a14c019fc6b7edec8459945b7ba1416bd3",
+      "bytes": 1132
+    },
+    {
+      "path": ".agents/skills/script-to-motion/scripts/blender/mcp_client.py",
+      "sha256": "402b5ddf30eb079bdd984d62cb016be7ed0b106fae8586d7373288fa6752d92c",
+      "bytes": 3006
+    },
+    {
+      "path": ".agents/skills/script-to-motion/scripts/blender/prelude.py",
+      "sha256": "c49eb18f3ca0a1b9d3f701bad77e710574354b01c879ba0925efa795546ca34f",
+      "bytes": 4979
+    },
+    {
+      "path": ".agents/skills/script-to-motion/scripts/blender_mcp.mjs",
+      "sha256": "5e9f7f2964e88b0e46b8d7b8ada46d194730382041be5734639ea9da49cb7065",
+      "bytes": 10339
+    },
+    {
+      "path": ".agents/skills/script-to-motion/scripts/chapters.mjs",
+      "sha256": "b49dd9364ded8e30496b6ef09f2c2c434d0a373ecb16adc7dd9abd76e64d4eaf",
+      "bytes": 3205
+    },
+    {
+      "path": ".agents/skills/script-to-motion/scripts/check.mjs",
+      "sha256": "659c0fc0cb37cceafd1f8755b24c4aa5f54e196af9faae38eafc9899b62f6c3f",
+      "bytes": 41794
+    },
+    {
+      "path": ".agents/skills/script-to-motion/scripts/check_fonts.mjs",
+      "sha256": "44335b1e3f0b7cd26718e61a09bd409ac5ec41c3b8c58251481347d5163adee6",
+      "bytes": 11140
+    },
+    {
+      "path": ".agents/skills/script-to-motion/scripts/cokacmotion.mjs",
+      "sha256": "2e92ea6fa8a87545a4f1e22050c2ea3f933e2856299655854156d46a082a19f3",
+      "bytes": 8142
+    },
+    {
+      "path": ".agents/skills/script-to-motion/scripts/dub.mjs",
+      "sha256": "e203c06e69dd0262a04b1ec78bbc6a1e5272b886bb34cf46b169351c793b7d71",
+      "bytes": 16913
+    },
+    {
+      "path": ".agents/skills/script-to-motion/scripts/embed_glb.mjs",
+      "sha256": "0e95df15df2d530ecacce31659a3669a4d265e00569c1447d8f9b244f0ca50eb",
+      "bytes": 5118
+    },
+    {
+      "path": ".agents/skills/script-to-motion/scripts/enable_3d.mjs",
+      "sha256": "5902289b22eb296c514d29cb1ebe308150cc8605b42209c3c08550f17de0e9e2",
+      "bytes": 4490
+    },
+    {
+      "path": ".agents/skills/script-to-motion/scripts/errscan.mjs",
+      "sha256": "09da10b5fa8b1a4a905e940cf0895a2e20afb4248ce4a77010186d783c04bb84",
+      "bytes": 1814
+    },
+    {
+      "path": ".agents/skills/script-to-motion/scripts/hooks/install_guard.mjs",
+      "sha256": "fb550740fd1a99f10977d1281dc623794312b8dff7310e9e5d515cb230828590",
+      "bytes": 3936
+    },
+    {
+      "path": ".agents/skills/script-to-motion/scripts/hooks/look_guard.py",
+      "sha256": "dd5db6796ab6a7f62378a9184ed9acf8603f40d18b391f336fa2af8b00cd29d0",
+      "bytes": 7453
+    },
+    {
+      "path": ".agents/skills/script-to-motion/scripts/install_vendor.mjs",
+      "sha256": "a3a3d3709f8166dfbbfc2b79c93dd3715216b05cbd5953f8569e0a94e2c531a3",
+      "bytes": 2022
+    },
+    {
+      "path": ".agents/skills/script-to-motion/scripts/lib/browser.mjs",
+      "sha256": "3eb972dd679cd3e597db02d0542ddfb8deb9cf17c8bcc3dc2b28fb434db4e1e4",
+      "bytes": 8704
+    },
+    {
+      "path": ".agents/skills/script-to-motion/scripts/lib/debs.mjs",
+      "sha256": "1c0c8937d6c886788404c1bb65d9d5af17a030032fb3b72fba30de55f7df8fc2",
+      "bytes": 8015
+    },
+    {
+      "path": ".agents/skills/script-to-motion/scripts/lib/env.mjs",
+      "sha256": "0d75406fe492fe911c40c760fcf2796fc672d3432ddff63adf92f3198e7e0f7c",
+      "bytes": 1681
+    },
+    {
+      "path": ".agents/skills/script-to-motion/scripts/lib/fontfetch.mjs",
+      "sha256": "ba4e89a2ca716b4c4a77d078fb9b535ef1ffcc85c8931be0552fb6bd364ab07b",
+      "bytes": 8236
+    },
+    {
+      "path": ".agents/skills/script-to-motion/scripts/lib/fonts.mjs",
+      "sha256": "c3ccae20413535ebca478740aa1238d5dd33efef1d263e867ae1fe15247b9127",
+      "bytes": 34602
+    },
+    {
+      "path": ".agents/skills/script-to-motion/scripts/lib/generated.mjs",
+      "sha256": "74a9bef9ea7c2f4b0889d872f9c1a2a16c9ec723620b90d1b3ac213d87b20f00",
+      "bytes": 5523
+    },
+    {
+      "path": ".agents/skills/script-to-motion/scripts/lib/gfonts.mjs",
+      "sha256": "a7495e39997fa279efc2d45c24503f1452e71397b35b2becf113901253397812",
+      "bytes": 8139
+    },
+    {
+      "path": ".agents/skills/script-to-motion/scripts/lib/glyphs.mjs",
+      "sha256": "866854cb7613bcfb2c24de8e7c0f2e5dd42cd9fc23c450a236ce3147653f0384",
+      "bytes": 8109
+    },
+    {
+      "path": ".agents/skills/script-to-motion/scripts/lib/phrases.mjs",
+      "sha256": "bef87224abb65a760a98e466a23976d4c7c769d4f26b9371451973ef31303a88",
+      "bytes": 2516
+    },
+    {
+      "path": ".agents/skills/script-to-motion/scripts/lib/scriptsig.mjs",
+      "sha256": "ad74125845d0a09afdb66006098af8565a692ddeb34ea6d434bf326b0c0fc176",
+      "bytes": 1443
+    },
+    {
+      "path": ".agents/skills/script-to-motion/scripts/lib/vendorfetch.mjs",
+      "sha256": "6b8d34c4cdb0554d7541b736a3bf23af02c9704a46d58e4649f200202414566a",
+      "bytes": 4311
+    },
+    {
+      "path": ".agents/skills/script-to-motion/scripts/media_info.mjs",
+      "sha256": "6da9dab793e5a423dde4ea6867307b891fccffe65a1992a735993df264375120",
+      "bytes": 3530
+    },
+    {
+      "path": ".agents/skills/script-to-motion/scripts/new_project.mjs",
+      "sha256": "ddadbdb85863fafde9b780a8b7837c8942663ce4625448ff539273e86649565f",
+      "bytes": 9238
+    },
+    {
+      "path": ".agents/skills/script-to-motion/scripts/package-lock.json",
+      "sha256": "49bb3c8f9e00ba1ee97e244e01a441a97fb1aeecfbb4c0a11e77eba10ebcca34",
+      "bytes": 28138
+    },
+    {
+      "path": ".agents/skills/script-to-motion/scripts/package.json",
+      "sha256": "3203a4059232bd4315071751459ecfb45feedbe35ed29dc3fd86426f104b640c",
+      "bytes": 572
+    },
+    {
+      "path": ".agents/skills/script-to-motion/scripts/preview_art.mjs",
+      "sha256": "470208a2ae59fec6c031da494dc77cda6b45fe9c4b7090bd042fa0a5040ca88a",
+      "bytes": 9459
+    },
+    {
+      "path": ".agents/skills/script-to-motion/scripts/setup_blender.mjs",
+      "sha256": "51893b4af5828834c5fffcdb0e98dedbe423b3d68394a7f4dec488f57d97281d",
+      "bytes": 15902
+    },
+    {
+      "path": ".agents/skills/script-to-motion/scripts/setup_browser.mjs",
+      "sha256": "03dd5bb4cc2fd644ad774685938868429e9d8b6970ad8fddc4d7746d6854028c",
+      "bytes": 14706
+    },
+    {
+      "path": ".agents/skills/script-to-motion/scripts/smoke.mjs",
+      "sha256": "92159b2403b152ae989f92a329cb38ea92245ca96300952a4402418d0056a546",
+      "bytes": 11928
+    },
+    {
+      "path": ".agents/skills/script-to-motion/scripts/snapshot.mjs",
+      "sha256": "978c3833519a88e81bb98c5e17ee312ba9a2891b8d6e322cda42a67c339d719d",
+      "bytes": 34819
+    },
+    {
+      "path": ".agents/skills/script-to-motion/scripts/stills.mjs",
+      "sha256": "aba90fe793874bd5622f951bfe3b90285884526c18ffed43ae3960dee0a6e91a",
+      "bytes": 4897
+    },
+    {
+      "path": ".agents/skills/script-to-motion/scripts/subs.mjs",
+      "sha256": "b204c897bc1814df82c1f4ed8a56fe0fcc8848b9a4e302fb2ef7406c894bb61d",
+      "bytes": 4253
+    },
+    {
+      "path": ".agents/skills/script-to-motion/scripts/sync.mjs",
+      "sha256": "553ae71178e763b6381456c943e2a5b994d6808d5bdfaf23ee065628ea059b11",
+      "bytes": 3806
+    },
+    {
+      "path": ".agents/skills/script-to-motion/scripts/text_to_paths.mjs",
+      "sha256": "46c417b5ccf1cc3b7cae1790432f44825698d6dfd540cfb6bd2cf274118cefa1",
+      "bytes": 19982
+    },
+    {
+      "path": ".agents/skills/script-to-motion/scripts/thumbnail.mjs",
+      "sha256": "7a2fe18b8ada0544de82defb10f1a802899281c7ef71947bb0e74b44bb22c36a",
+      "bytes": 5233
+    },
+    {
+      "path": ".agents/skills/script-to-motion/scripts/tts.mjs",
+      "sha256": "4f66553a0a129514dfacc74ff8bbe5911ba45d1ff095393b27566c40fbb1645e",
+      "bytes": 31251
+    },
+    {
+      "path": ".agents/skills/script-to-motion/scripts/wave.mjs",
+      "sha256": "7c87578787812a023f953c68d1341c47b452b52fd19f94d425ad4c4ed2b77039",
+      "bytes": 10809
+    },
+    {
       "path": ".gitattributes",
       "sha256": "66d7e974ba93e5eb8677e2bc8d9e35b05209041632d4637623ecc8069f170dcf",
       "bytes": 428
@@ -117,18 +617,18 @@
     },
     {
       "path": "00_강의안내/12_Windows_시연안내.md",
-      "sha256": "b1f82f76e3d0b44547297eeefec5c9a6e62ef3258fe5f7947e88ebd95812edc2",
-      "bytes": 10839
+      "sha256": "c9084dea7892413d91a4c658add5fd4b22285c3be7112fc5066ab15435e002b7",
+      "bytes": 11045
     },
     {
       "path": "00_강의안내/14_실습자료_확인.py",
-      "sha256": "343d67618297ddc97aeb9101469cea650366d2891e734650250f0d75dae72ed1",
-      "bytes": 12208
+      "sha256": "d622f37ac20e9407a52415856e61ce7831a8aec5477a9dfc87aa4b6eb9cc5510",
+      "bytes": 14140
     },
     {
       "path": "00_시작하기.md",
-      "sha256": "37fe3c4268a623f81231de0d44625cebacbb970bda16eb0820145fc91ce320f0",
-      "bytes": 2197
+      "sha256": "89d84896e608d47b066a00f24f0df144bf32b7c7cb8ac4595f9c9ee4e10e69d9",
+      "bytes": 2377
     },
     {
       "path": "08_실습산출물/05_AX시연/00_저장안내.md",
@@ -187,8 +687,8 @@
     },
     {
       "path": "12_시연/00_강의안내/01_시연흐름.json",
-      "sha256": "68fdd710ec1ec6f5ca1510cdb5d00b3e75f1f9aea9859d40ea7084b2eea4d392",
-      "bytes": 129715
+      "sha256": "67983cfecf23029b80d86d1831a20959db8cd694697400a413f41662f2adc279",
+      "bytes": 177868
     },
     {
       "path": "12_시연/00_강의안내/01_진행안내.md",
@@ -207,23 +707,23 @@
     },
     {
       "path": "12_시연/00_강의안내/04_환경과복습.md",
-      "sha256": "cb85b4feeb462a1d23f6685b8570b034b8581556efd00d4df6e4bd56d5b7f6e5",
-      "bytes": 3873
+      "sha256": "3d876d003fc160732a409af195ad975486039ed190101a28ee244c2d77349093",
+      "bytes": 4300
     },
     {
       "path": "12_시연/00_강의안내/07_시연흐름.js",
-      "sha256": "eef4bf583e5b5875cfaa146c2887639946927a6cacc96f8643e89b44694e43ec",
-      "bytes": 129826
+      "sha256": "fe14b92ae2161e5264255e386755385efb905e7b816337b1cf7ab243b4ff9b7d",
+      "bytes": 177979
     },
     {
       "path": "12_시연/00_강의안내/08_시연화면.css",
-      "sha256": "cc0651359a20e72981a7b9fc6006c5de4851ac40dc8d850ee219cb4891da9130",
-      "bytes": 22543
+      "sha256": "6e7f51917c31b7e08725ceba40a8c9d4e8f011d63ab9768c2ab7f1b626da0a50",
+      "bytes": 27229
     },
     {
       "path": "12_시연/00_강의안내/09_시연앱.js",
-      "sha256": "f42365f0b67c8a828c579a885ce83880eacde69caf90f9d0def66ca4764a2b9e",
-      "bytes": 26900
+      "sha256": "88360463215f9f54fe8732031a8f7b20fd79c641b297acb5f18bd17198a72450",
+      "bytes": 39676
     },
     {
       "path": "12_시연/00_강의안내/12_원자료_대조표.md",
@@ -257,8 +757,8 @@
     },
     {
       "path": "12_시연/00_강의안내/17_조작화면/00_화면목록.json",
-      "sha256": "add57a35750ab1a967489fba12635c3ae158e116903d299efae2ae37e40ca440",
-      "bytes": 5740
+      "sha256": "be12475653333ef22c6a39665670689ec4d563b80158a3765930fd779cd27ce8",
+      "bytes": 10630
     },
     {
       "path": "12_시연/00_강의안내/17_조작화면/01_Windows_교원그룹_보도자료.png",
@@ -306,9 +806,49 @@
       "bytes": 110954
     },
     {
+      "path": "12_시연/00_강의안내/17_조작화면/10_챗GPT_자료첨부메뉴.png",
+      "sha256": "fd97fa782544c8e223737bcacd00e13341ddbd505d95372f24ba76fc0c819086",
+      "bytes": 78567
+    },
+    {
+      "path": "12_시연/00_강의안내/17_조작화면/11_윈도우_교육동향자료선택.png",
+      "sha256": "8c37b96cf12b719da8eaec2b04079ea1e3aa5a02a13bcc83de11346990d525c7",
+      "bytes": 50634
+    },
+    {
+      "path": "12_시연/00_강의안내/17_조작화면/12_챗GPT_교육동향_파일첨부와요청문.png",
+      "sha256": "06f9593449088b33aae0b2bcc21275dbc7cd125232056f21ae97bcd5ffbc6a02",
+      "bytes": 131777
+    },
+    {
+      "path": "12_시연/00_강의안내/17_조작화면/13_챗GPT_요구분석_자료와요청문.png",
+      "sha256": "5913d280547705e1117c08283a7ec1d663d39cf493df0402fc4f4dc56d4623f6",
+      "bytes": 176643
+    },
+    {
+      "path": "12_시연/00_강의안내/17_조작화면/14_챗GPT_콘텐츠제작_자료와요청문.png",
+      "sha256": "1a67abcdc4e8a4480648ff20b6e905638213b841ac878af7263be3a9be97cc0f",
+      "bytes": 197434
+    },
+    {
+      "path": "12_시연/00_강의안내/17_조작화면/15_VS코드_후기군집_파일참조.png",
+      "sha256": "e4d8d8e2f7a86df534f08150e03f8bc001b662c3ce9dbf6eedb2d15d00efad56",
+      "bytes": 206490
+    },
+    {
+      "path": "12_시연/00_강의안내/17_조작화면/16_엑셀_설문과업무기록_근거확인.png",
+      "sha256": "4e4d281089e91c696ea62f2619d913d4a92406b34e73d88f9d40098e7f439d8a",
+      "bytes": 88686
+    },
+    {
+      "path": "12_시연/00_강의안내/17_조작화면/17_윈도우_후기군집_결과확인.png",
+      "sha256": "028dc290a76499da8fea7dffdaa63d6ff9bb54a0c2870c068217a2e1876a85fd",
+      "bytes": 88488
+    },
+    {
       "path": "12_시연/00_강의안내/18_통합강의본문.js",
-      "sha256": "ee58d2c5e404fa7cf32052c3bfe9e1432a073f02118185bb6a8de19c3687c72f",
-      "bytes": 530413
+      "sha256": "bb18cadebfdd8e0a67255f68bb17cf42d744c46ebf209de1a80262d20a2b355e",
+      "bytes": 750413
     },
     {
       "path": "12_시연/00_강의안내/19_강의브리핑/audio/narration.mp3",
@@ -1006,6 +1546,21 @@
       "bytes": 107
     },
     {
+      "path": "12_시연/00_강의안내/19_강의브리핑/media/briefing-poster.jpg",
+      "sha256": "b75f324c2efc366586909cf734dfe9d2439c7b7ccfbe3bcf7fe6e6a182c36d60",
+      "bytes": 147328
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/media/briefing-review.mp4",
+      "sha256": "c34c453aef2dbe3ddf616a05b8a07e94e8a84643fc262edee7ac74f47a14bfd3",
+      "bytes": 19483609
+    },
+    {
+      "path": "12_시연/00_강의안내/19_강의브리핑/media/briefing.ko.vtt",
+      "sha256": "fb0772f8e8d3e70bc91cf141ab05694d7d05df1996b1e479b60b3a55abcca7fe",
+      "bytes": 6135
+    },
+    {
       "path": "12_시연/00_강의안내/19_강의브리핑/vendor/gsap/CustomBounce.min.js",
       "sha256": "e6c138934bbf4c25a0bfdba616aa6114da2641f86c9ee1fffdbf6b6f57ff0608",
       "bytes": 2068
@@ -1064,6 +1619,11 @@
       "path": "12_시연/00_강의안내/22_동향수집_설정양식.csv",
       "sha256": "e7892de269eb77ee4910ccbaf206dc6386a7bb1d1fe25f3d6d07edac74530f82",
       "bytes": 1222
+    },
+    {
+      "path": "12_시연/00_강의안내/23_파일과프롬프트_연결.json",
+      "sha256": "e53e5e0d5805367b0bf317918aeb3a11dac14545e0fc2e171ee5bc830da22ff7",
+      "bytes": 235811
     },
     {
       "path": "12_시연/01_교육동향조사/01_진행안내.md",
@@ -1192,8 +1752,8 @@
     },
     {
       "path": "12_시연/01_교육동향조사/03_AI요청문.md",
-      "sha256": "71df03e44feeba62b22f2c7ec977dac3e8a4dd08db422d9af208e61def769c36",
-      "bytes": 6070
+      "sha256": "79b3f3be0647ecbdea17b3e5477439cbd567a94d8b8023a9b9c4e40af602a982",
+      "bytes": 8474
     },
     {
       "path": "12_시연/01_교육동향조사/04_완성자료/01_교육동향_조사보고서.md",
@@ -1252,8 +1812,8 @@
     },
     {
       "path": "12_시연/02_교육요구분석/03_AI요청문.md",
-      "sha256": "acfc8c9761b5631ff67b3849795b3664b84ed9d339f5a9db111885d0f0f824da",
-      "bytes": 7186
+      "sha256": "92aed591d49799cbe6f5b7a8e96ef47cf1d4e0ee9f61ce8930e7f7fd88bad43d",
+      "bytes": 11446
     },
     {
       "path": "12_시연/02_교육요구분석/04_완성자료/01_교육요구분석_보고서.md",
@@ -1332,8 +1892,8 @@
     },
     {
       "path": "12_시연/02_교육요구분석/09_요구이력/03_요구이력_시스템지시문.md",
-      "sha256": "a8b2e37630834847c13b331f4f3c991dd2c88fd23bb06a848e5b8acb4782789b",
-      "bytes": 3317
+      "sha256": "87f6586cc3282ef66be90e5f3bcb07d6132fb9f7cea318a75ae1804f7e50fad4",
+      "bytes": 4533
     },
     {
       "path": "12_시연/02_교육요구분석/09_요구이력/04_시연과_검증안내.md",
@@ -1362,8 +1922,8 @@
     },
     {
       "path": "12_시연/02_교육요구분석/09_요구이력/11_요구이력_시연자료.js",
-      "sha256": "09356fe3b2798915df00b11c93323b91ffe34f171bbe9a8bbac2b89918bace97",
-      "bytes": 17080
+      "sha256": "3bc99cb522625484bd10e402e049345f54fa396a5002bdf3906198dd49363729",
+      "bytes": 18305
     },
     {
       "path": "12_시연/02_교육요구분석/09_요구이력/12_요구이력_시연화면.js",
@@ -1407,8 +1967,8 @@
     },
     {
       "path": "12_시연/03_교육과정설계/03_AI요청문.md",
-      "sha256": "aee4b34befa7c8b045b231262501aede6be785608c7bc079ccdc41e3612b4a85",
-      "bytes": 5566
+      "sha256": "fa241ffab1264d0f8ba4ade6c171f7b6ac61c19648cc9d914c75dfaeae2c3081",
+      "bytes": 7877
     },
     {
       "path": "12_시연/03_교육과정설계/04_완성자료/01_교육과정_설계안.md",
@@ -1432,13 +1992,13 @@
     },
     {
       "path": "12_시연/03_교육과정설계/06_분석기반_설계시연/01_교육설계_시연.html",
-      "sha256": "9a01cb2221c21bffc0519146094e58b051ab88a5808a65ef007c4ee7ba742803",
-      "bytes": 7393
+      "sha256": "943d20ece628b50cc38d471294f82120ee9bbe1c489df7202cf5ba1037ca3d7a",
+      "bytes": 8284
     },
     {
       "path": "12_시연/03_교육과정설계/06_분석기반_설계시연/02_교육설계_요청문.md",
-      "sha256": "ccfea6e0e2c6eec9aded6c27a4e2d538929f0195f44115097abba92dedd011c8",
-      "bytes": 1734
+      "sha256": "abfe5d1bba4d8fafe54279eb41c47f325d40199f80023ac53124fd4a03511815",
+      "bytes": 2629
     },
     {
       "path": "12_시연/03_교육과정설계/06_분석기반_설계시연/03_교육설계_예시.json",
@@ -1472,8 +2032,8 @@
     },
     {
       "path": "12_시연/04_교육자료제작/03_AI요청문.md",
-      "sha256": "4e43b6fa2c5d30ec1298e71c9943830943e5db0fb31d1597782e035df6e57fef",
-      "bytes": 3626
+      "sha256": "a3df5d4e114b1e6bda095e3655d1bc7e6c50211c2592007d52bf32a2a217c490",
+      "bytes": 6890
     },
     {
       "path": "12_시연/04_교육자료제작/04_완성자료/01_AX과제선정_강의자료.pptx",
@@ -1502,8 +2062,8 @@
     },
     {
       "path": "12_시연/04_교육자료제작/07_콘텐츠제작_시연/01_콘텐츠제작_시연.html",
-      "sha256": "8ce29d71e5938a3c7872294bc3c5b530559b5900de792c213b355a533c50e252",
-      "bytes": 21112
+      "sha256": "d78cb45f28b2dbfc1a5d4839d842cbcf59a6ac3b430a6e9fcb9683cb89fc41bb",
+      "bytes": 24043
     },
     {
       "path": "12_시연/04_교육자료제작/07_콘텐츠제작_시연/02_월간보고_낭독대본.txt",
@@ -1607,8 +2167,8 @@
     },
     {
       "path": "12_시연/05_교육운영/03_AI요청문.md",
-      "sha256": "e52ba2c208db7541ade6cd05bf16019c5e44e7ac5698c83a304b13ffdbe8f107",
-      "bytes": 4354
+      "sha256": "b87979e9a2816a26df23eec884721f05e8b22d7f25eff894760fcdb6cd70fa60",
+      "bytes": 7798
     },
     {
       "path": "12_시연/05_교육운영/04_완성자료/01_교육운영페이지.html",
@@ -1667,8 +2227,8 @@
     },
     {
       "path": "12_시연/05_교육운영/07_운영페이지_시연/01_워크숍_운영시연.html",
-      "sha256": "d54e8c2c965c818650612f0ce4f6277964e7d0fab944153e3ea535b266d0fe7f",
-      "bytes": 16764
+      "sha256": "ac7bc964c0e6f325cc26bcb1edef69832b4f4099cc4d3ca8db236d1f321d4a04",
+      "bytes": 17381
     },
     {
       "path": "12_시연/05_교육운영/07_운영페이지_시연/02_개인화_메일시연.html",
@@ -1717,8 +2277,8 @@
     },
     {
       "path": "12_시연/06_교육결과분석/03_AI요청문.md",
-      "sha256": "46b682d9fd1a54d59a3abd7143756425352a46ee940d7cd18a95040ffec3b168",
-      "bytes": 8958
+      "sha256": "bac63cc007ece2859ec95128cd9d16212f5ab72cf5008cd7c2cf6176973e4f2f",
+      "bytes": 19382
     },
     {
       "path": "12_시연/06_교육결과분석/04_완성자료/01_평가요약.json",
@@ -1862,8 +2422,8 @@
     },
     {
       "path": "12_시연/06_교육결과분석/05_직접실행하기.md",
-      "sha256": "26d7d07019e5fbcc5863571f00529f2e2e5d9f023fb18ca788c49430959837e0",
-      "bytes": 3350
+      "sha256": "9332017908850275fb229269b1c2c3df302948118f93cfbf5f6604a82367162d",
+      "bytes": 5108
     },
     {
       "path": "12_시연/06_교육결과분석/06_분석실행.py",
@@ -1872,7 +2432,7 @@
     },
     {
       "path": "12_시연/06_교육결과분석/06_확장사례/00_복사검증.json",
-      "sha256": "2f0a3e733949b6c0dfe6adcb71b275fb5636b69eb679750a7cc4157a88e1967d",
+      "sha256": "e7b0e1f7b34de4eae14955f0cd5232b29f5b3106cf26f857768e247dbb60e7e3",
       "bytes": 24323
     },
     {
@@ -2047,8 +2607,8 @@
     },
     {
       "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/13_결과검토_프롬프트.md",
-      "sha256": "5228346c85fc4bc7b5073b9b71f5f28fd36727e2b526b576c89d7bfcfd49aa21",
-      "bytes": 1801
+      "sha256": "4294f0c3cb0f9b426ff50ee1c37a79f8f4cdf2094f7465780de551c8dd33a85c",
+      "bytes": 3610
     },
     {
       "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/14_Python_의존성.txt",
@@ -2112,8 +2672,8 @@
     },
     {
       "path": "12_시연/06_교육결과분석/06_확장사례/02_지원자800명_기준점분석/06_분석프롬프트.md",
-      "sha256": "536e66e97fae7b2c177c6488dbaa60643a81ee36ecb91c4de2e9236436857234",
-      "bytes": 4115
+      "sha256": "6e2e2b9532f794aaee3a9c3d576d6ed89a5fcd1f19e1b0158d68a3cd6183ca27",
+      "bytes": 2312
     },
     {
       "path": "12_시연/06_교육결과분석/06_확장사례/02_지원자800명_기준점분석/07_실행환경.txt",
@@ -2202,13 +2762,13 @@
     },
     {
       "path": "12_시연/06_교육결과분석/15_후기프로파일/00_읽기안내.md",
-      "sha256": "fcde71a103c51f2bce81df097fc2c24fc2f189e86a990a519cf2bc7ca027da4f",
-      "bytes": 7809
+      "sha256": "1de934b0189ece60cce904ea9ddabd32d927a4645df03918849affb5e4ee427a",
+      "bytes": 9088
     },
     {
       "path": "12_시연/06_교육결과분석/15_후기프로파일/01_후기프로파일.html",
-      "sha256": "d25c3995d38aac6b1918c6e61174faf2d4bac6fe9a1663ce402df4ec054c43b4",
-      "bytes": 72927
+      "sha256": "1a280cb08bf8c06248ea47e8ff223221a983ea7184c20b94ec836f552c62888b",
+      "bytes": 74206
     },
     {
       "path": "12_시연/06_교육결과분석/15_후기프로파일/02_분석요약.json",
@@ -2322,8 +2882,8 @@
     },
     {
       "path": "12_시연/06_교육결과분석/16_평가방법_시연/01_평가방법_시연.html",
-      "sha256": "04814bec8d03a43e5a903ece00a763fee7bef3bbbbaa50eed7366dd3e3de5b10",
-      "bytes": 21249
+      "sha256": "2feae0d01114de54b63636ec9587bd302616dde45905bfbf80f7f23042a755ab",
+      "bytes": 22641
     },
     {
       "path": "12_시연/06_교육결과분석/16_평가방법_시연/02_구조방정식_실습.R",
@@ -2377,8 +2937,8 @@
     },
     {
       "path": "12_시연/07_결과보고/03_AI요청문.md",
-      "sha256": "f477be500de58ce8300a1dd5f8e330f6d06aa10dcad88e02f3e66c549d987983",
-      "bytes": 5346
+      "sha256": "8f88784fa55d85efa1e4fa136caf37f5422e3856d0c61d5cdb70436b238e8961",
+      "bytes": 9111
     },
     {
       "path": "12_시연/07_결과보고/04_완성자료/01_최종결과보고서.md",
@@ -2422,8 +2982,8 @@
     },
     {
       "path": "AGENTS.md",
-      "sha256": "cd16069a060383c1f29e25ddf2defc35fac2dce4fbff2792212c75fcffd80ceb",
-      "bytes": 2292
+      "sha256": "f2d7748998d4737c9ec1a59ff13a82892b486146421fdc350b525374dd71f772",
+      "bytes": 2838
     },
     {
       "path": "README.md",

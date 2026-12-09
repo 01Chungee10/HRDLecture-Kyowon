@@ -241,3 +241,57 @@ html:has(.ax-page){scroll-padding-block-start:var(--ax-anchor,1.5rem)}
 .work-tips-start{margin-block-start:1.3rem;padding:1.4rem;background:var(--kyowon-soft);border-radius:.25rem}
 .work-tips-start h4{margin-block:0 .6rem}
 @media(max-width:42rem){.work-tip-grid{grid-template-columns:minmax(0,1fr);gap:.5rem}.work-tips-start{padding:1rem}}
+
+/* 같은 페이지에서 파일 준비부터 다음 실습까지 읽는 순서를 유지합니다. */
+.lecture-briefing{margin-block:var(--ax-space-5);padding-block:var(--ax-space-3);min-inline-size:0}
+.lecture-briefing h3{margin-block:.35rem var(--ax-space-2)}
+.lecture-briefing video{display:block;inline-size:100%;block-size:auto;aspect-ratio:16/9;object-fit:contain;margin-block:var(--ax-space-3) var(--ax-space-2);background:var(--kyowon-black);border-radius:.35rem}
+.briefing-links{display:flex;flex-wrap:wrap;gap:var(--ax-space-2) var(--ax-space-3)}
+.briefing-links a{text-underline-offset:.2em}
+.practice-index{margin-block:var(--ax-space-3) var(--ax-space-5)}
+.practice-index ul{display:flex;flex-wrap:wrap;gap:var(--ax-space-1) var(--ax-space-3);list-style:none;padding:0;margin:0}
+.practice-index a{display:inline-block;padding-block:.45rem;text-underline-offset:.2em}
+.linked-practice{margin-block:var(--ax-space-5);padding-block-start:var(--ax-space-4);border-block-start:var(--ax-hairline) solid var(--kyowon-border);min-inline-size:0}
+.linked-practice>h4{font-size:1.25em;margin-block:0 .5rem;overflow-wrap:anywhere}
+.practice-app{color:var(--kyowon-muted);margin-block:0 var(--ax-space-3)!important;font-size:.9em!important}
+.practice-step{margin-block:var(--ax-space-4);min-inline-size:0}
+.practice-step h5{display:flex;align-items:baseline;gap:.7rem;margin-block:0 var(--ax-space-2);font-size:1em;line-height:1.6;color:var(--kyowon-black)}
+.practice-step-number{display:inline-flex;flex:0 0 auto;align-items:center;justify-content:center;min-inline-size:1.8em;min-block-size:1.8em;border-radius:50%;background:var(--kyowon-orange-soft);color:var(--kyowon-link);font-size:.85em;font-variant-numeric:tabular-nums}
+.practice-step>button{margin-block-end:var(--ax-space-2)}
+.practice-step>.source-link{display:block;inline-size:fit-content;max-inline-size:100%;margin-block-start:.25rem}
+.practice-files{list-style:none;padding:0;margin:0;min-inline-size:0}
+.practice-files>li{margin-block:var(--ax-space-2);padding:var(--ax-space-2);background:var(--kyowon-soft);border-radius:.3rem;min-inline-size:0}
+.practice-file-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:.35rem .8rem;min-inline-size:0}
+.practice-file-head>a:first-child,.practice-file-head>strong{overflow-wrap:anywhere;max-inline-size:100%;font-weight:700}
+.practice-file-kind{color:var(--kyowon-muted);font-size:.78em;white-space:normal}
+.practice-file-note,.practice-fallback{font-size:.85em!important;line-height:1.65;margin-block:.45rem 0!important;color:var(--kyowon-muted)}
+.practice-output-path{display:block;margin-block-start:.45rem;font:inherit;font-size:.8em;overflow-wrap:anywhere;color:var(--kyowon-muted)}
+.practice-attach-steps,.practice-checks{padding-inline-start:1.35em}
+.practice-attach-steps>li+li,.practice-checks>li+li{margin-block-start:.55rem}
+.practice-captures{margin-block:var(--ax-space-3) 0}
+.practice-subheading{font-weight:700;margin-block:var(--ax-space-3) var(--ax-space-1)!important}
+.practice-next{margin-block-start:var(--ax-space-3);padding:var(--ax-space-3);background:var(--kyowon-orange-soft);border-radius:.35rem}
+.practice-next>p:first-child{margin-block-start:0}
+.practice-next>.practice-files>li{background:var(--kyowon-paper)}
+.practice-next>a{display:inline-block;margin-block-start:.5rem;font-weight:700;text-underline-offset:.2em}
+@media print{
+ .lecture-briefing video{display:none}
+ .practice-index{display:none}
+ .linked-practice{margin-block:1.5rem;padding-block-start:1rem}
+ .practice-step{margin-block:1.25rem}
+ .practice-step h5{break-after:avoid}
+ .practice-step>button{display:none!important}
+ .practice-files>li,.practice-next{break-inside:avoid}
+}
+
+/* 화면의 읽기 순서와 실제 앱 조작 순서를 함께 표시합니다. */
+.practice-progress{display:flex;flex-wrap:wrap;align-items:baseline;gap:.4rem var(--ax-space-2);margin-block-end:.6rem}
+.practice-progress>p{margin:0!important}
+.practice-order{font-size:.8em!important;font-weight:700;color:var(--kyowon-link);font-variant-numeric:tabular-nums}
+.practice-app strong{color:var(--kyowon-black)}
+.practice-sequence-nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:var(--ax-space-2) var(--ax-space-3);margin-block:var(--ax-space-4) var(--ax-space-2);min-inline-size:0}
+.practice-sequence-nav>a{max-inline-size:100%;padding-block:.65rem;text-underline-offset:.2em;overflow-wrap:anywhere}
+.practice-sequence-next{font-weight:700;margin-inline-start:auto;text-align:end}
+.practice-sequence-previous{font-size:.85em}
+.practice-sequence-end{font-size:.9em!important;color:var(--kyowon-muted)}
+@media print{.practice-sequence-nav{display:none}}

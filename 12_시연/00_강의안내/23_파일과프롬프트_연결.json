@@ -1,0 +1,3867 @@
+{
+  "schemaVersion": 1,
+  "courseId": "과정01",
+  "platform": "Windows",
+  "date": "2026-12-09",
+  "rules": {
+    "paths": "HRDLecture-Kyowon 폴더 기준의 실제 경로·파일명",
+    "cloneFile": "Git clone으로 내려오는 제공 자료",
+    "learnerOutput": "실습하면서 새로 만들고 검토한 내 결과. 처음 클론할 때는 없음",
+    "fallbackPath": "내 결과가 아직 없을 때만 사용하는 제공 예시",
+    "externalState": "앱 설치·로그인·서비스·모델/패키지 등 저장소 밖의 준비 상태"
+  },
+  "stages": {
+    "start": {
+      "title": "HRD 업무 수행과정에서 생성형 인공지능 활용하기",
+      "practices": []
+    },
+    "research": {
+      "title": "교육 동향조사",
+      "practices": [
+        {
+          "id": "research",
+          "title": "Enterprise 교육동향 조사 요청문",
+          "kind": "prompt",
+          "targetApp": "Windows ChatGPT 앱 또는 웹",
+          "inputs": [
+            {
+              "path": "12_시연/01_교육동향조사/02_준비자료/01_ILO_생성형AI와일자리_원문발췌.txt",
+              "label": "01_ILO_생성형AI와일자리_원문발췌.txt",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "01_ILO_생성형AI와일자리_원문발췌.txt"
+            },
+            {
+              "path": "12_시연/01_교육동향조사/02_준비자료/02_OECD_AI역량과훈련_원문발췌.txt",
+              "label": "02_OECD_AI역량과훈련_원문발췌.txt",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "02_OECD_AI역량과훈련_원문발췌.txt"
+            },
+            {
+              "path": "12_시연/01_교육동향조사/02_준비자료/03_고용노동부_AI기초역량_보도자료.txt",
+              "label": "03_고용노동부_AI기초역량_보도자료.txt",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "03_고용노동부_AI기초역량_보도자료.txt"
+            },
+            {
+              "path": "12_시연/01_교육동향조사/02_준비자료/05_출처카드.md",
+              "label": "05_출처카드.md",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "05_출처카드.md"
+            },
+            {
+              "path": "12_시연/01_교육동향조사/02_준비자료/06_조사질문.md",
+              "label": "06_조사질문.md",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "06_조사질문.md"
+            }
+          ],
+          "attachSteps": [
+            "Windows 파일 탐색기에서 HRDLecture-Kyowon 폴더를 엽니다. 아래 경로와 실제 파일명을 확인합니다.",
+            "ChatGPT 새 대화에서 첨부 메뉴를 열고 필수 파일을 선택합니다. 앞 단계 내 결과가 있으면 그 파일을, 없으면 표시된 제공 예시를 선택합니다.",
+            "첨부된 파일명을 확인한 뒤 요청문을 복사합니다. AI가 읽은 파일과 누락 자료를 먼저 확인하고 결과를 저장합니다."
+          ],
+          "promptKey": "research",
+          "promptSource": "12_시연/01_교육동향조사/03_AI요청문.md",
+          "promptBlockIndex": 1,
+          "checks": [
+            "KY01·KY02의 발언자·발표일과 공식 원문을 대조합니다.",
+            "실제로 읽은 발췌 범위와 확인하지 못한 범위를 구분합니다."
+          ],
+          "outputs": [
+            {
+              "path": "08_실습산출물/05_AX시연/01_교육동향조사_내결과.md",
+              "label": "검토한 교육동향 보고서",
+              "kind": "learner_output",
+              "fallbackPath": "12_시연/01_교육동향조사/04_완성자료/01_교육동향_조사보고서.md"
+            }
+          ],
+          "next": {
+            "stageId": "needs",
+            "description": "검토한 보고서를 01_교육동향조사_내결과.md로 저장하세요. 다음 요구분석 요청에 이 파일을 붙입니다.",
+            "files": [
+              {
+                "path": "08_실습산출물/05_AX시연/01_교육동향조사_내결과.md",
+                "label": "검토한 교육동향 보고서",
+                "kind": "learner_output",
+                "fallbackPath": "12_시연/01_교육동향조사/04_완성자료/01_교육동향_조사보고서.md"
+              }
+            ]
+          },
+          "screenshotIds": [
+            "10_챗GPT_자료첨부메뉴.png",
+            "11_윈도우_교육동향자료선택.png",
+            "12_챗GPT_교육동향_파일첨부와요청문.png"
+          ],
+          "promptSha256": "adb8fd01d8a69dbcdfe9c77150c6edac91b68505e587eaf60a79517d47cd06d1",
+          "screenshotSteps": {
+            "10_챗GPT_자료첨부메뉴.png": 2,
+            "11_윈도우_교육동향자료선택.png": 2,
+            "12_챗GPT_교육동향_파일첨부와요청문.png": 3
+          }
+        },
+        {
+          "id": "hrbp",
+          "title": "경영 메시지에서 현업 질문 도출",
+          "kind": "prompt",
+          "targetApp": "Windows ChatGPT 앱 또는 웹",
+          "inputs": [
+            {
+              "path": "12_시연/01_교육동향조사/02_준비자료/05_출처카드.md",
+              "label": "05_출처카드.md",
+              "role": "KY01·KY02의 발언·발표일·원문 URL",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "05_출처카드.md"
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/01_교육동향조사_내결과.md",
+              "label": "현업 질문을 반영한 내 동향 보고서",
+              "kind": "learner_output",
+              "required": true,
+              "role": "보조 질문 메모의 판단을 보고서 전체 본문에도 반영합니다.",
+              "fallbackPath": "12_시연/01_교육동향조사/04_완성자료/01_교육동향_조사보고서.md"
+            }
+          ],
+          "attachSteps": [
+            "Windows 파일 탐색기에서 HRDLecture-Kyowon 폴더를 엽니다. 아래 경로와 실제 파일명을 확인합니다.",
+            "ChatGPT 새 대화에서 첨부 메뉴를 열고 필수 파일을 선택합니다. 앞 단계 내 결과가 있으면 그 파일을, 없으면 표시된 제공 예시를 선택합니다.",
+            "첨부된 파일명을 확인한 뒤 요청문을 복사합니다. AI가 읽은 파일과 누락 자료를 먼저 확인하고 결과를 저장합니다."
+          ],
+          "promptKey": "hrbp",
+          "promptSource": "12_시연/01_교육동향조사/03_AI요청문.md",
+          "promptBlockIndex": 2,
+          "checks": [
+            "KY01·KY02의 발언자·발표일과 공식 원문을 대조합니다.",
+            "실제로 읽은 발췌 범위와 확인하지 못한 범위를 구분합니다."
+          ],
+          "outputs": [
+            {
+              "path": "08_실습산출물/05_AX시연/01_현업질문_내검토.md",
+              "label": "업무지표와 확인 담당자를 붙인 질문",
+              "kind": "learner_output"
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/01_교육동향조사_내결과.md",
+              "label": "현업 질문을 반영한 내 동향 보고서",
+              "kind": "learner_output",
+              "required": true,
+              "role": "보조 질문 메모의 판단을 보고서 전체 본문에도 반영합니다.",
+              "fallbackPath": "12_시연/01_교육동향조사/04_완성자료/01_교육동향_조사보고서.md"
+            }
+          ],
+          "next": {
+            "stageId": "needs",
+            "description": "현업 질문을 검토한 동향 보고서 전체에 반영해 저장하고 요구분석에 첨부합니다. 질문 메모도 함께 보관합니다.",
+            "files": [
+              {
+                "path": "08_실습산출물/05_AX시연/01_현업질문_내검토.md",
+                "label": "업무지표와 확인 담당자를 붙인 질문",
+                "kind": "learner_output"
+              },
+              {
+                "path": "08_실습산출물/05_AX시연/01_교육동향조사_내결과.md",
+                "label": "현업 질문을 반영한 내 동향 보고서",
+                "kind": "learner_output",
+                "required": true,
+                "role": "보조 질문 메모의 판단을 보고서 전체 본문에도 반영합니다.",
+                "fallbackPath": "12_시연/01_교육동향조사/04_완성자료/01_교육동향_조사보고서.md"
+              }
+            ]
+          },
+          "screenshotIds": [
+            "01_Windows_교원그룹_보도자료.png"
+          ],
+          "promptSha256": "bba0bfca20bcc5cd1986f9fee19c1238339706dd2ab7eadf99db2ee981bd2427",
+          "screenshotSteps": {
+            "01_Windows_교원그룹_보도자료.png": 1
+          }
+        },
+        {
+          "id": "start-cli",
+          "title": "Codex 시작",
+          "kind": "command",
+          "targetApp": "Windows PowerShell",
+          "inputs": [
+            {
+              "path": ".agents/skills/literature-review/SKILL.md",
+              "label": "SKILL.md",
+              "role": "clone에 포함된 프로젝트 스킬",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "SKILL.md",
+              "projectSkill": true,
+              "href": "https://github.com/01chungee10/HRDLecture-Kyowon/blob/main/.agents/skills/literature-review/SKILL.md"
+            }
+          ],
+          "attachSteps": [
+            "Windows VS Code에서 HRDLecture-Kyowon 폴더를 열고 저장소 루트를 작업 폴더로 설정합니다.",
+            "입력 위치를 확인합니다. PowerShell 명령과 Codex 입력창 명령을 구분합니다.",
+            "새 출력 폴더와 실제 종료 상태를 확인하고 결과 파일을 다음 검토에 사용합니다."
+          ],
+          "promptKey": "start-cli",
+          "promptSource": "12_시연/01_교육동향조사/05_직접실행하기.md",
+          "checks": [
+            "실행한 명령·입력 파일·종료 상태를 확인합니다."
+          ],
+          "outputs": [],
+          "next": {
+            "stageId": "research",
+            "description": "HRDLecture-Kyowon 폴더의 PowerShell에서 실행해 Codex 입력창을 엽니다.",
+            "files": []
+          },
+          "screenshotIds": []
+        },
+        {
+          "id": "list-skills",
+          "title": "프로젝트 스킬 목록",
+          "kind": "command",
+          "targetApp": "Codex 입력창",
+          "inputs": [
+            {
+              "path": ".agents/skills/literature-review/SKILL.md",
+              "label": "SKILL.md",
+              "role": "clone에 포함된 프로젝트 스킬",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "SKILL.md",
+              "projectSkill": true,
+              "href": "https://github.com/01chungee10/HRDLecture-Kyowon/blob/main/.agents/skills/literature-review/SKILL.md"
+            }
+          ],
+          "attachSteps": [
+            "Windows VS Code에서 HRDLecture-Kyowon 폴더를 열고 저장소 루트를 작업 폴더로 설정합니다.",
+            "입력 위치를 확인합니다. PowerShell 명령과 Codex 입력창 명령을 구분합니다.",
+            "새 출력 폴더와 실제 종료 상태를 확인하고 결과 파일을 다음 검토에 사용합니다."
+          ],
+          "promptKey": "list-skills",
+          "promptSource": "12_시연/01_교육동향조사/05_직접실행하기.md",
+          "checks": [
+            "실행한 명령·입력 파일·종료 상태를 확인합니다."
+          ],
+          "outputs": [],
+          "next": {
+            "stageId": "research",
+            "description": "literature-review의 프로젝트 경로를 확인합니다.",
+            "files": []
+          },
+          "screenshotIds": []
+        },
+        {
+          "id": "invoke-skill",
+          "title": "공개 리서치 스킬 호출어",
+          "kind": "command",
+          "targetApp": "Codex 입력창",
+          "inputs": [
+            {
+              "path": ".agents/skills/literature-review/SKILL.md",
+              "label": "SKILL.md",
+              "role": "clone에 포함된 프로젝트 스킬",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "SKILL.md",
+              "projectSkill": true,
+              "href": "https://github.com/01chungee10/HRDLecture-Kyowon/blob/main/.agents/skills/literature-review/SKILL.md"
+            }
+          ],
+          "attachSteps": [
+            "Windows VS Code에서 HRDLecture-Kyowon 폴더를 열고 저장소 루트를 작업 폴더로 설정합니다.",
+            "입력 위치를 확인합니다. PowerShell 명령과 Codex 입력창 명령을 구분합니다.",
+            "새 출력 폴더와 실제 종료 상태를 확인하고 결과 파일을 다음 검토에 사용합니다."
+          ],
+          "promptKey": "invoke-skill",
+          "promptSource": "12_시연/01_교육동향조사/05_직접실행하기.md",
+          "checks": [
+            "실행한 명령·입력 파일·종료 상태를 확인합니다."
+          ],
+          "outputs": [],
+          "next": {
+            "stageId": "research",
+            "description": "호출어 다음 줄에 조사할 주제와 자료를 입력합니다.",
+            "files": []
+          },
+          "screenshotIds": []
+        },
+        {
+          "id": "codex",
+          "title": "공개 스킬 명시 호출 요청문",
+          "kind": "prompt",
+          "targetApp": "Windows VS Code · PowerShell · Codex",
+          "inputs": [
+            {
+              "path": "12_시연/01_교육동향조사/02_준비자료/01_ILO_생성형AI와일자리_원문발췌.txt",
+              "label": "01_ILO_생성형AI와일자리_원문발췌.txt",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "01_ILO_생성형AI와일자리_원문발췌.txt"
+            },
+            {
+              "path": "12_시연/01_교육동향조사/02_준비자료/02_OECD_AI역량과훈련_원문발췌.txt",
+              "label": "02_OECD_AI역량과훈련_원문발췌.txt",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "02_OECD_AI역량과훈련_원문발췌.txt"
+            },
+            {
+              "path": "12_시연/01_교육동향조사/02_준비자료/03_고용노동부_AI기초역량_보도자료.txt",
+              "label": "03_고용노동부_AI기초역량_보도자료.txt",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "03_고용노동부_AI기초역량_보도자료.txt"
+            },
+            {
+              "path": "12_시연/01_교육동향조사/02_준비자료/05_출처카드.md",
+              "label": "05_출처카드.md",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "05_출처카드.md"
+            },
+            {
+              "path": "12_시연/01_교육동향조사/02_준비자료/06_조사질문.md",
+              "label": "06_조사질문.md",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "06_조사질문.md"
+            },
+            {
+              "path": ".agents/skills/literature-review/SKILL.md",
+              "label": "SKILL.md",
+              "role": "프로젝트 리서치 스킬 지침",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "SKILL.md",
+              "projectSkill": true,
+              "href": "https://github.com/01chungee10/HRDLecture-Kyowon/blob/main/.agents/skills/literature-review/SKILL.md"
+            },
+            {
+              "path": ".agents/skills/literature-review/references/core_workflow.md",
+              "label": "core_workflow.md",
+              "role": "리서치 스킬 절차",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "core_workflow.md",
+              "projectSkill": true,
+              "href": "https://github.com/01chungee10/HRDLecture-Kyowon/blob/main/.agents/skills/literature-review/references/core_workflow.md"
+            }
+          ],
+          "attachSteps": [
+            "VS Code에서 HRDLecture-Kyowon 폴더를 열고 저장소 루트의 PowerShell 터미널을 엽니다.",
+            "프로젝트 스킬 준비 안내를 확인하고 Codex를 실행합니다. 로그인 상태를 확인한 뒤 Codex 입력창에 요청문을 붙입니다.",
+            "파일을 별도로 첨부하는 대신 아래 저장소 경로를 읽게 합니다. 스킬을 발견하지 못하면 준비 안내와 SKILL.md 위치를 확인합니다."
+          ],
+          "promptKey": "codex",
+          "promptSource": "12_시연/01_교육동향조사/03_AI요청문.md",
+          "promptBlockIndex": 0,
+          "checks": [
+            "KY01·KY02의 발언자·발표일과 공식 원문을 대조합니다.",
+            "실제로 읽은 발췌 범위와 확인하지 못한 범위를 구분합니다."
+          ],
+          "outputs": [
+            {
+              "path": "08_실습산출물/05_AX시연/01_교육동향조사_내결과.md",
+              "label": "스킬로 조사하고 출처를 대조한 보고서",
+              "kind": "learner_output",
+              "fallbackPath": "12_시연/01_교육동향조사/04_완성자료/01_교육동향_조사보고서.md"
+            }
+          ],
+          "next": {
+            "stageId": "needs",
+            "description": "$literature-review를 실행한 뒤 읽은 출처와 만들어진 파일을 기록하세요.",
+            "files": [
+              {
+                "path": "08_실습산출물/05_AX시연/01_교육동향조사_내결과.md",
+                "label": "스킬로 조사하고 출처를 대조한 보고서",
+                "kind": "learner_output",
+                "fallbackPath": "12_시연/01_교육동향조사/04_완성자료/01_교육동향_조사보고서.md"
+              }
+            ]
+          },
+          "screenshotIds": [],
+          "environment": [
+            {
+              "label": "Codex 설치·계정 로그인",
+              "role": "Git clone에는 앱 설치·로그인 상태가 포함되지 않음",
+              "required": true,
+              "kind": "external_state"
+            },
+            {
+              "label": "공식 출처 접근 네트워크",
+              "role": "원문 접근이 안 되면 제공 발췌 범위를 기록",
+              "required": true,
+              "kind": "external_state"
+            }
+          ],
+          "preparationSource": "12_시연/01_교육동향조사/05_직접실행하기.md",
+          "projectSkill": {
+            "path": ".agents/skills/literature-review/SKILL.md",
+            "root": ".agents/skills/literature-review",
+            "required": true
+          },
+          "promptSha256": "ccddfa3422474a3aa2331757d3847322e8df7b54a0e636ea7f3e9c6e4820a933",
+          "fileMode": "workspace"
+        }
+      ]
+    },
+    "needs": {
+      "title": "교육 요구분석",
+      "practices": [
+        {
+          "id": "synthesis",
+          "title": "교육요구분석 요청문",
+          "kind": "prompt",
+          "targetApp": "Windows ChatGPT 앱 또는 웹",
+          "inputs": [
+            {
+              "path": "12_시연/02_교육요구분석/02_준비자료/01_팀장과팀_사전명부.csv",
+              "label": "01_팀장과팀_사전명부.csv",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "01_팀장과팀_사전명부.csv"
+            },
+            {
+              "path": "12_시연/02_교육요구분석/02_준비자료/02_부서별_교육요청.csv",
+              "label": "02_부서별_교육요청.csv",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "02_부서별_교육요청.csv"
+            },
+            {
+              "path": "12_시연/02_교육요구분석/02_준비자료/03_교육요구조사.csv",
+              "label": "03_교육요구조사.csv",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "03_교육요구조사.csv"
+            },
+            {
+              "path": "12_시연/02_교육요구분석/02_준비자료/04_팀장_인터뷰.csv",
+              "label": "04_팀장_인터뷰.csv",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "04_팀장_인터뷰.csv"
+            },
+            {
+              "path": "12_시연/02_교육요구분석/02_준비자료/05_팀업무_사전기록.csv",
+              "label": "05_팀업무_사전기록.csv",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "05_팀업무_사전기록.csv"
+            },
+            {
+              "path": "12_시연/02_교육요구분석/02_준비자료/06_업무지표_정의.csv",
+              "label": "06_업무지표_정의.csv",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "06_업무지표_정의.csv"
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/01_교육동향조사_내결과.md",
+              "label": "01_교육동향조사_내결과.md",
+              "role": "앞 단계에서 검토한 교육동향 보고서",
+              "required": true,
+              "kind": "learner_output",
+              "fallbackPath": "12_시연/02_교육요구분석/02_준비자료/07_교육동향_조사보고서.md",
+              "filename": "01_교육동향조사_내결과.md"
+            },
+            {
+              "path": "12_시연/02_교육요구분석/02_준비자료/08_분석조건.md",
+              "label": "08_분석조건.md",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "08_분석조건.md"
+            }
+          ],
+          "attachSteps": [
+            "Windows 파일 탐색기에서 HRDLecture-Kyowon 폴더를 엽니다. 아래 경로와 실제 파일명을 확인합니다.",
+            "ChatGPT 새 대화에서 첨부 메뉴를 열고 필수 파일을 선택합니다. 앞 단계 내 결과가 있으면 그 파일을, 없으면 표시된 제공 예시를 선택합니다.",
+            "첨부된 파일명을 확인한 뒤 요청문을 복사합니다. AI가 읽은 파일과 누락 자료를 먼저 확인하고 결과를 저장합니다."
+          ],
+          "promptKey": "synthesis",
+          "promptSource": "12_시연/02_교육요구분석/03_AI요청문.md",
+          "promptBlockIndex": 0,
+          "checks": [
+            "응답자 수·문서 수·팀 수를 섞지 않습니다.",
+            "대표팀의 24+12+8=44시간과 20건·최종 오류 4건을 원자료와 대조합니다."
+          ],
+          "outputs": [
+            {
+              "path": "08_실습산출물/05_AX시연/02_교육요구분석_내결과.md",
+              "label": "요구분석 보고서와 개입선정표",
+              "kind": "learner_output",
+              "fallbackPath": "12_시연/02_교육요구분석/04_완성자료/01_교육요구분석_보고서.md"
+            }
+          ],
+          "next": {
+            "stageId": "design",
+            "description": "인원과 시간을 원자료에서 확인하고, 개입선정 표를 포함한 보고서를 02_교육요구분석_내결과.md로 저장하세요.",
+            "files": [
+              {
+                "path": "08_실습산출물/05_AX시연/02_교육요구분석_내결과.md",
+                "label": "요구분석 보고서와 개입선정표",
+                "kind": "learner_output",
+                "fallbackPath": "12_시연/02_교육요구분석/04_완성자료/01_교육요구분석_보고서.md"
+              }
+            ]
+          },
+          "screenshotIds": [],
+          "promptSha256": "8d834a905f29c162195e0dd29112402fc64d66e212031852dc8c4d6a35f3c8df"
+        },
+        {
+          "id": "intervention",
+          "title": "교육요구·개입선정 요청문",
+          "kind": "prompt",
+          "targetApp": "Windows ChatGPT 앱 또는 웹",
+          "inputs": [
+            {
+              "path": "12_시연/02_교육요구분석/02_준비자료/01_팀장과팀_사전명부.csv",
+              "label": "01_팀장과팀_사전명부.csv",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "01_팀장과팀_사전명부.csv"
+            },
+            {
+              "path": "12_시연/02_교육요구분석/02_준비자료/02_부서별_교육요청.csv",
+              "label": "02_부서별_교육요청.csv",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "02_부서별_교육요청.csv"
+            },
+            {
+              "path": "12_시연/02_교육요구분석/02_준비자료/03_교육요구조사.csv",
+              "label": "03_교육요구조사.csv",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "03_교육요구조사.csv"
+            },
+            {
+              "path": "12_시연/02_교육요구분석/02_준비자료/04_팀장_인터뷰.csv",
+              "label": "04_팀장_인터뷰.csv",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "04_팀장_인터뷰.csv"
+            },
+            {
+              "path": "12_시연/02_교육요구분석/02_준비자료/05_팀업무_사전기록.csv",
+              "label": "05_팀업무_사전기록.csv",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "05_팀업무_사전기록.csv"
+            },
+            {
+              "path": "12_시연/02_교육요구분석/02_준비자료/06_업무지표_정의.csv",
+              "label": "06_업무지표_정의.csv",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "06_업무지표_정의.csv"
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/01_교육동향조사_내결과.md",
+              "label": "01_교육동향조사_내결과.md",
+              "role": "앞 단계에서 검토한 교육동향 보고서",
+              "required": true,
+              "kind": "learner_output",
+              "fallbackPath": "12_시연/02_교육요구분석/02_준비자료/07_교육동향_조사보고서.md",
+              "filename": "01_교육동향조사_내결과.md"
+            },
+            {
+              "path": "12_시연/02_교육요구분석/02_준비자료/08_분석조건.md",
+              "label": "08_분석조건.md",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "08_분석조건.md"
+            }
+          ],
+          "attachSteps": [
+            "Windows 파일 탐색기에서 HRDLecture-Kyowon 폴더를 엽니다. 아래 경로와 실제 파일명을 확인합니다.",
+            "ChatGPT 새 대화에서 첨부 메뉴를 열고 필수 파일을 선택합니다. 앞 단계 내 결과가 있으면 그 파일을, 없으면 표시된 제공 예시를 선택합니다.",
+            "첨부된 파일명을 확인한 뒤 요청문을 복사합니다. AI가 읽은 파일과 누락 자료를 먼저 확인하고 결과를 저장합니다."
+          ],
+          "promptKey": "intervention",
+          "promptSource": "12_시연/02_교육요구분석/03_AI요청문.md",
+          "promptBlockIndex": 0,
+          "checks": [
+            "응답자 수·문서 수·팀 수를 섞지 않습니다.",
+            "대표팀의 24+12+8=44시간과 20건·최종 오류 4건을 원자료와 대조합니다."
+          ],
+          "outputs": [
+            {
+              "path": "08_실습산출물/05_AX시연/02_교육요구분석_내결과.md",
+              "label": "같은 요구분석 보고서의 교육·현업 조치 표",
+              "kind": "learner_output",
+              "fallbackPath": "12_시연/02_교육요구분석/04_완성자료/01_교육요구분석_보고서.md"
+            }
+          ],
+          "next": {
+            "stageId": "design",
+            "description": "공통 양식과 자료 권한을 누가 준비할지, 언제 시험하고 누가 검토할지 적어 과정설계에 넘기세요.",
+            "files": [
+              {
+                "path": "08_실습산출물/05_AX시연/02_교육요구분석_내결과.md",
+                "label": "같은 요구분석 보고서의 교육·현업 조치 표",
+                "kind": "learner_output",
+                "fallbackPath": "12_시연/02_교육요구분석/04_완성자료/01_교육요구분석_보고서.md"
+              }
+            ]
+          },
+          "screenshotIds": [],
+          "promptSha256": "8d834a905f29c162195e0dd29112402fc64d66e212031852dc8c4d6a35f3c8df",
+          "aliasOf": "synthesis"
+        },
+        {
+          "id": "needs-followup",
+          "title": "선호·격차 후속 질문",
+          "kind": "prompt",
+          "targetApp": "Windows ChatGPT 앱 또는 웹",
+          "inputs": [
+            {
+              "path": "08_실습산출물/05_AX시연/02_교육요구분석_내결과.md",
+              "label": "02_교육요구분석_내결과.md",
+              "role": "같은 대화에서 작성한 보고서",
+              "required": true,
+              "kind": "learner_output",
+              "fallbackPath": "12_시연/02_교육요구분석/04_완성자료/01_교육요구분석_보고서.md",
+              "filename": "02_교육요구분석_내결과.md"
+            },
+            {
+              "path": "12_시연/02_교육요구분석/02_준비자료/03_교육요구조사.csv",
+              "label": "03_교육요구조사.csv",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "03_교육요구조사.csv"
+            },
+            {
+              "path": "12_시연/02_교육요구분석/02_준비자료/05_팀업무_사전기록.csv",
+              "label": "05_팀업무_사전기록.csv",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "05_팀업무_사전기록.csv"
+            }
+          ],
+          "attachSteps": [
+            "Windows 파일 탐색기에서 HRDLecture-Kyowon 폴더를 엽니다. 아래 경로와 실제 파일명을 확인합니다.",
+            "ChatGPT 새 대화에서 첨부 메뉴를 열고 필수 파일을 선택합니다. 앞 단계 내 결과가 있으면 그 파일을, 없으면 표시된 제공 예시를 선택합니다.",
+            "첨부된 파일명을 확인한 뒤 요청문을 복사합니다. AI가 읽은 파일과 누락 자료를 먼저 확인하고 결과를 저장합니다."
+          ],
+          "promptKey": "needs-followup",
+          "promptSource": "12_시연/02_교육요구분석/03_AI요청문.md",
+          "promptBlockIndex": 2,
+          "checks": [
+            "응답자 수·문서 수·팀 수를 섞지 않습니다.",
+            "대표팀의 24+12+8=44시간과 20건·최종 오류 4건을 원자료와 대조합니다."
+          ],
+          "outputs": [
+            {
+              "path": "08_실습산출물/05_AX시연/02_선호격차_내검토.md",
+              "label": "선호·역량 격차·업무시간을 구분한 후속 판단",
+              "kind": "learner_output"
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/02_교육요구분석_내결과.md",
+              "label": "후속 판단을 반영한 내 요구분석 보고서",
+              "kind": "learner_output",
+              "required": true,
+              "role": "선호·격차 검토 메모의 판단을 보고서 전체 본문에도 반영합니다.",
+              "fallbackPath": "12_시연/02_교육요구분석/04_완성자료/01_교육요구분석_보고서.md"
+            }
+          ],
+          "next": {
+            "stageId": "design",
+            "description": "검토한 우선순위를 요구분석 보고서 전체에 반영해 저장합니다. 이 보고서와 보조 메모를 과정설계로 넘깁니다.",
+            "files": [
+              {
+                "path": "08_실습산출물/05_AX시연/02_선호격차_내검토.md",
+                "label": "선호·역량 격차·업무시간을 구분한 후속 판단",
+                "kind": "learner_output"
+              },
+              {
+                "path": "08_실습산출물/05_AX시연/02_교육요구분석_내결과.md",
+                "label": "후속 판단을 반영한 내 요구분석 보고서",
+                "kind": "learner_output",
+                "required": true,
+                "role": "선호·격차 검토 메모의 판단을 보고서 전체 본문에도 반영합니다.",
+                "fallbackPath": "12_시연/02_교육요구분석/04_완성자료/01_교육요구분석_보고서.md"
+              }
+            ]
+          },
+          "screenshotIds": [],
+          "promptSha256": "80c8697d1e72d6f3762c8e1cf8b1bed2b606c4bb6f33da6e98a5f3c9be12c226"
+        },
+        {
+          "id": "needs-check",
+          "title": "요구분석 보고서와 원자료 대조",
+          "kind": "prompt",
+          "category": "원문 검토·수정",
+          "targetApp": "Windows ChatGPT 앱 또는 웹",
+          "inputs": [
+            {
+              "path": "08_실습산출물/05_AX시연/02_교육요구분석_내결과.md",
+              "label": "02_교육요구분석_내결과.md",
+              "role": "방금 작성한 요구분석 보고서",
+              "required": true,
+              "kind": "learner_output",
+              "fallbackPath": "12_시연/02_교육요구분석/04_완성자료/01_교육요구분석_보고서.md",
+              "filename": "02_교육요구분석_내결과.md"
+            },
+            {
+              "path": "12_시연/02_교육요구분석/02_준비자료/01_팀장과팀_사전명부.csv",
+              "label": "01_팀장과팀_사전명부.csv",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "01_팀장과팀_사전명부.csv"
+            },
+            {
+              "path": "12_시연/02_교육요구분석/02_준비자료/02_부서별_교육요청.csv",
+              "label": "02_부서별_교육요청.csv",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "02_부서별_교육요청.csv"
+            },
+            {
+              "path": "12_시연/02_교육요구분석/02_준비자료/03_교육요구조사.csv",
+              "label": "03_교육요구조사.csv",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "03_교육요구조사.csv"
+            },
+            {
+              "path": "12_시연/02_교육요구분석/02_준비자료/04_팀장_인터뷰.csv",
+              "label": "04_팀장_인터뷰.csv",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "04_팀장_인터뷰.csv"
+            },
+            {
+              "path": "12_시연/02_교육요구분석/02_준비자료/05_팀업무_사전기록.csv",
+              "label": "05_팀업무_사전기록.csv",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "05_팀업무_사전기록.csv"
+            },
+            {
+              "path": "12_시연/02_교육요구분석/02_준비자료/06_업무지표_정의.csv",
+              "label": "06_업무지표_정의.csv",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "06_업무지표_정의.csv"
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/01_교육동향조사_내결과.md",
+              "label": "01_교육동향조사_내결과.md",
+              "role": "앞 단계에서 검토한 교육동향 보고서",
+              "required": true,
+              "kind": "learner_output",
+              "fallbackPath": "12_시연/02_교육요구분석/02_준비자료/07_교육동향_조사보고서.md",
+              "filename": "01_교육동향조사_내결과.md"
+            },
+            {
+              "path": "12_시연/02_교육요구분석/02_준비자료/08_분석조건.md",
+              "label": "08_분석조건.md",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "08_분석조건.md"
+            }
+          ],
+          "attachSteps": [
+            "Windows 파일 탐색기에서 HRDLecture-Kyowon 폴더를 엽니다. 아래 경로와 실제 파일명을 확인합니다.",
+            "ChatGPT 새 대화에서 첨부 메뉴를 열고 필수 파일을 선택합니다. 앞 단계 내 결과가 있으면 그 파일을, 없으면 표시된 제공 예시를 선택합니다.",
+            "첨부된 파일명을 확인한 뒤 요청문을 복사합니다. AI가 읽은 파일과 누락 자료를 먼저 확인하고 결과를 저장합니다."
+          ],
+          "promptSource": "12_시연/02_교육요구분석/03_AI요청문.md",
+          "promptBlockIndex": 1,
+          "promptText": "이번 요청에서 읽을 파일을 먼저 확인해 주세요. 아래 경로는 클론한 HRDLecture-Kyowon 폴더 기준입니다. 대화에서는 해당 파일을 첨부하고, Codex에서는 같은 경로를 직접 읽어 주세요.\n- 08_실습산출물/05_AX시연/02_교육요구분석_내결과.md (앞 단계에서 직접 만든 파일; 아직 없으면 제공 예시 12_시연/02_교육요구분석/04_완성자료/01_교육요구분석_보고서.md로 대체)\n- 12_시연/02_교육요구분석/02_준비자료/01_팀장과팀_사전명부.csv\n- 12_시연/02_교육요구분석/02_준비자료/02_부서별_교육요청.csv\n- 12_시연/02_교육요구분석/02_준비자료/03_교육요구조사.csv\n- 12_시연/02_교육요구분석/02_준비자료/04_팀장_인터뷰.csv\n- 12_시연/02_교육요구분석/02_준비자료/05_팀업무_사전기록.csv\n- 12_시연/02_교육요구분석/02_준비자료/06_업무지표_정의.csv\n- 08_실습산출물/05_AX시연/01_교육동향조사_내결과.md (앞 단계에서 직접 만든 파일; 아직 없으면 제공 예시 12_시연/02_교육요구분석/02_준비자료/07_교육동향_조사보고서.md로 대체)\n- 12_시연/02_교육요구분석/02_준비자료/08_분석조건.md\n먼저 실제로 열어 읽은 파일명과 읽은 범위를 적어 주세요. 필요한 파일을 읽지 못하면 그 파일을 요청하고, 직접 만든 결과와 제공 예시를 섞어 중복 집계하지 마세요.\n\n방금 만든 보고서를 첨부 원본과 대조해 주세요. 7월 27일 교육 전 기록만 골랐는지 먼저 확인하세요. 설문 평균의 분모, 팀별 보고 건수와 최종 오류, 총시간에 포함된 재작업, 여러 단계에서 발견된 문서가 바르게 집계됐나요? 원본과 다른 값은 행 위치와 수정 이유를 보여 주세요.\n\nC1을 고른 인원과 C2의 자기보고 격차가 각각 어떤 결론을 뒷받침하는지 다시 읽어 주세요. 회장 발언·그룹 계획의 적용 범위, 요청·인터뷰 ID, 미응답의 범위, 현업에 남길 질문도 점검하세요. 고친 보고서의 전체 본문을 같은 개인 결과 파일명으로 주세요.",
+          "checks": [
+            "응답자 수·문서 수·팀 수를 섞지 않습니다.",
+            "대표팀의 24+12+8=44시간과 20건·최종 오류 4건을 원자료와 대조합니다."
+          ],
+          "outputs": [
+            {
+              "path": "08_실습산출물/05_AX시연/02_교육요구분석_내결과.md",
+              "label": "요구분석 보고서와 개입선정표",
+              "kind": "learner_output",
+              "fallbackPath": "12_시연/02_교육요구분석/04_완성자료/01_교육요구분석_보고서.md"
+            }
+          ],
+          "next": {
+            "stageId": "design",
+            "description": "검토 결과를 앞 단계 결과에 반영하고 다음 단계로 넘깁니다.",
+            "files": [
+              {
+                "path": "08_실습산출물/05_AX시연/02_교육요구분석_내결과.md",
+                "label": "요구분석 보고서와 개입선정표",
+                "kind": "learner_output",
+                "fallbackPath": "12_시연/02_교육요구분석/04_완성자료/01_교육요구분석_보고서.md"
+              }
+            ]
+          },
+          "screenshotIds": [],
+          "promptSha256": "a5ddfe12eb0822923d152315bbb93e6f95d02c4ddb613179f3bc658753189a28"
+        },
+        {
+          "id": "requirements-json",
+          "title": "여섯 원문에서 근거가 남는 요구 JSON 만들기",
+          "kind": "prompt",
+          "targetApp": "Windows ChatGPT 앱 또는 웹",
+          "inputs": [
+            {
+              "path": "12_시연/02_교육요구분석/09_요구이력/02_실습파일/01_운영지원팀_교육요청서.docx",
+              "label": "01_운영지원팀_교육요청서.docx",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "01_운영지원팀_교육요청서.docx"
+            },
+            {
+              "path": "12_시연/02_교육요구분석/09_요구이력/02_실습파일/02_팀장_면담기록.hwpx",
+              "label": "02_팀장_면담기록.hwpx",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "02_팀장_면담기록.hwpx"
+            },
+            {
+              "path": "12_시연/02_교육요구분석/06_요구분석실습/01_설문과업무기록.xlsx",
+              "label": "01_설문과업무기록.xlsx",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "01_설문과업무기록.xlsx"
+            },
+            {
+              "path": "12_시연/02_교육요구분석/06_요구분석실습/02_교육의뢰.pptx",
+              "label": "02_교육의뢰.pptx",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "02_교육의뢰.pptx"
+            },
+            {
+              "path": "12_시연/02_교육요구분석/06_요구분석실습/03_면담발췌.pdf",
+              "label": "03_면담발췌.pdf",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "03_면담발췌.pdf"
+            },
+            {
+              "path": "12_시연/02_교육요구분석/06_요구분석실습/04_접근승인화면.png",
+              "label": "04_접근승인화면.png",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "04_접근승인화면.png"
+            }
+          ],
+          "attachSteps": [
+            "Windows 파일 탐색기에서 HRDLecture-Kyowon 폴더를 엽니다. 아래 경로와 실제 파일명을 확인합니다.",
+            "ChatGPT 새 대화에서 첨부 메뉴를 열고 필수 파일을 선택합니다. 앞 단계 내 결과가 있으면 그 파일을, 없으면 표시된 제공 예시를 선택합니다.",
+            "첨부된 파일명을 확인한 뒤 요청문을 복사합니다. AI가 읽은 파일과 누락 자료를 먼저 확인하고 결과를 저장합니다."
+          ],
+          "promptSource": "12_시연/02_교육요구분석/09_요구이력/03_요구이력_시스템지시문.md",
+          "promptBlockIndex": 0,
+          "promptText": "이번 요청에서 읽을 파일은 아래와 같습니다. 경로는 클론한 HRDLecture-Kyowon 폴더를 기준으로 합니다. 대화에서는 이 파일들을 첨부하고, Codex에서는 이 경로를 직접 읽어 주세요. 먼저 실제로 열어 읽은 파일명과 읽은 범위를 확인하고, 누락되거나 판독되지 않는 파일이 있으면 해당 파일을 요청해 주세요.\n- 12_시연/02_교육요구분석/09_요구이력/02_실습파일/01_운영지원팀_교육요청서.docx\n- 12_시연/02_교육요구분석/09_요구이력/02_실습파일/02_팀장_면담기록.hwpx\n- 12_시연/02_교육요구분석/06_요구분석실습/01_설문과업무기록.xlsx\n- 12_시연/02_교육요구분석/06_요구분석실습/02_교육의뢰.pptx\n- 12_시연/02_교육요구분석/06_요구분석실습/03_면담발췌.pdf\n- 12_시연/02_교육요구분석/06_요구분석실습/04_접근승인화면.png\nHWPX 등 열리지 않는 형식은 원문을 읽었다고 처리하지 말고, 같은 문서의 읽을 수 있는 사본을 요청해 주세요. 원본 근거를 검토한 JSON은 08_실습산출물/05_AX시연/02_요구이력_내검토.json으로 저장할 수 있게 제공해 주세요.\n\n당신은 인재개발 담당자의 자료 검토를 돕습니다. 첨부한 파일을 읽고, 어떤 교육이나 현업 조치가 필요한지 검토 가능한 요구 사항으로 정리하세요.\n\n1. 파일 목록과 읽은 범위를 먼저 확인하세요. Word와 한글 문서는 문단·표, Excel은 시트와 셀, PowerPoint는 장 번호, PDF는 쪽, 이미지는 읽은 영역을 기록합니다. 첨부에 접근하지 못하거나 텍스트를 판독할 수 없으면 어떤 파일의 어느 부분을 다시 확인해야 하는지 적으세요. 원본 파일명만 보이면 본문을 읽었다고 쓰지 마세요.\n2. 요구 사항마다 원문과 해석을 구분하세요. 확인한 값은 단위와 분모를 적고, 합계는 구성값과 집계 기준을 함께 확인하세요. 같은 보고 건수나 오류 건수가 여러 행에서 반복되면 한 보고 주기의 값인지 확인하세요. 재작업이 전체 시간에 들어 있으면 더하지 마세요. 자료마다 기준일이나 대상이 다르면 각각의 근거를 남기고 비교할 수 있는 범위를 적으세요.\n3. 교육에서 연습할 행동과 현업에 요청할 조건을 각각 작성하세요. 교육 담당자가 확인한 사실은 observed, 실행이나 변경의 제안은 proposed, 원본·권한·시점·담당이 확인되지 않은 경우는 unverified를 사용하세요. 우선순위는 원자료가 뒷받침하는 경우에만 high, medium, low로 정하고 판단할 근거가 부족하면 unknown을 사용하세요. 같은 요구를 다시 검토할 때는 기존 id를 유지하고 새 batch_id를 붙이세요.\n4. 각 항목의 evidence에는 원본 파일명, 문단·셀·장·쪽·이미지 영역, 그 위치의 원문 또는 실제 표 값, 확인 방법을 적으세요. direct는 원본 텍스트나 표를 읽은 값, ocr은 실제로 실행한 문자 인식, manual은 화면에서 직접 읽어 확인한 값, derived는 해당 위치의 값으로 계산한 값입니다. 계산식을 statement에 쓰고 quote에는 계산에 쓴 원값을 적으세요. 읽은 근거가 없는 unverified 항목은 evidence를 빈 목록으로 두고 uncertainty에 무엇을 다시 받아야 하는지 구체적으로 적으세요. 나머지 항목에는 근거를 한 건 이상 붙입니다.\n5. 받은 JSON을 이력 파일에 추가하기 전에 담당자가 인용과 원본 위치를 대조합니다. 아래 구조와 값 목록으로 JSON 객체 하나만 출력하세요. 근거가 없는 조치와 담당자는 제안 또는 확인 필요로 표시하세요. 판단이 끝난 항목에서 더 확인할 점이 없으면 uncertainty를 빈 문자열로 둡니다.\n\n{\n  \"schema_version\": 1,\n  \"batch_id\": \"review-001\",\n  \"requirements\": [\n    {\n      \"id\": \"REQ-01\",\n      \"title\": \"검토할 요구의 짧은 제목\",\n      \"statement\": \"확인한 사실이나 제안할 행동\",\n      \"priority\": \"unknown\",\n      \"status\": \"unverified\",\n      \"evidence\": [],\n      \"uncertainty\": \"확인할 파일과 필요한 부분\"\n    }\n  ]\n}\n\nevidence 항목을 넣는 경우 각 원소의 필드는 {\"file\": \"원본 파일명\", \"locator\": \"원본 위치\", \"quote\": \"원문 또는 표 원값\", \"method\": \"direct\"}입니다.",
+          "checks": [
+            "Word 문단·HWPX 문단·Excel 시트/셀·PPT 장·PDF 쪽·이미지 영역을 구분합니다.",
+            "같은 주기의 20건·오류 4건을 반복 행에서 중복 합산하지 않습니다. 44시간에 재작업 6시간이 포함됩니다.",
+            "판독하지 못한 HWPX 등은 읽었다고 처리하지 않고 읽을 수 있는 사본을 요청합니다."
+          ],
+          "outputs": [
+            {
+              "path": "08_실습산출물/05_AX시연/02_요구이력_내검토.json",
+              "label": "원문·위치·검토 상태가 연결된 내 요구 JSON",
+              "kind": "learner_output",
+              "fallbackPath": "12_시연/02_교육요구분석/09_요구이력/05_요구이력_예시.json"
+            }
+          ],
+          "next": {
+            "stageId": "design",
+            "description": "원본과 대조한 JSON 한 개를 교육설계 요청에 첨부합니다. 누적 기록은 별도 보관합니다.",
+            "files": [
+              {
+                "path": "08_실습산출물/05_AX시연/02_요구이력_내검토.json",
+                "label": "원문·위치·검토 상태가 연결된 내 요구 JSON",
+                "kind": "learner_output",
+                "fallbackPath": "12_시연/02_교육요구분석/09_요구이력/05_요구이력_예시.json"
+              }
+            ]
+          },
+          "screenshotIds": [
+            "02_Windows_엑셀_업무기록선택.png",
+            "13_챗GPT_요구분석_자료와요청문.png",
+            "16_엑셀_설문과업무기록_근거확인.png"
+          ],
+          "promptSha256": "cd6a107e6e32a4e859177f5ea36a95b1eaf52082beed3fda83084a221504c5ca",
+          "screenshotSteps": {
+            "02_Windows_엑셀_업무기록선택.png": 1,
+            "13_챗GPT_요구분석_자료와요청문.png": 3,
+            "16_엑셀_설문과업무기록_근거확인.png": 1
+          }
+        }
+      ]
+    },
+    "design": {
+      "title": "교육 과정설계",
+      "practices": [
+        {
+          "id": "design",
+          "title": "교육과정 설계 요청문",
+          "kind": "prompt",
+          "targetApp": "Windows ChatGPT 앱 또는 웹",
+          "inputs": [
+            {
+              "path": "08_실습산출물/05_AX시연/02_교육요구분석_내결과.md",
+              "label": "02_교육요구분석_내결과.md",
+              "role": "요구분석 보고서와 교육·현업 조치 구분",
+              "required": true,
+              "kind": "learner_output",
+              "fallbackPath": "12_시연/03_교육과정설계/02_준비자료/01_교육요구분석_보고서.md",
+              "filename": "02_교육요구분석_내결과.md"
+            },
+            {
+              "path": "12_시연/03_교육과정설계/02_준비자료/02_개입선정_검토표.md",
+              "label": "02_개입선정_검토표.md",
+              "role": "내 보고서의 개입선정표가 없을 때 대조할 제공 예시",
+              "required": false,
+              "kind": "clone_file",
+              "filename": "02_개입선정_검토표.md"
+            },
+            {
+              "path": "12_시연/03_교육과정설계/02_준비자료/03_교육설계조건.md",
+              "label": "03_교육설계조건.md",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "03_교육설계조건.md"
+            },
+            {
+              "path": "12_시연/03_교육과정설계/02_준비자료/04_교수학습_참고자료.md",
+              "label": "04_교수학습_참고자료.md",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "04_교수학습_참고자료.md"
+            },
+            {
+              "path": "12_시연/03_교육과정설계/02_준비자료/05_대표팀_업무자료.md",
+              "label": "05_대표팀_업무자료.md",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "05_대표팀_업무자료.md"
+            }
+          ],
+          "attachSteps": [
+            "Windows 파일 탐색기에서 HRDLecture-Kyowon 폴더를 엽니다. 아래 경로와 실제 파일명을 확인합니다.",
+            "ChatGPT 새 대화에서 첨부 메뉴를 열고 필수 파일을 선택합니다. 앞 단계 내 결과가 있으면 그 파일을, 없으면 표시된 제공 예시를 선택합니다.",
+            "첨부된 파일명을 확인한 뒤 요청문을 복사합니다. AI가 읽은 파일과 누락 자료를 먼저 확인하고 결과를 저장합니다."
+          ],
+          "promptKey": "design",
+          "promptSource": "12_시연/03_교육과정설계/03_AI요청문.md",
+          "promptBlockIndex": 0,
+          "checks": [
+            "학습목표→시범→연습→평가 기준이 같은 행동을 다룹니다.",
+            "전체 4차시 각 180분과 대표 학습구간 30분을 각각 확인합니다."
+          ],
+          "outputs": [
+            {
+              "path": "08_실습산출물/05_AX시연/03_교육과정설계_내결과.md",
+              "label": "4차시 설계안과 30분 활동지",
+              "kind": "learner_output",
+              "fallbackPath": "12_시연/03_교육과정설계/04_완성자료/01_교육과정_설계안.md"
+            }
+          ],
+          "next": {
+            "stageId": "content",
+            "description": "4차시 12시간과 그중 30분의 설계를 03_교육과정설계_내결과.md로 저장하세요. 자료를 만들 때 9장 상세안을 붙입니다.",
+            "files": [
+              {
+                "path": "08_실습산출물/05_AX시연/03_교육과정설계_내결과.md",
+                "label": "4차시 설계안과 30분 활동지",
+                "kind": "learner_output",
+                "fallbackPath": "12_시연/03_교육과정설계/04_완성자료/01_교육과정_설계안.md"
+              }
+            ]
+          },
+          "screenshotIds": [],
+          "promptSha256": "f9bd535b8eb4922fcadf6249d9758ec3a5a7aedae0e35a7cf4c63e24bccfa45b"
+        },
+        {
+          "id": "design-check",
+          "title": "목표·활동·평가 기준의 연결 확인",
+          "kind": "prompt",
+          "category": "원문 검토·수정",
+          "targetApp": "Windows ChatGPT 앱 또는 웹",
+          "inputs": [
+            {
+              "path": "08_실습산출물/05_AX시연/03_교육과정설계_내결과.md",
+              "label": "03_교육과정설계_내결과.md",
+              "role": "방금 작성한 과정 설계안",
+              "required": true,
+              "kind": "learner_output",
+              "fallbackPath": "12_시연/03_교육과정설계/04_완성자료/01_교육과정_설계안.md",
+              "filename": "03_교육과정설계_내결과.md"
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/02_교육요구분석_내결과.md",
+              "label": "02_교육요구분석_내결과.md",
+              "role": "요구분석 보고서와 교육·현업 조치 구분",
+              "required": true,
+              "kind": "learner_output",
+              "fallbackPath": "12_시연/03_교육과정설계/02_준비자료/01_교육요구분석_보고서.md",
+              "filename": "02_교육요구분석_내결과.md"
+            },
+            {
+              "path": "12_시연/03_교육과정설계/02_준비자료/02_개입선정_검토표.md",
+              "label": "02_개입선정_검토표.md",
+              "role": "내 보고서의 개입선정표가 없을 때 대조할 제공 예시",
+              "required": false,
+              "kind": "clone_file",
+              "filename": "02_개입선정_검토표.md"
+            },
+            {
+              "path": "12_시연/03_교육과정설계/02_준비자료/03_교육설계조건.md",
+              "label": "03_교육설계조건.md",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "03_교육설계조건.md"
+            },
+            {
+              "path": "12_시연/03_교육과정설계/02_준비자료/04_교수학습_참고자료.md",
+              "label": "04_교수학습_참고자료.md",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "04_교수학습_참고자료.md"
+            },
+            {
+              "path": "12_시연/03_교육과정설계/02_준비자료/05_대표팀_업무자료.md",
+              "label": "05_대표팀_업무자료.md",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "05_대표팀_업무자료.md"
+            }
+          ],
+          "attachSteps": [
+            "Windows 파일 탐색기에서 HRDLecture-Kyowon 폴더를 엽니다. 아래 경로와 실제 파일명을 확인합니다.",
+            "ChatGPT 새 대화에서 첨부 메뉴를 열고 필수 파일을 선택합니다. 앞 단계 내 결과가 있으면 그 파일을, 없으면 표시된 제공 예시를 선택합니다.",
+            "첨부된 파일명을 확인한 뒤 요청문을 복사합니다. AI가 읽은 파일과 누락 자료를 먼저 확인하고 결과를 저장합니다."
+          ],
+          "promptSource": "12_시연/03_교육과정설계/03_AI요청문.md",
+          "promptBlockIndex": 1,
+          "promptText": "이번 요청에서 읽을 파일을 먼저 확인해 주세요. 아래 경로는 클론한 HRDLecture-Kyowon 폴더 기준입니다. 대화에서는 해당 파일을 첨부하고, Codex에서는 같은 경로를 직접 읽어 주세요.\n- 08_실습산출물/05_AX시연/03_교육과정설계_내결과.md (앞 단계에서 직접 만든 파일; 아직 없으면 제공 예시 12_시연/03_교육과정설계/04_완성자료/01_교육과정_설계안.md로 대체)\n- 08_실습산출물/05_AX시연/02_교육요구분석_내결과.md (앞 단계에서 직접 만든 파일; 아직 없으면 제공 예시 12_시연/03_교육과정설계/02_준비자료/01_교육요구분석_보고서.md로 대체)\n- 12_시연/03_교육과정설계/02_준비자료/02_개입선정_검토표.md (필요한 경우에만 추가)\n- 12_시연/03_교육과정설계/02_준비자료/03_교육설계조건.md\n- 12_시연/03_교육과정설계/02_준비자료/04_교수학습_참고자료.md\n- 12_시연/03_교육과정설계/02_준비자료/05_대표팀_업무자료.md\n먼저 실제로 열어 읽은 파일명과 읽은 범위를 적어 주세요. 필요한 파일을 읽지 못하면 그 파일을 요청하고, 직접 만든 결과와 제공 예시를 섞어 중복 집계하지 마세요.\n\n이 설계안으로 수업한다고 생각하고 요구분석, 설계조건, 대표팀 업무자료와 대조해 주세요. 각 목표를 어느 활동에서 연습하고 어떤 답으로 확인하나요? 4차시가 각각 180분인지, 2차시에 포함된 9장이 30분인지 다시 더해 주세요.\n\n수강자가 직접 쓰기 전에 예시 답이 먼저 보이는 화면, 한꺼번에 여러 일을 시키는 화면, 승인이 필요한 일을 확정한 문구를 찾아 고쳐 주세요. 대표팀의 현재 작업시간과 시험 뒤 기대하는 변화를 구분하고, PPTX와 HTML의 9장 내용도 맞춰 주세요. 수정한 이유와 최종 설계안 전체를 같은 개인 파일명으로 주세요.",
+          "checks": [
+            "학습목표→시범→연습→평가 기준이 같은 행동을 다룹니다.",
+            "전체 4차시 각 180분과 대표 학습구간 30분을 각각 확인합니다."
+          ],
+          "outputs": [
+            {
+              "path": "08_실습산출물/05_AX시연/03_교육과정설계_내결과.md",
+              "label": "4차시 설계안과 30분 활동지",
+              "kind": "learner_output",
+              "fallbackPath": "12_시연/03_교육과정설계/04_완성자료/01_교육과정_설계안.md"
+            }
+          ],
+          "next": {
+            "stageId": "content",
+            "description": "검토 결과를 앞 단계 결과에 반영하고 다음 단계로 넘깁니다.",
+            "files": [
+              {
+                "path": "08_실습산출물/05_AX시연/03_교육과정설계_내결과.md",
+                "label": "4차시 설계안과 30분 활동지",
+                "kind": "learner_output",
+                "fallbackPath": "12_시연/03_교육과정설계/04_완성자료/01_교육과정_설계안.md"
+              }
+            ]
+          },
+          "screenshotIds": [],
+          "promptSha256": "f21a4328c176b423d59e253568ceb7fa83120831092cbc3c85945cc2392030c9"
+        },
+        {
+          "id": "design-from-json",
+          "title": "요구 근거를 30분 수업 설계로 연결",
+          "kind": "prompt",
+          "targetApp": "Windows ChatGPT 앱 또는 웹",
+          "inputs": [
+            {
+              "path": "08_실습산출물/05_AX시연/02_요구이력_내검토.json",
+              "label": "02_요구이력_내검토.json",
+              "role": "앞 단계에서 검토한 교육 요구 JSON",
+              "required": true,
+              "kind": "learner_output",
+              "fallbackPath": "12_시연/02_교육요구분석/09_요구이력/05_요구이력_예시.json",
+              "filename": "02_요구이력_내검토.json"
+            }
+          ],
+          "attachSteps": [
+            "Windows 파일 탐색기에서 HRDLecture-Kyowon 폴더를 엽니다. 아래 경로와 실제 파일명을 확인합니다.",
+            "ChatGPT 새 대화에서 첨부 메뉴를 열고 필수 파일을 선택합니다. 앞 단계 내 결과가 있으면 그 파일을, 없으면 표시된 제공 예시를 선택합니다.",
+            "첨부된 파일명을 확인한 뒤 요청문을 복사합니다. AI가 읽은 파일과 누락 자료를 먼저 확인하고 결과를 저장합니다."
+          ],
+          "promptSource": "12_시연/03_교육과정설계/06_분석기반_설계시연/02_교육설계_요청문.md",
+          "promptBlockIndex": 0,
+          "promptText": "이번 요청에서 읽을 파일은 아래와 같습니다. 경로는 클론한 HRDLecture-Kyowon 폴더를 기준으로 합니다. 대화에서는 이 파일들을 첨부하고, Codex에서는 이 경로를 직접 읽어 주세요. 먼저 실제로 열어 읽은 파일명과 읽은 범위를 확인하고, 누락되거나 판독되지 않는 파일이 있으면 해당 파일을 요청해 주세요.\n- 12_시연/02_교육요구분석/09_요구이력/05_요구이력_예시.json\n앞 단계에서 직접 검토한 08_실습산출물/05_AX시연/02_요구이력_내검토.json이 있으면 예시 대신 그 파일 하나를 사용하세요. 두 파일을 합쳐 인원이나 요구를 중복 집계하지 마세요. 어느 파일을 사용했는지 먼저 적고, 결과 JSON은 08_실습산출물/05_AX시연/03_교육설계_내검토.json으로 저장할 수 있게 제공해 주세요.\n\n당신은 팀장 교육을 설계하는 인재개발 담당자입니다. 첨부한 교육 요구 JSON에서 근거 문장과 출처가 확인된 요구를 고르세요. 운영지원팀이 월간 보고 20건에 44시간, 그중 자료 취합에 24시간을 쓴 기록을 읽고, 시간이 드는 이유가 교육을 통해 연습할 행동인지 판단하세요. 파일 권한과 양식의 승인 문제는 업무 담당자가 해결할 일로 적으세요.\n\n초보 팀장이 30분 안에 해볼 수 있는 수업 하나를 설계해 주세요.\n\n1. 학습목표에 새 자료를 받았을 때 팀장이 할 행동, 사용하는 자료, 시간, 통과 조건을 적으세요.\n2. 강사가 한 행을 직접 대조하는 시범, 학습자가 힌트를 보고 한 행을 고치는 연습, 새 자료로 혼자 판단하는 평가를 순서대로 설계하세요. 각 활동에 쓰는 자료와 힌트를 줄이는 시점을 적으세요.\n3. 출처 위치, 기준일·단위, 누락·충돌 처리 기준을 관찰 가능한 문장으로 적으세요. 평가용 자료는 시범에서 쓰지 않은 자료로 만들고, 숫자와 판단 근거를 제출하게 하세요.\n4. 네 주 뒤에는 보고 건당 시간과 오류율을 같은 기준으로 확인하세요. 수업 통과 여부와 업무 지표를 각각 기록하세요.\n5. 요구 JSON의 근거와 설계에서 새로 제안한 기준을 각각 적으세요. 확인하지 않은 효과는 예상이나 확인 과제로 표기하세요.\n\n결과는 교육 요구, 학습목표, 활동과 시간, 평가 기준, 현업 지원, 추적 지표 순으로 적으세요. 표가 완성되면 같은 내용을 JSON으로도 주세요.",
+          "checks": [
+            "요구 JSON의 확인된 근거와 새 설계 제안을 구분합니다.",
+            "시범→힌트가 있는 연습→새 자료 평가 순서와 30분 합계를 확인합니다."
+          ],
+          "outputs": [
+            {
+              "path": "08_실습산출물/05_AX시연/03_교육설계_내검토.json",
+              "label": "30분 수업의 목표·활동·평가·현업 지원",
+              "kind": "learner_output",
+              "fallbackPath": "12_시연/03_교육과정설계/06_분석기반_설계시연/03_교육설계_예시.json"
+            }
+          ],
+          "next": {
+            "stageId": "content",
+            "description": "검토한 목표·장면·평가 기준을 교육자료 구성에 반영합니다.",
+            "files": [
+              {
+                "path": "08_실습산출물/05_AX시연/03_교육설계_내검토.json",
+                "label": "30분 수업의 목표·활동·평가·현업 지원",
+                "kind": "learner_output",
+                "fallbackPath": "12_시연/03_교육과정설계/06_분석기반_설계시연/03_교육설계_예시.json"
+              }
+            ]
+          },
+          "screenshotIds": [
+            "03_Windows_챗GPT_설계프롬프트.png",
+            "03_Windows_설계요청문과_설계안.png"
+          ],
+          "promptSha256": "d5595da9d108f6e5d20b95a31253dca13d7408f9b694155512ccb603700106e3",
+          "screenshotSteps": {
+            "03_Windows_챗GPT_설계프롬프트.png": 3,
+            "03_Windows_설계요청문과_설계안.png": 4
+          }
+        }
+      ]
+    },
+    "content": {
+      "title": "교육 자료제작",
+      "practices": [
+        {
+          "id": "content",
+          "title": "PPTX·HTML 교육자료 제작 요청문",
+          "kind": "prompt",
+          "targetApp": "Windows ChatGPT 앱 또는 웹",
+          "inputs": [
+            {
+              "path": "12_시연/04_교육자료제작/02_준비자료/01_교육자료_구성.json",
+              "label": "01_교육자료_구성.json",
+              "role": "아홉 장면과 30분 구성",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "01_교육자료_구성.json"
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/03_교육과정설계_내결과.md",
+              "label": "03_교육과정설계_내결과.md",
+              "role": "앞 단계에서 검토한 과정 설계안",
+              "required": true,
+              "kind": "learner_output",
+              "fallbackPath": "12_시연/04_교육자료제작/02_준비자료/02_교육과정_설계안.md",
+              "filename": "03_교육과정설계_내결과.md"
+            },
+            {
+              "path": "12_시연/04_교육자료제작/02_준비자료/03_대표팀_기초자료.csv",
+              "label": "03_대표팀_기초자료.csv",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "03_대표팀_기초자료.csv"
+            },
+            {
+              "path": "12_시연/04_교육자료제작/02_준비자료/04_AX과제선정_빈활동지.md",
+              "label": "04_AX과제선정_빈활동지.md",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "04_AX과제선정_빈활동지.md"
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/03_교육설계_내검토.json",
+              "label": "03_교육설계_내검토.json",
+              "role": "요구 JSON에서 30분 수업을 설계했다면 추가해 같은 장면에 반영",
+              "required": false,
+              "kind": "learner_output",
+              "fallbackPath": "12_시연/03_교육과정설계/06_분석기반_설계시연/03_교육설계_예시.json",
+              "filename": "03_교육설계_내검토.json"
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/08_차기활동지_내개정안.md",
+              "label": "08_차기활동지_내개정안.md",
+              "role": "다음 기수 개정 실습을 이어갈 때 추가",
+              "required": false,
+              "kind": "learner_output",
+              "filename": "08_차기활동지_내개정안.md"
+            }
+          ],
+          "attachSteps": [
+            "Windows 파일 탐색기에서 HRDLecture-Kyowon 폴더를 엽니다. 아래 경로와 실제 파일명을 확인합니다.",
+            "ChatGPT 새 대화에서 첨부 메뉴를 열고 필수 파일을 선택합니다. 앞 단계 내 결과가 있으면 그 파일을, 없으면 표시된 제공 예시를 선택합니다.",
+            "첨부된 파일명을 확인한 뒤 요청문을 복사합니다. AI가 읽은 파일과 누락 자료를 먼저 확인하고 결과를 저장합니다."
+          ],
+          "promptKey": "content",
+          "promptSource": "12_시연/04_교육자료제작/03_AI요청문.md",
+          "promptBlockIndex": 0,
+          "checks": [
+            "PPTX와 HTML의 아홉 장면·수치·순서·30분 합계를 대조합니다.",
+            "이미지에 생성된 수치나 글자를 원문 근거로 사용하지 않습니다."
+          ],
+          "outputs": [
+            {
+              "path": "08_실습산출물/05_AX시연/04_교육자료/01_AX과제선정_강의자료.pptx",
+              "label": "강의용 PPTX",
+              "kind": "learner_output",
+              "fallbackPath": "12_시연/04_교육자료제작/04_완성자료/01_AX과제선정_강의자료.pptx"
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/04_교육자료/02_AX과제선정_학습활동.html",
+              "label": "같은 장면의 참여자 HTML",
+              "kind": "learner_output",
+              "fallbackPath": "12_시연/04_교육자료제작/04_완성자료/02_AX과제선정_학습활동.html"
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/04_교육자료/03_제작기록.md",
+              "label": "장면 대조·수정·확인 기록",
+              "kind": "learner_output"
+            }
+          ],
+          "next": {
+            "stageId": "operations",
+            "description": "PPTX와 HTML을 열어 아홉 장의 수치와 과제를 대조하세요. 활동지에 쓴 계획을 내려받습니다.",
+            "files": [
+              {
+                "path": "08_실습산출물/05_AX시연/04_교육자료/01_AX과제선정_강의자료.pptx",
+                "label": "강의용 PPTX",
+                "kind": "learner_output",
+                "fallbackPath": "12_시연/04_교육자료제작/04_완성자료/01_AX과제선정_강의자료.pptx"
+              },
+              {
+                "path": "08_실습산출물/05_AX시연/04_교육자료/02_AX과제선정_학습활동.html",
+                "label": "같은 장면의 참여자 HTML",
+                "kind": "learner_output",
+                "fallbackPath": "12_시연/04_교육자료제작/04_완성자료/02_AX과제선정_학습활동.html"
+              },
+              {
+                "path": "08_실습산출물/05_AX시연/04_교육자료/03_제작기록.md",
+                "label": "장면 대조·수정·확인 기록",
+                "kind": "learner_output"
+              }
+            ]
+          },
+          "screenshotIds": [
+            "14_챗GPT_콘텐츠제작_자료와요청문.png",
+            "04_Windows_파워포인트_슬라이드5.png"
+          ],
+          "promptSha256": "d90f72f0df31e1f165dae95df8b36f1d0b3f507544d7579b796a6f2b332c078a",
+          "screenshotSteps": {
+            "14_챗GPT_콘텐츠제작_자료와요청문.png": 3,
+            "04_Windows_파워포인트_슬라이드5.png": 4
+          }
+        },
+        {
+          "id": "content-fix",
+          "title": "직접 만든 교육자료 한 장면 수정",
+          "kind": "prompt",
+          "category": "원문 검토·수정",
+          "targetApp": "Windows ChatGPT 앱 또는 웹",
+          "inputs": [
+            {
+              "path": "08_실습산출물/05_AX시연/04_교육자료/01_AX과제선정_강의자료.pptx",
+              "label": "01_AX과제선정_강의자료.pptx",
+              "role": "앞 단계에서 만든 강의자료",
+              "required": true,
+              "kind": "learner_output",
+              "fallbackPath": "12_시연/04_교육자료제작/04_완성자료/01_AX과제선정_강의자료.pptx",
+              "filename": "01_AX과제선정_강의자료.pptx"
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/04_교육자료/02_AX과제선정_학습활동.html",
+              "label": "02_AX과제선정_학습활동.html",
+              "role": "앞 단계에서 만든 참여자 활동지",
+              "required": true,
+              "kind": "learner_output",
+              "fallbackPath": "12_시연/04_교육자료제작/04_완성자료/02_AX과제선정_학습활동.html",
+              "filename": "02_AX과제선정_학습활동.html"
+            },
+            {
+              "path": "12_시연/04_교육자료제작/02_준비자료/01_교육자료_구성.json",
+              "label": "01_교육자료_구성.json",
+              "role": "아홉 장면과 시간 유지 기준",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "01_교육자료_구성.json"
+            }
+          ],
+          "attachSteps": [
+            "Windows 파일 탐색기에서 HRDLecture-Kyowon 폴더를 엽니다. 아래 경로와 실제 파일명을 확인합니다.",
+            "ChatGPT 새 대화에서 첨부 메뉴를 열고 필수 파일을 선택합니다. 앞 단계 내 결과가 있으면 그 파일을, 없으면 표시된 제공 예시를 선택합니다.",
+            "첨부된 파일명을 확인한 뒤 요청문을 복사합니다. AI가 읽은 파일과 누락 자료를 먼저 확인하고 결과를 저장합니다."
+          ],
+          "promptSource": "12_시연/04_교육자료제작/03_AI요청문.md",
+          "promptBlockIndex": 1,
+          "promptText": "이번 요청에서 읽을 파일을 먼저 확인해 주세요. 아래 경로는 클론한 HRDLecture-Kyowon 폴더 기준입니다. 대화에서는 해당 파일을 첨부하고, Codex에서는 같은 경로를 직접 읽어 주세요.\n- 08_실습산출물/05_AX시연/04_교육자료/01_AX과제선정_강의자료.pptx (앞 단계에서 직접 만든 파일; 아직 없으면 제공 예시 12_시연/04_교육자료제작/04_완성자료/01_AX과제선정_강의자료.pptx로 대체)\n- 08_실습산출물/05_AX시연/04_교육자료/02_AX과제선정_학습활동.html (앞 단계에서 직접 만든 파일; 아직 없으면 제공 예시 12_시연/04_교육자료제작/04_완성자료/02_AX과제선정_학습활동.html로 대체)\n- 12_시연/04_교육자료제작/02_준비자료/01_교육자료_구성.json\n먼저 실제로 열어 읽은 파일명과 읽은 범위를 적어 주세요. 필요한 파일을 읽지 못하면 그 파일을 요청하고, 직접 만든 결과와 제공 예시를 섞어 중복 집계하지 마세요.\n\n01_AX과제선정_강의자료.pptx 또는 02_AX과제선정_학습활동.html 중 실제로 첨부한 수정 대상 파일의 [장면]에서 [무엇을 하려 했는지]를 시도하니 [실제로 보인 결과]가 나왔습니다. [원하는 동작이나 문장]으로 고쳐 주세요. 사례의 수치와 아홉 장면의 순서와 기존 장면 식별값, 총 30분은 유지하세요. 수정 파일과 바뀐 위치를 알려 주세요.",
+          "checks": [
+            "PPTX와 HTML의 아홉 장면·수치·순서·30분 합계를 대조합니다.",
+            "이미지에 생성된 수치나 글자를 원문 근거로 사용하지 않습니다."
+          ],
+          "outputs": [
+            {
+              "path": "08_실습산출물/05_AX시연/04_교육자료/01_AX과제선정_강의자료.pptx",
+              "label": "강의용 PPTX",
+              "kind": "learner_output",
+              "fallbackPath": "12_시연/04_교육자료제작/04_완성자료/01_AX과제선정_강의자료.pptx"
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/04_교육자료/02_AX과제선정_학습활동.html",
+              "label": "같은 장면의 참여자 HTML",
+              "kind": "learner_output",
+              "fallbackPath": "12_시연/04_교육자료제작/04_완성자료/02_AX과제선정_학습활동.html"
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/04_교육자료/03_제작기록.md",
+              "label": "장면 대조·수정·확인 기록",
+              "kind": "learner_output"
+            }
+          ],
+          "next": {
+            "stageId": "operations",
+            "description": "검토 결과를 앞 단계 결과에 반영하고 다음 단계로 넘깁니다.",
+            "files": [
+              {
+                "path": "08_실습산출물/05_AX시연/04_교육자료/01_AX과제선정_강의자료.pptx",
+                "label": "강의용 PPTX",
+                "kind": "learner_output",
+                "fallbackPath": "12_시연/04_교육자료제작/04_완성자료/01_AX과제선정_강의자료.pptx"
+              },
+              {
+                "path": "08_실습산출물/05_AX시연/04_교육자료/02_AX과제선정_학습활동.html",
+                "label": "같은 장면의 참여자 HTML",
+                "kind": "learner_output",
+                "fallbackPath": "12_시연/04_교육자료제작/04_완성자료/02_AX과제선정_학습활동.html"
+              },
+              {
+                "path": "08_실습산출물/05_AX시연/04_교육자료/03_제작기록.md",
+                "label": "장면 대조·수정·확인 기록",
+                "kind": "learner_output"
+              }
+            ]
+          },
+          "screenshotIds": [],
+          "promptSha256": "a2cf186393757e380bf8d5828828c3cdd625e5a892fcf4aade2305a95829b0d2"
+        },
+        {
+          "id": "media-image",
+          "title": "근거 확인 순서를 보여 주는 이미지",
+          "kind": "prompt",
+          "targetApp": "Windows ChatGPT 이미지 생성",
+          "inputs": [
+            {
+              "path": "12_시연/04_교육자료제작/07_혼합문서시연/01_승인집계.pdf",
+              "label": "01_승인집계.pdf",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "01_승인집계.pdf"
+            },
+            {
+              "path": "12_시연/04_교육자료제작/07_혼합문서시연/02_중간회의.pptx",
+              "label": "02_중간회의.pptx",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "02_중간회의.pptx"
+            },
+            {
+              "path": "12_시연/04_교육자료제작/07_혼합문서시연/04_반품접수.png",
+              "label": "04_반품접수.png",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "04_반품접수.png"
+            }
+          ],
+          "attachSteps": [
+            "Windows 파일 탐색기에서 HRDLecture-Kyowon 폴더를 엽니다. 아래 경로와 실제 파일명을 확인합니다.",
+            "ChatGPT 새 대화에서 첨부 메뉴를 열고 필수 파일을 선택합니다. 앞 단계 내 결과가 있으면 그 파일을, 없으면 표시된 제공 예시를 선택합니다.",
+            "첨부된 파일명을 확인한 뒤 요청문을 복사합니다. AI가 읽은 파일과 누락 자료를 먼저 확인하고 결과를 저장합니다."
+          ],
+          "promptSource": "12_시연/04_교육자료제작/07_콘텐츠제작_시연/01_콘텐츠제작_시연.html",
+          "promptBlockIndex": 0,
+          "promptLocator": "HTML pre block 0",
+          "promptText": "이번 요청에서 읽을 파일을 먼저 확인해 주세요. 아래 경로는 클론한 HRDLecture-Kyowon 폴더 기준입니다. 대화에서는 해당 파일을 첨부하고, Codex에서는 같은 경로를 직접 읽어 주세요.\n- 12_시연/04_교육자료제작/07_혼합문서시연/01_승인집계.pdf\n- 12_시연/04_교육자료제작/07_혼합문서시연/02_중간회의.pptx\n- 12_시연/04_교육자료제작/07_혼합문서시연/04_반품접수.png\n먼저 실제로 열어 읽은 파일명과 읽은 범위를 적어 주세요. 필요한 파일을 읽지 못하면 그 파일을 요청하고, 직접 만든 결과와 제공 예시를 섞어 중복 집계하지 마세요.\n\n신임 팀장 교육에 쓸 16:9 안내서용 사진 세 컷을 만들어 주세요. ① 승인 PDF와 중간 회의 자료의 날짜를 나란히 대조하는 손, ② 원본 표의 수치 칸을 가리키고 옆 작업표에 옮겨 적는 손, ③ 숫자가 가려진 접수 이미지를 보고 작업표 빈칸 옆에 메모지를 붙이는 손입니다. 한국 사무실의 책상과 모니터를 자연광으로 촬영한 느낌으로 통일하세요. 각 컷 아래에 설명을 넣을 공간을 남겨 주세요. 실제 화면 수치·문구와 출처 위치는 편집 단계에서 원본을 확인해 넣겠습니다.",
+          "checks": [
+            "16건 중간 누계와 18건 월말 승인본의 기준을 구분합니다.",
+            "가려진 반품 수치는 0으로 채우지 않고 빈칸·보류로 둡니다."
+          ],
+          "outputs": [
+            {
+              "path": "08_실습산출물/05_AX시연/04_교육자료/원본대조_안내이미지.png",
+              "label": "직접 생성하고 근거를 검토한 결과",
+              "kind": "learner_output"
+            }
+          ],
+          "next": {
+            "stageId": "operations",
+            "description": "근거를 검토한 콘텐츠를 참여자 안내·활동지 앞에 연결합니다.",
+            "files": [
+              {
+                "path": "08_실습산출물/05_AX시연/04_교육자료/원본대조_안내이미지.png",
+                "label": "직접 생성하고 근거를 검토한 결과",
+                "kind": "learner_output"
+              }
+            ]
+          },
+          "screenshotIds": [],
+          "promptSha256": "17e36c0d926300ac5d4003c138b6cf6d476b7fe126a8f2b69992d22cd8835f59",
+          "promptElementId": "image-prompt"
+        },
+        {
+          "id": "media-video",
+          "title": "35초 영상 장면·대본·근거 연결",
+          "kind": "prompt",
+          "targetApp": "Windows VS Code · Codex 입력창",
+          "inputs": [
+            {
+              "path": "12_시연/04_교육자료제작/07_콘텐츠제작_시연/02_월간보고_낭독대본.txt",
+              "label": "02_월간보고_낭독대본.txt",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "02_월간보고_낭독대본.txt"
+            },
+            {
+              "path": "12_시연/04_교육자료제작/07_콘텐츠제작_시연/01_콘텐츠제작_시연.html",
+              "label": "01_콘텐츠제작_시연.html",
+              "role": "35초 장면표가 들어 있는 수업 화면",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "01_콘텐츠제작_시연.html"
+            },
+            {
+              "path": "12_시연/04_교육자료제작/07_혼합문서시연/01_승인집계.pdf",
+              "label": "01_승인집계.pdf",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "01_승인집계.pdf"
+            },
+            {
+              "path": "12_시연/04_교육자료제작/07_혼합문서시연/04_반품접수.png",
+              "label": "04_반품접수.png",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "04_반품접수.png"
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/04_교육자료/원본대조_안내이미지.png",
+              "label": "원본대조_안내이미지.png",
+              "role": "직접 만든 이미지가 있을 때 추가",
+              "required": false,
+              "kind": "learner_output",
+              "filename": "원본대조_안내이미지.png"
+            },
+            {
+              "path": ".agents/skills/script-to-motion/SKILL.md",
+              "label": "SKILL.md",
+              "role": "클론에 포함된 영상 제작 스킬 지침",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "SKILL.md",
+              "projectSkill": true,
+              "href": "https://github.com/01chungee10/HRDLecture-Kyowon/blob/main/.agents/skills/script-to-motion/SKILL.md"
+            }
+          ],
+          "attachSteps": [
+            "Windows에서 VS Code로 HRDLecture-Kyowon 폴더를 엽니다. 터미널에서 codex.cmd를 실행하고 현재 작업 폴더가 저장소 루트인지 확인합니다.",
+            "탐색기에서 .agents/skills/script-to-motion/SKILL.md와 아래 대본·장면표·원본 파일을 확인합니다. Codex가 읽을 파일의 저장소 기준 경로를 요청문에 그대로 둡니다.",
+            "내가 만든 안내 이미지가 있으면 그 경로를 사용합니다. 요청문을 Codex에 붙여넣고 읽은 파일과 실행 환경을 확인한 다음 개인 출력 폴더에 프로젝트를 만듭니다."
+          ],
+          "promptSource": "12_시연/04_교육자료제작/07_콘텐츠제작_시연/01_콘텐츠제작_시연.html",
+          "promptBlockIndex": 1,
+          "promptLocator": "HTML pre block 1",
+          "promptText": "Windows VS Code에서 HRDLecture-Kyowon 저장소를 작업 폴더로 열었습니다. 아래 경로는 저장소 루트 기준입니다. Codex에서 해당 파일을 직접 읽어 주세요.\n프로젝트의 .agents/skills/script-to-motion/SKILL.md를 먼저 읽고 참조 문서·스크립트·템플릿을 확인해 주세요. 실행 환경이나 외부 생성 도구가 준비되지 않았다면 필요한 항목을 알리고, 실행하지 않은 영상 제작을 완료로 표시하지 마세요.\n\n참조 파일:\n- 12_시연/04_교육자료제작/07_콘텐츠제작_시연/02_월간보고_낭독대본.txt\n- 12_시연/04_교육자료제작/07_콘텐츠제작_시연/01_콘텐츠제작_시연.html 안의 35초 장면표\n- 12_시연/04_교육자료제작/07_혼합문서시연/01_승인집계.pdf\n- 12_시연/04_교육자료제작/07_혼합문서시연/04_반품접수.png\n- 08_실습산출물/05_AX시연/04_교육자료/원본대조_안내이미지.png (앞 단계에서 직접 만든 경우에만 사용)\n먼저 실제로 읽은 파일명과 범위를 적어 주세요. 읽지 못한 자료는 요청하고, 직접 만든 결과와 제공 예시를 구분해 주세요.\n\nscript-to-motion으로 위 경로의 낭독 대본과 장면표를 35초 교육 영상 프로젝트로 구성해 주세요. 승인집계 PDF와 반품 접수 이미지를 화면 근거로 사용하고, 직접 만든 안내 이미지가 있으면 함께 사용합니다. 먼저 대본과 장면표를 확정한 다음 브라우저에서 장면을 재생할 타임라인을 작성해 수치·출처·내레이션 전환 시점을 확인합니다. ‘보류’가 들릴 때 반품 수치 칸은 비워 두고 상태 칸을 강조합니다. 내레이션을 실제로 준비했을 때 장면 길이를 녹음에 맞추고 자막 잘림을 확인합니다.\n\n출력은 08_실습산출물/05_AX시연/04_교육자료/월간보고_영상프로젝트/에 저장해 주세요. 편집할 소스와 index.html 검토 화면을 남깁니다. 렌더 환경이 준비되어 실제로 MP4를 만들었다면 같은 폴더의 월간보고_원본대조.mp4로 저장합니다. 기존 파일이 있으면 새 하위 폴더를 만들고 최종 경로를 알려 주세요. 원본 준비자료는 수정하지 않습니다.",
+          "checks": [
+            "16건 중간 누계와 18건 월말 승인본의 기준을 구분합니다.",
+            "가려진 반품 수치는 0으로 채우지 않고 빈칸·보류로 둡니다."
+          ],
+          "outputs": [
+            {
+              "path": "08_실습산출물/05_AX시연/04_교육자료/월간보고_영상프로젝트/index.html",
+              "label": "직접 제작한 35초 영상 검토 화면",
+              "kind": "learner_output",
+              "required": true,
+              "role": "같은 폴더에 편집 소스를 함께 보관합니다."
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/04_교육자료/월간보고_영상프로젝트/월간보고_원본대조.mp4",
+              "label": "직접 렌더한 교육 영상",
+              "kind": "learner_output",
+              "required": false,
+              "role": "실제로 렌더를 완료한 경우에만 생성됩니다."
+            }
+          ],
+          "next": {
+            "stageId": "operations",
+            "description": "근거를 검토한 콘텐츠를 참여자 안내·활동지 앞에 연결합니다.",
+            "files": [
+              {
+                "path": "08_실습산출물/05_AX시연/04_교육자료/월간보고_영상프로젝트/index.html",
+                "label": "직접 제작한 35초 영상 검토 화면",
+                "kind": "learner_output",
+                "required": true,
+                "role": "같은 폴더에 편집 소스를 함께 보관합니다."
+              },
+              {
+                "path": "08_실습산출물/05_AX시연/04_교육자료/월간보고_영상프로젝트/월간보고_원본대조.mp4",
+                "label": "직접 렌더한 교육 영상",
+                "kind": "learner_output",
+                "required": false,
+                "role": "실제로 렌더를 완료한 경우에만 생성됩니다."
+              }
+            ]
+          },
+          "screenshotIds": [],
+          "environment": [
+            {
+              "label": "영상 렌더러·브라우저·오디오/이미지 생성 도구",
+              "role": "스킬 파일은 clone에 포함되며 실행 프로그램·계정·API·모델은 별도 준비 항목",
+              "required": true,
+              "kind": "external_state"
+            }
+          ],
+          "projectSkill": {
+            "path": ".agents/skills/script-to-motion/SKILL.md",
+            "root": ".agents/skills/script-to-motion",
+            "required": true
+          },
+          "promptSha256": "d659c10ff4d29120a27ce1e3d7995f300154b6a064d0a4722b340feb54650ab5",
+          "promptElementId": "motion-prompt",
+          "fileMode": "workspace"
+        },
+        {
+          "id": "notebook-audio",
+          "title": "NotebookLM에서 원문을 듣고 대조",
+          "kind": "prompt",
+          "targetApp": "Windows 브라우저 · NotebookLM",
+          "inputs": [
+            {
+              "path": "12_시연/04_교육자료제작/07_콘텐츠제작_시연/06_오디오오버뷰_소스.txt",
+              "label": "06_오디오오버뷰_소스.txt",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "06_오디오오버뷰_소스.txt"
+            },
+            {
+              "path": "12_시연/04_교육자료제작/07_혼합문서시연/01_승인집계.pdf",
+              "label": "01_승인집계.pdf",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "01_승인집계.pdf"
+            }
+          ],
+          "attachSteps": [
+            "Windows 브라우저에서 NotebookLM에 로그인하고 새 노트북을 엽니다.",
+            "수업 원문 TXT와 승인집계 PDF 두 파일을 소스로 추가하고 업로드된 파일명을 확인합니다.",
+            "스튜디오의 오디오 오버뷰에서 한국어·요약을 선택하고 요청문을 붙입니다. 생성 후 원문과 듣기 결과를 대조합니다."
+          ],
+          "promptSource": "12_시연/04_교육자료제작/07_콘텐츠제작_시연/01_콘텐츠제작_시연.html",
+          "promptBlockIndex": 2,
+          "promptLocator": "HTML pre block 2",
+          "promptText": "이번 요청에서 읽을 파일을 먼저 확인해 주세요. 아래 경로는 클론한 HRDLecture-Kyowon 폴더 기준입니다. 대화에서는 해당 파일을 첨부하고, Codex에서는 같은 경로를 직접 읽어 주세요.\n- 12_시연/04_교육자료제작/07_콘텐츠제작_시연/06_오디오오버뷰_소스.txt\n- 12_시연/04_교육자료제작/07_혼합문서시연/01_승인집계.pdf\n먼저 실제로 열어 읽은 파일명과 읽은 범위를 적어 주세요. 필요한 파일을 읽지 못하면 그 파일을 요청하고, 직접 만든 결과와 제공 예시를 섞어 중복 집계하지 마세요.\n\n월간 보고를 처음 검토하는 팀장에게 한국어로 설명해 주세요. 중간회의 16건과 승인본 18건 중 무엇을 쓰고 출처는 어디에 남기는지 이야기한 뒤, 원본에서 가려진 반품 건수를 어떻게 처리할지 질문하고 잠깐 멈춰 주세요. 교육 전 업무시간 수치는 비교 기준으로 소개해 주세요.",
+          "checks": [
+            "16건 중간 누계와 18건 월말 승인본의 기준을 구분합니다.",
+            "가려진 반품 수치는 0으로 채우지 않고 빈칸·보류로 둡니다."
+          ],
+          "outputs": [
+            {
+              "path": "08_실습산출물/05_AX시연/04_교육자료/월간보고_오디오오버뷰.mp3",
+              "label": "직접 생성하고 근거를 검토한 결과",
+              "kind": "learner_output"
+            }
+          ],
+          "next": {
+            "stageId": "operations",
+            "description": "근거를 검토한 콘텐츠를 참여자 안내·활동지 앞에 연결합니다.",
+            "files": [
+              {
+                "path": "08_실습산출물/05_AX시연/04_교육자료/월간보고_오디오오버뷰.mp3",
+                "label": "직접 생성하고 근거를 검토한 결과",
+                "kind": "learner_output"
+              }
+            ]
+          },
+          "screenshotIds": [],
+          "environment": [
+            {
+              "label": "Google 계정·NotebookLM 생성 권한",
+              "role": "로그인·서비스 생성 권한은 Git clone에 포함되지 않음",
+              "required": true,
+              "kind": "external_state"
+            }
+          ],
+          "promptSha256": "1d404d1166213755b66fca95ab6490f18fa295aeb4d0ba1d01b4674617ff8c8f",
+          "promptElementId": "notebook-prompt"
+        }
+      ]
+    },
+    "operations": {
+      "title": "교육 운영",
+      "practices": [
+        {
+          "id": "ops-build",
+          "title": "운영 화면 개편 요청문",
+          "kind": "prompt",
+          "targetApp": "Windows ChatGPT 앱 또는 웹",
+          "inputs": [
+            {
+              "path": "08_실습산출물/05_AX시연/04_교육자료/01_AX과제선정_강의자료.pptx",
+              "label": "01_AX과제선정_강의자료.pptx",
+              "role": "앞 단계에서 만든 강의자료",
+              "required": true,
+              "kind": "learner_output",
+              "fallbackPath": "12_시연/04_교육자료제작/04_완성자료/01_AX과제선정_강의자료.pptx",
+              "filename": "01_AX과제선정_강의자료.pptx"
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/04_교육자료/02_AX과제선정_학습활동.html",
+              "label": "02_AX과제선정_학습활동.html",
+              "role": "앞 단계에서 만든 참여자 활동지",
+              "required": true,
+              "kind": "learner_output",
+              "fallbackPath": "12_시연/04_교육자료제작/04_완성자료/02_AX과제선정_학습활동.html",
+              "filename": "02_AX과제선정_학습활동.html"
+            },
+            {
+              "path": "12_시연/05_교육운영/02_준비자료/01_운영안내_초안.md",
+              "label": "01_운영안내_초안.md",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "01_운영안내_초안.md"
+            },
+            {
+              "path": "12_시연/05_교육운영/02_준비자료/02_운영검토목록.md",
+              "label": "02_운영검토목록.md",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "02_운영검토목록.md"
+            },
+            {
+              "path": "12_시연/05_교육운영/02_준비자료/03_기존운영화면.html.txt",
+              "label": "03_기존운영화면.html.txt",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "03_기존운영화면.html.txt"
+            },
+            {
+              "path": "12_시연/05_교육운영/02_준비자료/04_기존운영.js.txt",
+              "label": "04_기존운영.js.txt",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "04_기존운영.js.txt"
+            },
+            {
+              "path": "12_시연/05_교육운영/02_준비자료/05_기존화면.css.txt",
+              "label": "05_기존화면.css.txt",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "05_기존화면.css.txt"
+            },
+            {
+              "path": "12_시연/04_교육자료제작/02_준비자료/04_AX과제선정_빈활동지.md",
+              "label": "04_AX과제선정_빈활동지.md",
+              "role": "학습자료 링크로 연결할 빈 활동지",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "04_AX과제선정_빈활동지.md"
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/03_교육과정설계_내결과.md",
+              "label": "03_교육과정설계_내결과.md",
+              "role": "학습자료 링크로 연결할 검토한 설계안",
+              "required": true,
+              "kind": "learner_output",
+              "fallbackPath": "12_시연/03_교육과정설계/04_완성자료/01_교육과정_설계안.md",
+              "filename": "03_교육과정설계_내결과.md"
+            }
+          ],
+          "attachSteps": [
+            "Windows 파일 탐색기에서 HRDLecture-Kyowon 폴더를 엽니다. 아래 경로와 실제 파일명을 확인합니다.",
+            "ChatGPT 새 대화에서 첨부 메뉴를 열고 필수 파일을 선택합니다. 앞 단계 내 결과가 있으면 그 파일을, 없으면 표시된 제공 예시를 선택합니다.",
+            "첨부된 파일명을 확인한 뒤 요청문을 복사합니다. AI가 읽은 파일과 누락 자료를 먼저 확인하고 결과를 저장합니다."
+          ],
+          "promptKey": "ops-build",
+          "promptSource": "12_시연/05_교육운영/03_AI요청문.md",
+          "promptBlockIndex": 0,
+          "checks": [
+            "진행자·참여자 화면에서 같은 자료와 공지가 열리는지 확인합니다.",
+            "실제 운영 기록과 화면 미리보기 예시를 구분합니다."
+          ],
+          "outputs": [
+            {
+              "path": "08_실습산출물/05_AX시연/05_교육운영/01_교육운영페이지.html",
+              "label": "검토한 내 운영 페이지",
+              "kind": "learner_output",
+              "fallbackPath": "12_시연/05_교육운영/04_완성자료/01_교육운영페이지.html"
+            }
+          ],
+          "next": {
+            "stageId": "evaluation",
+            "description": "공지·질의응답·투표·퀴즈를 담은 페이지를 만드세요. 진행자와 참여자 화면을 따로 열어 질문과 답변이 양쪽에 뜨는지 살펴봅니다.",
+            "files": [
+              {
+                "path": "08_실습산출물/05_AX시연/05_교육운영/01_교육운영페이지.html",
+                "label": "검토한 내 운영 페이지",
+                "kind": "learner_output",
+                "fallbackPath": "12_시연/05_교육운영/04_완성자료/01_교육운영페이지.html"
+              }
+            ]
+          },
+          "screenshotIds": [],
+          "promptSha256": "e75244c2f17bf864d8c0de564ea2b59f5d32c8450eb8ca90919e5032493ec8b9"
+        },
+        {
+          "id": "workshop-notice",
+          "title": "원본 대조 활동의 공지 두 문장 수정",
+          "kind": "prompt",
+          "targetApp": "Windows ChatGPT · 운영 화면",
+          "inputs": [
+            {
+              "path": "12_시연/05_교육운영/02_준비자료/01_운영안내_초안.md",
+              "label": "01_운영안내_초안.md",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "01_운영안내_초안.md"
+            },
+            {
+              "path": "12_시연/05_교육운영/07_운영페이지_시연/01_워크숍_운영시연.html",
+              "label": "01_워크숍_운영시연.html",
+              "role": "공지 수정의 대상인 수업 시연 화면",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "01_워크숍_운영시연.html"
+            }
+          ],
+          "attachSteps": [
+            "Windows 파일 탐색기에서 HRDLecture-Kyowon 폴더를 엽니다. 아래 경로와 실제 파일명을 확인합니다.",
+            "ChatGPT 새 대화에서 첨부 메뉴를 열고 필수 파일을 선택합니다. 앞 단계 내 결과가 있으면 그 파일을, 없으면 표시된 제공 예시를 선택합니다.",
+            "첨부된 파일명을 확인한 뒤 요청문을 복사합니다. AI가 읽은 파일과 누락 자료를 먼저 확인하고 결과를 저장합니다."
+          ],
+          "promptSource": "12_시연/05_교육운영/07_운영페이지_시연/01_워크숍_운영시연.html",
+          "promptBlockIndex": 0,
+          "promptLocator": "HTML pre block 0",
+          "promptText": "이번 요청에서 읽을 파일을 먼저 확인해 주세요. 아래 경로는 클론한 HRDLecture-Kyowon 폴더 기준입니다. 대화에서는 해당 파일을 첨부하고, Codex에서는 같은 경로를 직접 읽어 주세요.\n- 12_시연/05_교육운영/02_준비자료/01_운영안내_초안.md\n- 12_시연/05_교육운영/07_운영페이지_시연/01_워크숍_운영시연.html\n먼저 실제로 열어 읽은 파일명과 읽은 범위를 적어 주세요. 필요한 파일을 읽지 못하면 그 파일을 요청하고, 직접 만든 결과와 제공 예시를 섞어 중복 집계하지 마세요.\n\n운영안내 초안을 참고해 2차시 참가자 공지를 두 문장으로 고쳐 주세요. 첫 문장에는 ‘준비 자료’에서 ‘원본 대조 활동지’를 연다는 안내를, 둘째 문장에는 승인된 값을 먼저 확인하고 불확실한 값은 보류한다는 활동 기준을 담아 주세요. 전체 일정이나 링크는 바꾸지 말아 주세요.",
+          "checks": [
+            "활동지 링크와 전체 일정은 유지합니다.",
+            "수정한 두 문장이 참여자 화면에서도 같은 문장으로 보입니다."
+          ],
+          "outputs": [
+            {
+              "path": "08_실습산출물/05_AX시연/05_교육운영/02_공지수정_내문장.md",
+              "label": "운영 화면에 반영할 두 문장",
+              "kind": "learner_output"
+            }
+          ],
+          "next": {
+            "stageId": "operations",
+            "description": "진행자 화면에 반영한 뒤 참여자 화면으로 확인하고 운영 기록을 내보냅니다.",
+            "files": [
+              {
+                "path": "08_실습산출물/05_AX시연/05_교육운영_내기록.json",
+                "label": "05_교육운영_내기록.json",
+                "role": "운영 화면에서 직접 내보낸 JSON을 이 이름으로 저장",
+                "required": true,
+                "kind": "learner_output"
+              }
+            ]
+          },
+          "screenshotIds": [],
+          "promptSha256": "1c044d74c2c35607b7bd493d978d20a77ed6b4d28cb5f61ca8d05e9794dac2cf",
+          "promptElementId": "prompt"
+        },
+        {
+          "id": "ops",
+          "title": "실제 공지 한 곳 수정 요청문",
+          "kind": "prompt",
+          "targetApp": "Windows ChatGPT 앱 또는 웹",
+          "inputs": [
+            {
+              "path": "08_실습산출물/05_AX시연/05_교육운영/01_교육운영페이지.html",
+              "label": "01_교육운영페이지.html",
+              "role": "내 운영 페이지 사본",
+              "required": true,
+              "kind": "learner_output",
+              "fallbackPath": "12_시연/05_교육운영/04_완성자료/01_교육운영페이지.html",
+              "filename": "01_교육운영페이지.html"
+            }
+          ],
+          "attachSteps": [
+            "Windows 파일 탐색기에서 HRDLecture-Kyowon 폴더를 엽니다. 아래 경로와 실제 파일명을 확인합니다.",
+            "ChatGPT 새 대화에서 첨부 메뉴를 열고 필수 파일을 선택합니다. 앞 단계 내 결과가 있으면 그 파일을, 없으면 표시된 제공 예시를 선택합니다.",
+            "첨부된 파일명을 확인한 뒤 요청문을 복사합니다. AI가 읽은 파일과 누락 자료를 먼저 확인하고 결과를 저장합니다."
+          ],
+          "promptKey": "ops",
+          "promptSource": "12_시연/05_교육운영/03_AI요청문.md",
+          "promptBlockIndex": 1,
+          "checks": [
+            "진행자·참여자 화면에서 같은 자료와 공지가 열리는지 확인합니다.",
+            "실제 운영 기록과 화면 미리보기 예시를 구분합니다."
+          ],
+          "outputs": [
+            {
+              "path": "08_실습산출물/05_AX시연/05_교육운영/01_교육운영페이지.html",
+              "label": "공지 한 곳을 바꾼 내 작업 사본",
+              "kind": "learner_output",
+              "fallbackPath": "12_시연/05_교육운영/04_완성자료/01_교육운영페이지.html"
+            }
+          ],
+          "next": {
+            "stageId": "evaluation",
+            "description": "고친 공지를 읽고 기존 버튼과 자료 링크를 눌러보세요. 게시했다면 공개 주소에서도 새 문장을 찾아봅니다.",
+            "files": [
+              {
+                "path": "08_실습산출물/05_AX시연/05_교육운영/01_교육운영페이지.html",
+                "label": "공지 한 곳을 바꾼 내 작업 사본",
+                "kind": "learner_output",
+                "fallbackPath": "12_시연/05_교육운영/04_완성자료/01_교육운영페이지.html"
+              }
+            ]
+          },
+          "screenshotIds": [],
+          "promptSha256": "11a6e72a6111a37d679af4ac076df9bfca2a0fbdb8665f563eb24b8e26305a74"
+        },
+        {
+          "id": "personalized-mail",
+          "title": "개인화 명단·본문을 Excel과 Outlook에서 확인",
+          "kind": "workflow",
+          "targetApp": "Windows Excel · Outlook Classic · XLMultimail",
+          "inputs": [
+            {
+              "path": "12_시연/05_교육운영/07_운영페이지_시연/02_개인화_메일시연.html",
+              "label": "02_개인화_메일시연.html",
+              "role": "합성 명단·개인화 HTML 본문을 만드는 시연",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "02_개인화_메일시연.html"
+            },
+            {
+              "label": "XLMultimail 3.0 통합문서",
+              "role": "공식 배포처에서 별도로 준비하는 Excel 매크로 통합문서",
+              "required": true,
+              "kind": "external_state"
+            },
+            {
+              "label": "Outlook Classic 발신 계정",
+              "role": "수신자·발신 계정·연결 상태를 직접 확인",
+              "required": true,
+              "kind": "external_state"
+            }
+          ],
+          "attachSteps": [
+            "시연 페이지에서 합성 예제 명단을 열고 이름·교육과정·일시·장소를 확인합니다.",
+            "예제 CSV를 내려받거나 Mail List 실습 행을 복사해 XLMultimail 통합문서에 넣습니다.",
+            "제목과 HTML 본문을 복사하고 Outlook Classic 미리보기에서 개인화 값이 바르게 들어갔는지 확인합니다."
+          ],
+          "instructions": [
+            "클론에는 시연용 명단 생성 페이지와 본문이 포함됩니다. 실제 앱 설치·계정 로그인·매크로 통합문서는 별도 준비 항목입니다.",
+            "화면의 예제 CSV는 페이지에서 내보낼 때 만들어지는 새 파일입니다."
+          ],
+          "checks": [
+            "실습용 주소와 실제 수신자를 구분합니다.",
+            "미리보기한 이름·과정·일시·장소가 해당 행과 일치합니다."
+          ],
+          "outputs": [
+            {
+              "path": "08_실습산출물/05_AX시연/05_교육운영/01_발송연습_예제명단.csv",
+              "label": "페이지에서 내보낸 합성 명단",
+              "kind": "learner_output"
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/05_교육운영/개인화_메일초안.html",
+              "label": "미리보기 후 저장한 개인화 본문",
+              "kind": "learner_output"
+            }
+          ],
+          "next": {
+            "stageId": "evaluation",
+            "description": "검토한 공지·질문과 답변을 운영 요약에 기록합니다.",
+            "files": [
+              {
+                "path": "08_실습산출물/05_AX시연/05_교육운영_내기록요약.md",
+                "label": "05_교육운영_내기록요약.md",
+                "role": "직접 운영하고 기록한 요약. 없으면 운영 사실을 추정하지 않음",
+                "required": false,
+                "kind": "learner_output"
+              }
+            ]
+          },
+          "screenshotIds": [
+            "05_Windows_엑셀멀티메일_수신자.png",
+            "05_Windows_엑셀멀티메일_본문.png"
+          ],
+          "screenshotSteps": {
+            "05_Windows_엑셀멀티메일_수신자.png": 2,
+            "05_Windows_엑셀멀티메일_본문.png": 4
+          }
+        },
+        {
+          "id": "ops-summary",
+          "title": "실제 운영 JSON 요약 요청문",
+          "kind": "prompt",
+          "targetApp": "Windows ChatGPT 앱 또는 웹",
+          "inputs": [
+            {
+              "path": "08_실습산출물/05_AX시연/05_교육운영_내기록.json",
+              "label": "05_교육운영_내기록.json",
+              "role": "운영 화면에서 직접 내보낸 JSON을 이 이름으로 저장",
+              "required": true,
+              "kind": "learner_output",
+              "filename": "05_교육운영_내기록.json"
+            },
+            {
+              "path": "12_시연/05_교육운영/02_준비자료/06_운영기록_요약양식.md",
+              "label": "06_운영기록_요약양식.md",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "06_운영기록_요약양식.md"
+            }
+          ],
+          "attachSteps": [
+            "Windows 파일 탐색기에서 HRDLecture-Kyowon 폴더를 엽니다. 아래 경로와 실제 파일명을 확인합니다.",
+            "ChatGPT 새 대화에서 첨부 메뉴를 열고 필수 파일을 선택합니다. 앞 단계 내 결과가 있으면 그 파일을, 없으면 표시된 제공 예시를 선택합니다.",
+            "첨부된 파일명을 확인한 뒤 요청문을 복사합니다. AI가 읽은 파일과 누락 자료를 먼저 확인하고 결과를 저장합니다."
+          ],
+          "promptKey": "ops-summary",
+          "promptSource": "12_시연/05_교육운영/03_AI요청문.md",
+          "promptBlockIndex": 2,
+          "checks": [
+            "진행자·참여자 화면에서 같은 자료와 공지가 열리는지 확인합니다.",
+            "실제 운영 기록과 화면 미리보기 예시를 구분합니다."
+          ],
+          "outputs": [
+            {
+              "path": "08_실습산출물/05_AX시연/05_교육운영_내기록요약.md",
+              "label": "실제 내보낸 JSON의 운영 요약",
+              "kind": "learner_output"
+            }
+          ],
+          "next": {
+            "stageId": "evaluation",
+            "description": "운영 화면에서 받은 JSON을 붙이세요. 아직 답이 없는 질문을 골라 다음 공지를 씁니다.",
+            "files": [
+              {
+                "path": "08_실습산출물/05_AX시연/05_교육운영_내기록요약.md",
+                "label": "실제 내보낸 JSON의 운영 요약",
+                "kind": "learner_output"
+              }
+            ]
+          },
+          "screenshotIds": [],
+          "promptSha256": "ef68dad04857e4344f7a87c346de417f4a1a48472537786cdc12468eb9216de5"
+        }
+      ]
+    },
+    "evaluation": {
+      "title": "교육 결과분석",
+      "practices": [
+        {
+          "id": "reaction",
+          "title": "반응과 원문 분석 요청문",
+          "kind": "prompt",
+          "targetApp": "Windows ChatGPT 앱 또는 웹",
+          "inputs": [
+            {
+              "path": "12_시연/06_교육결과분석/02_준비자료/01_교육참여.csv",
+              "label": "01_교육참여.csv",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "01_교육참여.csv"
+            },
+            {
+              "path": "12_시연/06_교육결과분석/02_준비자료/02_교육후_설문.csv",
+              "label": "02_교육후_설문.csv",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "02_교육후_설문.csv"
+            },
+            {
+              "path": "12_시연/06_교육결과분석/02_준비자료/07_변수와분석기준.md",
+              "label": "07_변수와분석기준.md",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "07_변수와분석기준.md"
+            },
+            {
+              "path": "12_시연/06_교육결과분석/06_분석실행.py",
+              "label": "06_분석실행.py",
+              "role": "원자료를 보존하며 실행할 분석 코드",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "06_분석실행.py"
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/05_교육운영_내기록요약.md",
+              "label": "05_교육운영_내기록요약.md",
+              "role": "직접 운영하고 기록한 요약. 없으면 운영 사실을 추정하지 않음",
+              "required": false,
+              "kind": "learner_output",
+              "filename": "05_교육운영_내기록요약.md"
+            },
+            {
+              "path": "12_시연/03_교육과정설계/04_완성자료/01_교육과정_설계안.md",
+              "label": "01_교육과정_설계안.md",
+              "role": "운영 요약이 없을 때 사용할 평가 질문",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "01_교육과정_설계안.md"
+            }
+          ],
+          "attachSteps": [
+            "Windows 파일 탐색기에서 HRDLecture-Kyowon 폴더를 엽니다. 아래 경로와 실제 파일명을 확인합니다.",
+            "ChatGPT 새 대화에서 첨부 메뉴를 열고 필수 파일을 선택합니다. 앞 단계 내 결과가 있으면 그 파일을, 없으면 표시된 제공 예시를 선택합니다.",
+            "첨부된 파일명을 확인한 뒤 요청문을 복사합니다. AI가 읽은 파일과 누락 자료를 먼저 확인하고 결과를 저장합니다."
+          ],
+          "promptKey": "reaction",
+          "promptSource": "12_시연/06_교육결과분석/03_AI요청문.md",
+          "promptBlockIndex": 0,
+          "checks": [
+            "표본·결측·분모·단위와 결과 파일의 해당 행을 함께 확인합니다.",
+            "모델 점수·통계적 비교·확인된 사실·개선 제안을 구분합니다."
+          ],
+          "outputs": [
+            {
+              "path": "08_실습산출물/05_AX시연/06_reaction_<실행ID>/01_평가요약.json",
+              "label": "reaction 실행의 평가 요약",
+              "kind": "learner_output",
+              "required": true,
+              "role": "<실행ID>는 실제 생성된 고유 폴더의 ID로 바꿉니다. 기존 실행 폴더를 다시 쓰지 않습니다."
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/06_reaction_<실행ID>/03_반응_문항별집계.csv",
+              "label": "reaction 문항별 집계",
+              "kind": "learner_output",
+              "required": true
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/06_reaction_<실행ID>/04_반응_원문검토초안.csv",
+              "label": "코드가 만든 반응 원문 검토 초안",
+              "kind": "learner_output",
+              "required": true,
+              "role": "원본을 보존합니다. 실행기록의 해시는 이 코드 산출물에 해당합니다."
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/06_reaction_<실행ID>/04_반응_원문검토.csv",
+              "label": "사람이 검토한 분류 사본",
+              "kind": "learner_output",
+              "required": false,
+              "role": "원문과 대조해 분류를 고친 경우에만 별도 저장하고 수정 행·이유를 메모합니다."
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/06_reaction_<실행ID>/14_실제실행기록.json",
+              "label": "reaction 모드·실행 시각·출력 해시",
+              "kind": "learner_output",
+              "required": true
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/06_반응평가_내메모.md",
+              "label": "문항별 분모·원문 근거를 적은 메모",
+              "kind": "learner_output",
+              "fallbackPath": "12_시연/06_교육결과분석/04_완성자료/02_질문별_결과해설.md"
+            }
+          ],
+          "next": {
+            "stageId": "evaluation",
+            "practiceId": "improve",
+            "description": "실제로 실행한 모드의 결과 파일과 검토 메모를 개선안 작성에 첨부합니다. <실행ID>는 실제 생성된 고유 폴더의 ID로 바꿉니다. 기존 실행 폴더를 다시 쓰지 않습니다.",
+            "files": [
+              {
+                "path": "08_실습산출물/05_AX시연/06_reaction_<실행ID>/01_평가요약.json",
+                "label": "reaction 실행의 평가 요약",
+                "kind": "learner_output",
+                "required": true,
+                "role": "<실행ID>는 실제 생성된 고유 폴더의 ID로 바꿉니다. 기존 실행 폴더를 다시 쓰지 않습니다."
+              },
+              {
+                "path": "08_실습산출물/05_AX시연/06_reaction_<실행ID>/03_반응_문항별집계.csv",
+                "label": "reaction 문항별 집계",
+                "kind": "learner_output",
+                "required": true
+              },
+              {
+                "path": "08_실습산출물/05_AX시연/06_reaction_<실행ID>/04_반응_원문검토초안.csv",
+                "label": "코드가 만든 반응 원문 검토 초안",
+                "kind": "learner_output",
+                "required": true,
+                "role": "원본을 보존합니다. 실행기록의 해시는 이 코드 산출물에 해당합니다."
+              },
+              {
+                "path": "08_실습산출물/05_AX시연/06_reaction_<실행ID>/04_반응_원문검토.csv",
+                "label": "사람이 검토한 분류 사본",
+                "kind": "learner_output",
+                "required": false,
+                "role": "원문과 대조해 분류를 고친 경우에만 별도 저장하고 수정 행·이유를 메모합니다."
+              },
+              {
+                "path": "08_실습산출물/05_AX시연/06_reaction_<실행ID>/14_실제실행기록.json",
+                "label": "reaction 모드·실행 시각·출력 해시",
+                "kind": "learner_output",
+                "required": true
+              },
+              {
+                "path": "08_실습산출물/05_AX시연/06_반응평가_내메모.md",
+                "label": "문항별 분모·원문 근거를 적은 메모",
+                "kind": "learner_output",
+                "fallbackPath": "12_시연/06_교육결과분석/04_완성자료/02_질문별_결과해설.md"
+              }
+            ]
+          },
+          "screenshotIds": [],
+          "promptSha256": "83fb97b1d82e4da5a7d186cd65257b7e5b0e1b085b39fbf4e15284ccea4b47eb"
+        },
+        {
+          "id": "reaction-win",
+          "title": "반응 분석",
+          "kind": "command",
+          "targetApp": "Windows PowerShell",
+          "inputs": [
+            {
+              "path": "12_시연/06_교육결과분석/06_분석실행.py",
+              "label": "06_분석실행.py",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "06_분석실행.py"
+            },
+            {
+              "path": "12_시연/06_교육결과분석/02_준비자료/01_교육참여.csv",
+              "label": "01_교육참여.csv",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "01_교육참여.csv"
+            },
+            {
+              "path": "12_시연/06_교육결과분석/02_준비자료/02_교육후_설문.csv",
+              "label": "02_교육후_설문.csv",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "02_교육후_설문.csv"
+            }
+          ],
+          "attachSteps": [
+            "Windows VS Code에서 HRDLecture-Kyowon 폴더를 열고 저장소 루트를 작업 폴더로 설정합니다.",
+            "입력 위치를 확인합니다. PowerShell 명령과 Codex 입력창 명령을 구분합니다.",
+            "새 출력 폴더와 실제 종료 상태를 확인하고 결과 파일을 다음 검토에 사용합니다."
+          ],
+          "promptKey": "reaction-win",
+          "promptSource": "12_시연/06_교육결과분석/05_직접실행하기.md",
+          "checks": [
+            "실행한 명령·입력 파일·종료 상태를 확인합니다."
+          ],
+          "outputs": [
+            {
+              "path": "08_실습산출물/05_AX시연/06_reaction_<새실행ID>/",
+              "label": "해당 실행의 JSON·CSV 결과 폴더",
+              "kind": "learner_output"
+            }
+          ],
+          "next": {
+            "stageId": "evaluation",
+            "description": "저장소 루트의 .venv-ax에 분석 패키지를 준비한 뒤 실행합니다. 가상환경의 Python을 직접 사용합니다. 실행 후 $out의 01_평가요약.json에서 응답자 수와 진행 속도 점수를 확인합니다.",
+            "files": [
+              {
+                "path": "08_실습산출물/05_AX시연/06_reaction_<새실행ID>/",
+                "label": "해당 실행의 JSON·CSV 결과 폴더",
+                "kind": "learner_output"
+              }
+            ]
+          },
+          "screenshotIds": []
+        },
+        {
+          "id": "quant",
+          "title": "행동·생산성 분석 요청문",
+          "kind": "prompt",
+          "targetApp": "Windows ChatGPT 앱 또는 웹",
+          "inputs": [
+            {
+              "path": "12_시연/06_교육결과분석/02_준비자료/01_교육참여.csv",
+              "label": "01_교육참여.csv",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "01_교육참여.csv"
+            },
+            {
+              "path": "12_시연/06_교육결과분석/02_준비자료/03_다면평가.csv",
+              "label": "03_다면평가.csv",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "03_다면평가.csv"
+            },
+            {
+              "path": "12_시연/06_교육결과분석/02_준비자료/04_행동점수_패널.csv",
+              "label": "04_행동점수_패널.csv",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "04_행동점수_패널.csv"
+            },
+            {
+              "path": "12_시연/06_교육결과분석/02_준비자료/05_팀업무지표_패널.csv",
+              "label": "05_팀업무지표_패널.csv",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "05_팀업무지표_패널.csv"
+            },
+            {
+              "path": "12_시연/06_교육결과분석/02_준비자료/06_사전명부_분석용.csv",
+              "label": "06_사전명부_분석용.csv",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "06_사전명부_분석용.csv"
+            },
+            {
+              "path": "12_시연/06_교육결과분석/02_준비자료/07_변수와분석기준.md",
+              "label": "07_변수와분석기준.md",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "07_변수와분석기준.md"
+            },
+            {
+              "path": "12_시연/06_교육결과분석/06_분석실행.py",
+              "label": "06_분석실행.py",
+              "role": "고정된 seed·매칭 규칙으로 실행할 코드",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "06_분석실행.py"
+            }
+          ],
+          "attachSteps": [
+            "Windows 파일 탐색기에서 HRDLecture-Kyowon 폴더를 엽니다. 아래 경로와 실제 파일명을 확인합니다.",
+            "ChatGPT 새 대화에서 첨부 메뉴를 열고 필수 파일을 선택합니다. 앞 단계 내 결과가 있으면 그 파일을, 없으면 표시된 제공 예시를 선택합니다.",
+            "첨부된 파일명을 확인한 뒤 요청문을 복사합니다. AI가 읽은 파일과 누락 자료를 먼저 확인하고 결과를 저장합니다."
+          ],
+          "promptKey": "quant",
+          "promptSource": "12_시연/06_교육결과분석/03_AI요청문.md",
+          "promptBlockIndex": 1,
+          "checks": [
+            "표본·결측·분모·단위와 결과 파일의 해당 행을 함께 확인합니다.",
+            "모델 점수·통계적 비교·확인된 사실·개선 제안을 구분합니다."
+          ],
+          "outputs": [
+            {
+              "path": "08_실습산출물/05_AX시연/06_quant_<실행ID>/01_평가요약.json",
+              "label": "quant 실행의 평가 요약",
+              "kind": "learner_output",
+              "required": true,
+              "role": "<실행ID>는 실제 생성된 고유 폴더의 ID로 바꿉니다. 기존 실행 폴더를 다시 쓰지 않습니다."
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/06_quant_<실행ID>/08_질문별_변화차이.csv",
+              "label": "행동·시간·품질의 변화 차이",
+              "kind": "learner_output",
+              "required": true
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/06_quant_<실행ID>/14_실제실행기록.json",
+              "label": "quant 모드·실행 시각·출력 해시",
+              "kind": "learner_output",
+              "required": true
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/06_행동생산성_내메모.md",
+              "label": "표본·추정치·단위·구간·해석 조건",
+              "kind": "learner_output",
+              "fallbackPath": "12_시연/06_교육결과분석/04_완성자료/02_질문별_결과해설.md"
+            }
+          ],
+          "next": {
+            "stageId": "evaluation",
+            "practiceId": "improve",
+            "description": "실제로 실행한 모드의 결과 파일과 검토 메모를 개선안 작성에 첨부합니다. <실행ID>는 실제 생성된 고유 폴더의 ID로 바꿉니다. 기존 실행 폴더를 다시 쓰지 않습니다.",
+            "files": [
+              {
+                "path": "08_실습산출물/05_AX시연/06_quant_<실행ID>/01_평가요약.json",
+                "label": "quant 실행의 평가 요약",
+                "kind": "learner_output",
+                "required": true,
+                "role": "<실행ID>는 실제 생성된 고유 폴더의 ID로 바꿉니다. 기존 실행 폴더를 다시 쓰지 않습니다."
+              },
+              {
+                "path": "08_실습산출물/05_AX시연/06_quant_<실행ID>/08_질문별_변화차이.csv",
+                "label": "행동·시간·품질의 변화 차이",
+                "kind": "learner_output",
+                "required": true
+              },
+              {
+                "path": "08_실습산출물/05_AX시연/06_quant_<실행ID>/14_실제실행기록.json",
+                "label": "quant 모드·실행 시각·출력 해시",
+                "kind": "learner_output",
+                "required": true
+              },
+              {
+                "path": "08_실습산출물/05_AX시연/06_행동생산성_내메모.md",
+                "label": "표본·추정치·단위·구간·해석 조건",
+                "kind": "learner_output",
+                "fallbackPath": "12_시연/06_교육결과분석/04_완성자료/02_질문별_결과해설.md"
+              }
+            ]
+          },
+          "screenshotIds": [],
+          "promptSha256": "b8dd3db5a021c02d7afd80eb0ffe9212d9df37d9200b0e74a91162f3634fed71"
+        },
+        {
+          "id": "ax-cluster-python",
+          "title": "저장한 E5 벡터로 후기 군집 재현",
+          "kind": "python",
+          "targetApp": "Windows VS Code · Python",
+          "inputs": [
+            {
+              "path": "12_시연/06_교육결과분석/02_준비자료/02_교육후_설문.csv",
+              "label": "02_교육후_설문.csv",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "02_교육후_설문.csv"
+            },
+            {
+              "path": "12_시연/06_교육결과분석/15_후기프로파일/05_문장별모델값.json",
+              "label": "05_문장별모델값.json",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "05_문장별모델값.json"
+            }
+          ],
+          "attachSteps": [
+            "Windows VS Code에서 HRDLecture-Kyowon 폴더를 열고 저장소 루트를 작업 폴더로 설정합니다.",
+            "입력 위치를 확인합니다. PowerShell 명령과 Codex 입력창 명령을 구분합니다.",
+            "새 출력 폴더와 실제 종료 상태를 확인하고 결과 파일을 다음 검토에 사용합니다."
+          ],
+          "promptKey": "ax-cluster-python",
+          "promptSource": "12_시연/06_교육결과분석/15_후기프로파일/09_임베딩군집_스니펫.py",
+          "checks": [
+            "실행한 명령·입력 파일·종료 상태를 확인합니다."
+          ],
+          "outputs": [
+            {
+              "path": "08_실습산출물/05_AX시연/후기군집실습/문장별_군집.csv",
+              "label": "직접 실행한 후기 군집 결과",
+              "kind": "learner_output"
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/후기군집실습/군집시각화.json",
+              "label": "직접 실행한 후기 군집 결과",
+              "kind": "learner_output"
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/후기군집실습/군집도.svg",
+              "label": "직접 실행한 후기 군집 결과",
+              "kind": "learner_output"
+            }
+          ],
+          "next": {
+            "stageId": "evaluation",
+            "description": "저장소를 작업 폴더로 열고 Python 파일을 실행합니다. 다운로드 실습은 설문 CSV·벡터 JSON과 코드를 같은 작업 폴더에 둡니다. 출력한 군집도.svg를 열고 문장별_군집.csv에서 대표 원문·응답 ID를 골라 다음 기수 개선안에 옮깁니다.",
+            "files": [
+              {
+                "path": "08_실습산출물/05_AX시연/후기군집실습/문장별_군집.csv",
+                "label": "직접 실행한 후기 군집 결과",
+                "kind": "learner_output"
+              },
+              {
+                "path": "08_실습산출물/05_AX시연/후기군집실습/군집시각화.json",
+                "label": "직접 실행한 후기 군집 결과",
+                "kind": "learner_output"
+              },
+              {
+                "path": "08_실습산출물/05_AX시연/후기군집실습/군집도.svg",
+                "label": "직접 실행한 후기 군집 결과",
+                "kind": "learner_output"
+              }
+            ]
+          },
+          "screenshotIds": [
+            "15_VS코드_후기군집_파일참조.png",
+            "06_Windows_터미널_후기군집실행.png",
+            "17_윈도우_후기군집_결과확인.png"
+          ],
+          "screenshotSteps": {
+            "15_VS코드_후기군집_파일참조.png": 2,
+            "06_Windows_터미널_후기군집실행.png": 4,
+            "17_윈도우_후기군집_결과확인.png": 4
+          }
+        },
+        {
+          "id": "ax-profile",
+          "title": "후기 프로파일 검토와 30일 후속 조치",
+          "kind": "prompt",
+          "targetApp": "Windows ChatGPT 앱 또는 웹",
+          "inputs": [
+            {
+              "path": "12_시연/06_교육결과분석/15_후기프로파일/02_분석요약.json",
+              "label": "02_분석요약.json",
+              "role": "저장된 후기 분석 요약",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "02_분석요약.json"
+            },
+            {
+              "path": "12_시연/06_교육결과분석/15_후기프로파일/03_후기별결과.csv",
+              "label": "03_후기별결과.csv",
+              "role": "후기 원문과 문장별 모델 결과",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "03_후기별결과.csv"
+            },
+            {
+              "path": "12_시연/06_교육결과분석/02_준비자료/02_교육후_설문.csv",
+              "label": "02_교육후_설문.csv",
+              "role": "응답번호로 원문과 결측을 대조",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "02_교육후_설문.csv"
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/05_교육운영_내기록요약.md",
+              "label": "05_교육운영_내기록요약.md",
+              "role": "직접 운영하고 기록한 요약. 없으면 운영 사실을 추정하지 않음",
+              "required": false,
+              "kind": "learner_output",
+              "filename": "05_교육운영_내기록요약.md"
+            },
+            {
+              "path": "12_시연/03_교육과정설계/04_완성자료/01_교육과정_설계안.md",
+              "label": "01_교육과정_설계안.md",
+              "role": "학습 활동과 개선 후보 대조",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "01_교육과정_설계안.md"
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/후기군집실습/문장별_군집.csv",
+              "label": "문장별_군집.csv",
+              "role": "군집 코드를 직접 실행했다면 추가할 결과",
+              "required": false,
+              "kind": "learner_output",
+              "filename": "문장별_군집.csv"
+            }
+          ],
+          "attachSteps": [
+            "Windows 파일 탐색기에서 HRDLecture-Kyowon 폴더를 엽니다. 아래 경로와 실제 파일명을 확인합니다.",
+            "ChatGPT 새 대화에서 첨부 메뉴를 열고 필수 파일을 선택합니다. 앞 단계 내 결과가 있으면 그 파일을, 없으면 표시된 제공 예시를 선택합니다.",
+            "첨부된 파일명을 확인한 뒤 요청문을 복사합니다. AI가 읽은 파일과 누락 자료를 먼저 확인하고 결과를 저장합니다."
+          ],
+          "promptKey": "ax-profile",
+          "promptSource": "12_시연/06_교육결과분석/15_후기프로파일/00_읽기안내.md",
+          "promptBlockIndex": 0,
+          "checks": [
+            "표본·결측·분모·단위와 결과 파일의 해당 행을 함께 확인합니다.",
+            "모델 점수·통계적 비교·확인된 사실·개선 제안을 구분합니다."
+          ],
+          "outputs": [
+            {
+              "path": "08_실습산출물/05_AX시연/06_후기개선_내검토.md",
+              "label": "원문과 운영·설계를 연결한 개선 후보",
+              "kind": "learner_output"
+            }
+          ],
+          "next": {
+            "stageId": "evaluation",
+            "description": "대표 원문과 반대 의견을 대조한 검토를 평가 개선안 작성에 넘깁니다.",
+            "files": [
+              {
+                "path": "08_실습산출물/05_AX시연/06_후기개선_내검토.md",
+                "label": "원문과 운영·설계를 연결한 개선 후보",
+                "kind": "learner_output"
+              }
+            ],
+            "practiceId": "improve"
+          },
+          "screenshotIds": [],
+          "promptSha256": "b8564c2629dd051fa9af5b8c5e5cdee41030075e5170bcc6f29abcfe9817ca95"
+        },
+        {
+          "id": "profile-followup",
+          "title": "평가 요청문의 후기 검토",
+          "kind": "prompt",
+          "category": "원문 검토·수정",
+          "targetApp": "Windows ChatGPT 앱 또는 웹",
+          "inputs": [
+            {
+              "path": "12_시연/06_교육결과분석/15_후기프로파일/02_분석요약.json",
+              "label": "02_분석요약.json",
+              "role": "저장된 후기 분석 요약",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "02_분석요약.json"
+            },
+            {
+              "path": "12_시연/06_교육결과분석/15_후기프로파일/03_후기별결과.csv",
+              "label": "03_후기별결과.csv",
+              "role": "후기 원문과 문장별 모델 결과",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "03_후기별결과.csv"
+            },
+            {
+              "path": "12_시연/06_교육결과분석/02_준비자료/02_교육후_설문.csv",
+              "label": "02_교육후_설문.csv",
+              "role": "응답번호로 원문과 결측을 대조",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "02_교육후_설문.csv"
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/05_교육운영_내기록요약.md",
+              "label": "05_교육운영_내기록요약.md",
+              "role": "직접 운영하고 기록한 요약. 없으면 운영 사실을 추정하지 않음",
+              "required": false,
+              "kind": "learner_output",
+              "filename": "05_교육운영_내기록요약.md"
+            },
+            {
+              "path": "12_시연/03_교육과정설계/04_완성자료/01_교육과정_설계안.md",
+              "label": "01_교육과정_설계안.md",
+              "role": "학습 활동과 개선 후보 대조",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "01_교육과정_설계안.md"
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/후기군집실습/문장별_군집.csv",
+              "label": "문장별_군집.csv",
+              "role": "군집 코드를 직접 실행했다면 추가할 결과",
+              "required": false,
+              "kind": "learner_output",
+              "filename": "문장별_군집.csv"
+            }
+          ],
+          "attachSteps": [
+            "Windows 파일 탐색기에서 HRDLecture-Kyowon 폴더를 엽니다. 아래 경로와 실제 파일명을 확인합니다.",
+            "ChatGPT 새 대화에서 첨부 메뉴를 열고 필수 파일을 선택합니다. 앞 단계 내 결과가 있으면 그 파일을, 없으면 표시된 제공 예시를 선택합니다.",
+            "첨부된 파일명을 확인한 뒤 요청문을 복사합니다. AI가 읽은 파일과 누락 자료를 먼저 확인하고 결과를 저장합니다."
+          ],
+          "promptSource": "12_시연/06_교육결과분석/03_AI요청문.md",
+          "promptBlockIndex": 2,
+          "promptText": "이번 요청에서 읽을 파일을 먼저 확인해 주세요. 아래 경로는 클론한 HRDLecture-Kyowon 폴더 기준입니다. 대화에서는 해당 파일을 첨부하고, Codex에서는 같은 경로를 직접 읽어 주세요.\n- 12_시연/06_교육결과분석/15_후기프로파일/02_분석요약.json\n- 12_시연/06_교육결과분석/15_후기프로파일/03_후기별결과.csv\n- 12_시연/06_교육결과분석/02_준비자료/02_교육후_설문.csv\n- 08_실습산출물/05_AX시연/05_교육운영_내기록요약.md (앞 단계에서 직접 만든 파일; 실제로 만든 경우에만 사용)\n- 12_시연/03_교육과정설계/04_완성자료/01_교육과정_설계안.md\n- 08_실습산출물/05_AX시연/후기군집실습/문장별_군집.csv (앞 단계에서 직접 만든 파일; 실제로 만든 경우에만 사용)\n먼저 실제로 열어 읽은 파일명과 읽은 범위를 적어 주세요. 필요한 파일을 읽지 못하면 그 파일을 요청하고, 직접 만든 결과와 제공 예시를 섞어 중복 집계하지 마세요.\n\n다음 기수의 실습 방식과 현업 지원을 정하려 합니다. 첨부한 교육 후기 분석 요약·후기별 결과, 운영일지, 설계안을 읽고 개선 후보를 두 개 이내로 골라 주세요. 문장별_군집.csv가 있으면 대표문장 표시와 응답 번호로 해당 후기를 찾으세요.\n\n후보마다 대표 원문과 같은 군집의 다른 원문을 대조하세요. 무엇이 유용했고 어디서 막혔는지 나눠 읽고, 그 해석을 뒷받침하는 운영 장면이나 활동지 항목을 찾아 주세요. 같은 문장이 여러 번 나왔다면 서로 다른 문장 수와 응답 건수를 함께 쓰세요. 인용문은 원문 그대로 옮기세요.\n\n표에는 근거 응답 번호와 원문, 운영·설계 근거, 바꿀 일, 맡을 역할, 30일 후 확인할 지표, 현업에 더 물을 점을 넣어 주세요. 이미 확인한 사실과 다음 회차의 제안을 구분하세요. 해석은 후기에서 확인되는 학습 경험과 업무 조건으로 한정하고, 최종보고서에 옮길 개선안은 짧은 명사형으로 써 주세요.\n\n검토표는 08_실습산출물/05_AX시연/06_후기개선_내검토.md로 저장할 수 있게 제공해 주세요.",
+          "checks": [
+            "표본·결측·분모·단위와 결과 파일의 해당 행을 함께 확인합니다.",
+            "모델 점수·통계적 비교·확인된 사실·개선 제안을 구분합니다."
+          ],
+          "outputs": [
+            {
+              "path": "08_실습산출물/05_AX시연/06_후기개선_내검토.md",
+              "label": "원문과 운영·설계를 연결한 개선 후보",
+              "kind": "learner_output"
+            }
+          ],
+          "next": {
+            "stageId": "evaluation",
+            "description": "대표 원문과 반대 의견을 대조한 검토를 평가 개선안 작성에 넘깁니다.",
+            "files": [
+              {
+                "path": "08_실습산출물/05_AX시연/06_후기개선_내검토.md",
+                "label": "원문과 운영·설계를 연결한 개선 후보",
+                "kind": "learner_output"
+              }
+            ],
+            "practiceId": "improve"
+          },
+          "screenshotIds": [],
+          "promptSha256": "f672f9f405459f4fe6e0b7b9860c847d5d59cfd503513ab62423e9b9c4ddb4a6",
+          "relatedPracticeId": "ax-profile"
+        },
+        {
+          "id": "evaluation-handoff",
+          "title": "평가 자료의 범위를 구분하고 다음 기수 개선안 작성",
+          "kind": "prompt",
+          "targetApp": "Windows ChatGPT 앱 또는 웹",
+          "inputs": [
+            {
+              "path": "12_시연/06_교육결과분석/04_완성자료/01_평가요약.json",
+              "label": "01_평가요약.json",
+              "role": "본 과정의 240팀 분석 결과",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "01_평가요약.json"
+            },
+            {
+              "path": "12_시연/06_교육결과분석/02_준비자료/02_교육후_설문.csv",
+              "label": "02_교육후_설문.csv",
+              "role": "본 과정의 72명 응답 원문",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "02_교육후_설문.csv"
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/05_교육운영_내기록요약.md",
+              "label": "05_교육운영_내기록요약.md",
+              "role": "내 운영 기록",
+              "required": true,
+              "kind": "learner_output",
+              "fallbackPath": "12_시연/07_결과보고/02_준비자료/03_교육운영_요약.json",
+              "filename": "05_교육운영_내기록요약.md"
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/06_평가방법/평가_집계요약.json",
+              "label": "평가_집계요약.json",
+              "role": "브라우저 6명 예제를 직접 내보낸 경우에만 추가",
+              "required": false,
+              "kind": "learner_output",
+              "filename": "평가_집계요약.json"
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/06_평가방법/평가_응답통합.csv",
+              "label": "평가_응답통합.csv",
+              "role": "같은 브라우저 예제의 문항별 응답 통합표",
+              "required": false,
+              "kind": "learner_output",
+              "filename": "평가_응답통합.csv"
+            }
+          ],
+          "attachSteps": [
+            "Windows 파일 탐색기에서 HRDLecture-Kyowon 폴더를 엽니다. 아래 경로와 실제 파일명을 확인합니다.",
+            "ChatGPT 새 대화에서 첨부 메뉴를 열고 필수 파일을 선택합니다. 앞 단계 내 결과가 있으면 그 파일을, 없으면 표시된 제공 예시를 선택합니다.",
+            "첨부된 파일명을 확인한 뒤 요청문을 복사합니다. AI가 읽은 파일과 누락 자료를 먼저 확인하고 결과를 저장합니다."
+          ],
+          "promptSource": "12_시연/06_교육결과분석/16_평가방법_시연/01_평가방법_시연.html",
+          "promptLocator": "HTML textarea#prompt",
+          "promptText": "이번 요청에서 읽을 파일을 먼저 확인해 주세요. 아래 경로는 클론한 HRDLecture-Kyowon 폴더 기준입니다. 대화에서는 해당 파일을 첨부하고, Codex에서는 같은 경로를 직접 읽어 주세요.\n- 12_시연/06_교육결과분석/04_완성자료/01_평가요약.json\n- 12_시연/06_교육결과분석/02_준비자료/02_교육후_설문.csv\n- 08_실습산출물/05_AX시연/05_교육운영_내기록요약.md (앞 단계에서 직접 만든 파일; 아직 없으면 제공 예시 12_시연/07_결과보고/02_준비자료/03_교육운영_요약.json로 대체)\n- 08_실습산출물/05_AX시연/06_평가방법/평가_집계요약.json (앞 단계에서 직접 만든 파일; 실제로 만든 경우에만 사용)\n- 08_실습산출물/05_AX시연/06_평가방법/평가_응답통합.csv (앞 단계에서 직접 만든 파일; 실제로 만든 경우에만 사용)\n먼저 실제로 열어 읽은 파일명과 읽은 범위를 적어 주세요. 필요한 파일을 읽지 못하면 그 파일을 요청하고, 직접 만든 결과와 제공 예시를 섞어 중복 집계하지 마세요.\n\n600건 STM 사례는 이번 입력에 포함되지 않았다면 분석한 것으로 쓰지 말고 별도 선택 실습으로 남겨 주세요. 개선안은 08_실습산출물/05_AX시연/06_평가개선_내메모.md로 저장할 수 있게 제공해 주세요.\n\n첨부한 평가 요약 JSON, 후기 원문, 운영일지로 다음 기수 개선안을 작성해 주세요. 브라우저의 6명 예제, 팀장 과정 결과, STM 분석용 600건 사례를 구분해 주세요.\n각 개선안에는 관찰 내용, 근거 파일과 행, 해석 범위, 바꿀 활동, 담당자, 다음 회차 확인 지표를 적어 주세요.\n설문 수치에는 유효응답 분모를 붙이고, 후기에는 원문과 모델 점수를 구분해 주세요. 보고 시간과 오류율의 비교 결과에는 표본, 구간, 교육 전 두 집단의 차이를 함께 적어 주세요.\n자료에 없거나 점검이 필요한 항목은 확인 필요로 표시해 주세요.",
+          "checks": [
+            "브라우저 6명 예제·본 과정 응답과 팀 자료·600건 선택 사례의 분모를 합치지 않습니다.",
+            "직접 내보낸 자료만 사용하고 파일에 없는 운영 장면은 확인 필요로 남깁니다."
+          ],
+          "outputs": [
+            {
+              "path": "08_실습산출물/05_AX시연/06_평가개선_내메모.md",
+              "label": "담당 역할·시점·재확인 지표를 적은 개선안",
+              "kind": "learner_output",
+              "fallbackPath": "12_시연/06_교육결과분석/04_완성자료/02_질문별_결과해설.md"
+            }
+          ],
+          "next": {
+            "stageId": "report",
+            "description": "표본 범위와 근거를 확인한 개선 메모를 최종보고서에 첨부합니다.",
+            "files": [
+              {
+                "path": "08_실습산출물/05_AX시연/06_평가개선_내메모.md",
+                "label": "담당 역할·시점·재확인 지표를 적은 개선안",
+                "kind": "learner_output",
+                "fallbackPath": "12_시연/06_교육결과분석/04_완성자료/02_질문별_결과해설.md"
+              }
+            ]
+          },
+          "screenshotIds": [],
+          "promptSha256": "614e512d81edb53b2d0f961edfd423ff6b167fe82ab75637c6370ca67d6c5bce",
+          "promptElementId": "prompt",
+          "promptBlockIndex": 0
+        },
+        {
+          "id": "improve",
+          "title": "평가 결과에서 개선안 작성",
+          "kind": "prompt",
+          "targetApp": "Windows ChatGPT 앱 또는 웹",
+          "inputs": [
+            {
+              "path": "08_실습산출물/05_AX시연/06_반응평가_내메모.md",
+              "label": "06_반응평가_내메모.md",
+              "role": "반응 분석 해석 메모",
+              "required": true,
+              "kind": "learner_output",
+              "fallbackPath": "12_시연/06_교육결과분석/04_완성자료/02_질문별_결과해설.md",
+              "filename": "06_반응평가_내메모.md"
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/06_행동생산성_내메모.md",
+              "label": "06_행동생산성_내메모.md",
+              "role": "행동·생산성 분석 해석 메모",
+              "required": true,
+              "kind": "learner_output",
+              "fallbackPath": "12_시연/06_교육결과분석/04_완성자료/02_질문별_결과해설.md",
+              "filename": "06_행동생산성_내메모.md"
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/06_후기개선_내검토.md",
+              "label": "06_후기개선_내검토.md",
+              "role": "대표 후기와 반대 의견을 대조한 내 검토",
+              "required": false,
+              "kind": "learner_output",
+              "filename": "06_후기개선_내검토.md"
+            },
+            {
+              "path": "12_시연/06_교육결과분석/15_후기프로파일/03_후기별결과.csv",
+              "label": "03_후기별결과.csv",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "03_후기별결과.csv"
+            },
+            {
+              "path": "12_시연/03_교육과정설계/04_완성자료/01_교육과정_설계안.md",
+              "label": "01_교육과정_설계안.md",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "01_교육과정_설계안.md"
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/05_교육운영_내기록요약.md",
+              "label": "05_교육운영_내기록요약.md",
+              "role": "직접 운영하고 기록한 요약. 없으면 운영 사실을 추정하지 않음",
+              "required": false,
+              "kind": "learner_output",
+              "filename": "05_교육운영_내기록요약.md"
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/06_reaction_<실행ID>/01_평가요약.json",
+              "label": "내 reaction 실행 요약",
+              "kind": "learner_output",
+              "required": false,
+              "role": "reaction을 실행했다면 실제 폴더의 파일을 첨부합니다. 미실행한 경우에만 제공 예시를 사용합니다.",
+              "fallbackPath": "12_시연/06_교육결과분석/04_완성자료/01_평가요약.json"
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/06_reaction_<실행ID>/04_반응_원문검토.csv",
+              "label": "내 반응 원문 검토 사본",
+              "kind": "learner_output",
+              "required": false,
+              "role": "사람이 분류를 고친 사본이 있으면 이 파일을 우선 첨부합니다. 없으면 같은 실행 폴더의 초안을 사용합니다."
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/06_reaction_<실행ID>/04_반응_원문검토초안.csv",
+              "label": "내 reaction 검토 초안",
+              "kind": "learner_output",
+              "required": false,
+              "role": "검토 사본이 없을 때 첨부합니다. reaction을 미실행한 경우에만 제공 초안을 사용합니다.",
+              "fallbackPath": "12_시연/06_교육결과분석/04_완성자료/04_반응_원문검토초안.csv"
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/06_reaction_<실행ID>/14_실제실행기록.json",
+              "label": "내 reaction 실행 기록",
+              "kind": "learner_output",
+              "required": false,
+              "role": "직접 실행한 경우에 첨부합니다. 검토 사본의 수정 이력은 해석 메모에서 따로 확인합니다."
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/06_quant_<실행ID>/01_평가요약.json",
+              "label": "내 quant 실행 요약",
+              "kind": "learner_output",
+              "required": false,
+              "role": "quant를 실행했다면 실제 폴더의 파일을 첨부합니다. 미실행한 경우에만 제공 예시를 사용합니다.",
+              "fallbackPath": "12_시연/06_교육결과분석/04_완성자료/01_평가요약.json"
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/06_quant_<실행ID>/08_질문별_변화차이.csv",
+              "label": "내 quant 변화 차이",
+              "kind": "learner_output",
+              "required": false,
+              "role": "quant를 실행했다면 실제 폴더의 파일을 첨부합니다. 미실행한 경우에만 제공 예시를 사용합니다.",
+              "fallbackPath": "12_시연/06_교육결과분석/04_완성자료/08_질문별_변화차이.csv"
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/06_quant_<실행ID>/14_실제실행기록.json",
+              "label": "내 quant 실행 기록",
+              "kind": "learner_output",
+              "required": false,
+              "role": "직접 실행한 경우에 첨부해 모드·실행 시각·출력 해시를 확인합니다."
+            }
+          ],
+          "attachSteps": [
+            "먼저 반응·행동 분석과 후기 검토 메모를 엽니다. 메모에 적은 실행 ID와 결과 폴더를 확인합니다.",
+            "직접 실행한 모드의 JSON·CSV·14_실제실행기록.json을 함께 선택합니다. 반응 분류 검토 사본이 있으면 초안 대신 그 사본을 사용합니다. 미실행한 모드만 제공 예시로 대체합니다.",
+            "같은 01_평가요약.json이 둘이면 실제 폴더와 execution_mode/mode로 구분합니다. 앱에서 구분이 어려우면 폴더명 접두어를 붙인 첨부용 사본을 만들고 원본 경로 대응을 메모합니다.",
+            "요청문을 붙여넣고 계산 결과·사람이 고친 분류·제안할 조치를 구분해 검토합니다."
+          ],
+          "promptKey": "improve",
+          "promptSource": "12_시연/06_교육결과분석/03_AI요청문.md",
+          "promptBlockIndex": 3,
+          "checks": [
+            "표본·결측·분모·단위와 결과 파일의 해당 행을 함께 확인합니다.",
+            "모델 점수·통계적 비교·확인된 사실·개선 제안을 구분합니다."
+          ],
+          "outputs": [
+            {
+              "path": "08_실습산출물/05_AX시연/06_평가개선_내메모.md",
+              "label": "담당 역할·시점·재확인 지표를 적은 개선안",
+              "kind": "learner_output",
+              "fallbackPath": "12_시연/06_교육결과분석/04_완성자료/02_질문별_결과해설.md"
+            }
+          ],
+          "next": {
+            "stageId": "report",
+            "description": "개선 메모와 실제 실행한 모드의 근거 파일을 최종보고에 다시 첨부합니다. 메모에 실행 ID·원본 경로·첨부용 사본의 대응을 남깁니다.",
+            "files": [
+              {
+                "path": "08_실습산출물/05_AX시연/06_평가개선_내메모.md",
+                "label": "담당 역할·시점·재확인 지표를 적은 개선안",
+                "kind": "learner_output",
+                "fallbackPath": "12_시연/06_교육결과분석/04_완성자료/02_질문별_결과해설.md"
+              },
+              {
+                "path": "08_실습산출물/05_AX시연/06_reaction_<실행ID>/01_평가요약.json",
+                "label": "내 reaction 실행 요약",
+                "kind": "learner_output",
+                "required": false,
+                "role": "reaction을 실행했다면 실제 폴더의 파일을 첨부합니다. 미실행한 경우에만 제공 예시를 사용합니다.",
+                "fallbackPath": "12_시연/06_교육결과분석/04_완성자료/01_평가요약.json"
+              },
+              {
+                "path": "08_실습산출물/05_AX시연/06_reaction_<실행ID>/04_반응_원문검토.csv",
+                "label": "내 반응 원문 검토 사본",
+                "kind": "learner_output",
+                "required": false,
+                "role": "사람이 분류를 고친 사본이 있으면 이 파일을 우선 첨부합니다. 없으면 같은 실행 폴더의 초안을 사용합니다."
+              },
+              {
+                "path": "08_실습산출물/05_AX시연/06_reaction_<실행ID>/04_반응_원문검토초안.csv",
+                "label": "내 reaction 검토 초안",
+                "kind": "learner_output",
+                "required": false,
+                "role": "검토 사본이 없을 때 첨부합니다. reaction을 미실행한 경우에만 제공 초안을 사용합니다.",
+                "fallbackPath": "12_시연/06_교육결과분석/04_완성자료/04_반응_원문검토초안.csv"
+              },
+              {
+                "path": "08_실습산출물/05_AX시연/06_reaction_<실행ID>/14_실제실행기록.json",
+                "label": "내 reaction 실행 기록",
+                "kind": "learner_output",
+                "required": false,
+                "role": "직접 실행한 경우에 첨부합니다. 검토 사본의 수정 이력은 해석 메모에서 따로 확인합니다."
+              },
+              {
+                "path": "08_실습산출물/05_AX시연/06_quant_<실행ID>/01_평가요약.json",
+                "label": "내 quant 실행 요약",
+                "kind": "learner_output",
+                "required": false,
+                "role": "quant를 실행했다면 실제 폴더의 파일을 첨부합니다. 미실행한 경우에만 제공 예시를 사용합니다.",
+                "fallbackPath": "12_시연/06_교육결과분석/04_완성자료/01_평가요약.json"
+              },
+              {
+                "path": "08_실습산출물/05_AX시연/06_quant_<실행ID>/08_질문별_변화차이.csv",
+                "label": "내 quant 변화 차이",
+                "kind": "learner_output",
+                "required": false,
+                "role": "quant를 실행했다면 실제 폴더의 파일을 첨부합니다. 미실행한 경우에만 제공 예시를 사용합니다.",
+                "fallbackPath": "12_시연/06_교육결과분석/04_완성자료/08_질문별_변화차이.csv"
+              },
+              {
+                "path": "08_실습산출물/05_AX시연/06_quant_<실행ID>/14_실제실행기록.json",
+                "label": "내 quant 실행 기록",
+                "kind": "learner_output",
+                "required": false,
+                "role": "직접 실행한 경우에 첨부해 모드·실행 시각·출력 해시를 확인합니다."
+              }
+            ],
+            "practiceId": "report"
+          },
+          "screenshotIds": [],
+          "promptSha256": "01127f94b367fa042145b6cdf9fdd7fef3df1288eb6dcf4196162b53e2fad294"
+        },
+        {
+          "id": "rdd",
+          "title": "선택 1 · 기준점 주변의 RDD 결과",
+          "kind": "prompt",
+          "category": "선택 심화",
+          "optional": true,
+          "targetApp": "Windows ChatGPT · 제공 결과 읽기",
+          "inputs": [
+            {
+              "path": "12_시연/06_교육결과분석/06_확장사례/02_지원자800명_기준점분석/03_RDD_실습자료.csv",
+              "label": "03_RDD_실습자료.csv",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "03_RDD_실습자료.csv"
+            },
+            {
+              "path": "12_시연/06_교육결과분석/06_확장사례/02_지원자800명_기준점분석/04_RDD_변수사전.csv",
+              "label": "04_RDD_변수사전.csv",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "04_RDD_변수사전.csv"
+            },
+            {
+              "path": "12_시연/06_교육결과분석/06_확장사례/02_지원자800명_기준점분석/05_방법과출처.md",
+              "label": "05_방법과출처.md",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "05_방법과출처.md"
+            },
+            {
+              "path": "12_시연/06_교육결과분석/06_확장사례/02_지원자800명_기준점분석/08_결과/03_RDD_대역폭비교.csv",
+              "label": "03_RDD_대역폭비교.csv",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "03_RDD_대역폭비교.csv"
+            },
+            {
+              "path": "12_시연/06_교육결과분석/06_확장사례/02_지원자800명_기준점분석/08_결과/04_RDD_사전변수점검.csv",
+              "label": "04_RDD_사전변수점검.csv",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "04_RDD_사전변수점검.csv"
+            }
+          ],
+          "attachSteps": [
+            "Windows 파일 탐색기에서 HRDLecture-Kyowon 폴더를 엽니다. 아래 경로와 실제 파일명을 확인합니다.",
+            "ChatGPT 새 대화에서 첨부 메뉴를 열고 필수 파일을 선택합니다. 앞 단계 내 결과가 있으면 그 파일을, 없으면 표시된 제공 예시를 선택합니다.",
+            "첨부된 파일명을 확인한 뒤 요청문을 복사합니다. AI가 읽은 파일과 누락 자료를 먼저 확인하고 결과를 저장합니다."
+          ],
+          "promptSource": "12_시연/06_교육결과분석/06_확장사례/02_지원자800명_기준점분석/06_분석프롬프트.md",
+          "promptBlockIndex": 0,
+          "promptText": "이번 요청에서 읽을 파일을 먼저 확인해 주세요. 아래 경로는 클론한 HRDLecture-Kyowon 폴더 기준입니다. 대화에서는 해당 파일을 첨부하고, Codex에서는 같은 경로를 직접 읽어 주세요.\n- 12_시연/06_교육결과분석/06_확장사례/02_지원자800명_기준점분석/03_RDD_실습자료.csv\n- 12_시연/06_교육결과분석/06_확장사례/02_지원자800명_기준점분석/04_RDD_변수사전.csv\n- 12_시연/06_교육결과분석/06_확장사례/02_지원자800명_기준점분석/05_방법과출처.md\n- 12_시연/06_교육결과분석/06_확장사례/02_지원자800명_기준점분석/08_결과/03_RDD_대역폭비교.csv\n- 12_시연/06_교육결과분석/06_확장사례/02_지원자800명_기준점분석/08_결과/04_RDD_사전변수점검.csv\n먼저 실제로 열어 읽은 파일명과 읽은 범위를 적어 주세요. 필요한 파일을 읽지 못하면 그 파일을 요청하고, 직접 만든 결과와 제공 예시를 섞어 중복 집계하지 마세요.\n\n지원자 800명의 기준점 배정 예시를 분석하세요. 교육필요도점수>=60과 교육배정여부·교육참여여부의 일치를 확인하고 RDD 적용에 필요한 배정 조건을 설명하세요.\n\n기준점 60, 주 대역폭 12, 민감도 대역폭 8·16을 유지하세요. 삼각형 가중치의 국소선형 모형으로 양쪽 기울기를 허용하세요. 구간은 HC3 정규 근사로 명시하고 RD 편향보정에 필요한 추가 검토를 적으세요.\n\n사전 행동점수·경력의 국소 차이와 기준점 주변 인원수를 확인하세요. 정식 밀도·조작 검정, 동시 정책, 배정 준수의 추가 확인 사항을 정리하세요. 추정치는 기준점 주변 표본에 관한 국소 비교로 해석하세요.\n\n출력: 배정 규칙 / 기준점 그림 / 대역폭별 결과 / 사전 변수 / 해석조건.\n분석에는 관측 변수를 사용하고 생성식의 알려진 점프는 교수자용 비교 정보로 별도 표시하세요.",
+          "checks": [
+            "본 과정 72건 후기·240팀 자료와 별도 600건 또는 800명 사례를 섞지 않습니다.",
+            "제공 결과의 파일명과 표본을 확인한 범위에서만 해석합니다."
+          ],
+          "outputs": [
+            {
+              "path": "08_실습산출물/05_AX시연/선택심화/rdd_내검토.md",
+              "label": "선택한 방법의 근거·해석 조건·확인 질문",
+              "kind": "learner_output"
+            }
+          ],
+          "next": {
+            "stageId": "report",
+            "description": "별도 참고 사례로 표시하고 본 과정 결과와 분리해 보고합니다.",
+            "files": [
+              {
+                "path": "08_실습산출물/05_AX시연/선택심화/rdd_내검토.md",
+                "label": "선택한 방법의 근거·해석 조건·확인 질문",
+                "kind": "learner_output"
+              }
+            ]
+          },
+          "screenshotIds": [],
+          "environment": [
+            {
+              "label": "모델 재적합은 별도 선택",
+              "role": "저장된 결과 읽기에는 모델 가중치·R 패키지가 필요하지 않음",
+              "required": false,
+              "kind": "external_state"
+            }
+          ],
+          "promptSha256": "89f79048ea27f01790f05faeb66562c9f09f8ad57809823bc28014836c11ba88"
+        },
+        {
+          "id": "kote",
+          "title": "선택 2 · KOTE 정서와 원문 대조",
+          "kind": "prompt",
+          "category": "선택 심화",
+          "optional": true,
+          "targetApp": "Windows ChatGPT · 제공 결과 읽기",
+          "inputs": [
+            {
+              "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/02_교육후기.csv",
+              "label": "02_교육후기.csv",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "02_교육후기.csv"
+            },
+            {
+              "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/01_KOTE/01_KOTE_문서별결과.json",
+              "label": "01_KOTE_문서별결과.json",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "01_KOTE_문서별결과.json"
+            },
+            {
+              "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/01_KOTE/03_KOTE_실행요약.json",
+              "label": "03_KOTE_실행요약.json",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "03_KOTE_실행요약.json"
+            }
+          ],
+          "attachSteps": [
+            "Windows 파일 탐색기에서 HRDLecture-Kyowon 폴더를 엽니다. 아래 경로와 실제 파일명을 확인합니다.",
+            "ChatGPT 새 대화에서 첨부 메뉴를 열고 필수 파일을 선택합니다. 앞 단계 내 결과가 있으면 그 파일을, 없으면 표시된 제공 예시를 선택합니다.",
+            "첨부된 파일명을 확인한 뒤 요청문을 복사합니다. AI가 읽은 파일과 누락 자료를 먼저 확인하고 결과를 저장합니다."
+          ],
+          "promptSource": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/13_결과검토_프롬프트.md",
+          "promptBlockIndex": 0,
+          "promptText": "이번 요청에서 읽을 파일을 먼저 확인해 주세요. 아래 경로는 클론한 HRDLecture-Kyowon 폴더 기준입니다. 대화에서는 해당 파일을 첨부하고, Codex에서는 같은 경로를 직접 읽어 주세요.\n- 12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/02_교육후기.csv\n- 12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/01_KOTE/01_KOTE_문서별결과.json\n- 12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/01_KOTE/03_KOTE_실행요약.json\n먼저 실제로 열어 읽은 파일명과 읽은 범위를 적어 주세요. 필요한 파일을 읽지 못하면 그 파일을 요청하고, 직접 만든 결과와 제공 예시를 섞어 중복 집계하지 마세요.\n\n이번에는 원문 요청의 1번을 검토하세요. 제공하지 않은 STM 자료의 결과를 추정하지 마세요.\n\n교육 후기를 바탕으로 구성한 실습용 문장 600건입니다. 실제 계산이 끝난 자료부터 확인해 파일명과 문서 수를 적어 주세요. 다음 교육의 진행 방식과 교육 후 지원에서 무엇을 바꿀지 제안해 주세요.\n\n1. KOTE는 43개 정서와 ‘없음’의 다중 라벨 결과입니다. sigmoid 점수와 시연 기준 0.4를 확인하고 복합 정서가 나타난 문서 3개를 원문과 대조하세요. 반어·부정·개선 요청의 모호한 판단은 추가 검토로 남기세요.\n2. STM 상위 단어와 대표 원문으로 임시 토픽명을 정하세요. 토픽명, 근거 문서 ID, 대안 해석을 표로 제시하세요.\n3. 사전 AI 경험·직무·근속과 토픽 비중의 관련성을 읽으세요. 비교 방향, 기준 집단, 95% 구간, 다른 공변량의 처리, 실습 자료의 생성 규칙을 확인하세요.\n4. 별도 적합된 content·prevalence 모형의 토픽은 각 모형의 단어와 원문을 기준으로 비교하세요.\n5. K=3·4·5, 다른 초기값, 짧은 문서, 61개 어휘 사전의 영향을 검토하세요. 실행 상태와 누락 자료에 따라 해석 범위를 정하세요.\n6. 개선안을 학습 활동, 초보자 지원, 운영 절차·권한, 관리자·현업 지원, 추가 확인으로 정리하세요. 원문 근거, 담당 역할, 실행 행동, 다음 확인 지표를 연결하세요.\n\n출력: 핵심 발견 3개, 원문 대조표, 실행안 3개, 확인 질문 2개.\n수치는 첨부 결과에서 사용하고 관찰 결과와 제안을 나누어 제시하세요.",
+          "checks": [
+            "본 과정 72건 후기·240팀 자료와 별도 600건 또는 800명 사례를 섞지 않습니다.",
+            "제공 결과의 파일명과 표본을 확인한 범위에서만 해석합니다."
+          ],
+          "outputs": [
+            {
+              "path": "08_실습산출물/05_AX시연/선택심화/kote_내검토.md",
+              "label": "선택한 방법의 근거·해석 조건·확인 질문",
+              "kind": "learner_output"
+            }
+          ],
+          "next": {
+            "stageId": "report",
+            "description": "별도 참고 사례로 표시하고 본 과정 결과와 분리해 보고합니다.",
+            "files": [
+              {
+                "path": "08_실습산출물/05_AX시연/선택심화/kote_내검토.md",
+                "label": "선택한 방법의 근거·해석 조건·확인 질문",
+                "kind": "learner_output"
+              }
+            ]
+          },
+          "screenshotIds": [],
+          "environment": [
+            {
+              "label": "모델 재적합은 별도 선택",
+              "role": "저장된 결과 읽기에는 모델 가중치·R 패키지가 필요하지 않음",
+              "required": false,
+              "kind": "external_state"
+            }
+          ],
+          "promptSourceExcerpt": "교육 후기를 바탕으로 구성한 실습용 문장 600건입니다. 실제 계산이 끝난 자료부터 확인해 파일명과 문서 수를 적어 주세요. 다음 교육의 진행 방식과 교육 후 지원에서 무엇을 바꿀지 제안해 주세요.\n\n1. KOTE는 43개 정서와 ‘없음’의 다중 라벨 결과입니다. sigmoid 점수와 시연 기준 0.4를 확인하고 복합 정서가 나타난 문서 3개를 원문과 대조하세요. 반어·부정·개선 요청의 모호한 판단은 추가 검토로 남기세요.\n2. STM 상위 단어와 대표 원문으로 임시 토픽명을 정하세요. 토픽명, 근거 문서 ID, 대안 해석을 표로 제시하세요.\n3. 사전 AI 경험·직무·근속과 토픽 비중의 관련성을 읽으세요. 비교 방향, 기준 집단, 95% 구간, 다른 공변량의 처리, 실습 자료의 생성 규칙을 확인하세요.\n4. 별도 적합된 content·prevalence 모형의 토픽은 각 모형의 단어와 원문을 기준으로 비교하세요.\n5. K=3·4·5, 다른 초기값, 짧은 문서, 61개 어휘 사전의 영향을 검토하세요. 실행 상태와 누락 자료에 따라 해석 범위를 정하세요.\n6. 개선안을 학습 활동, 초보자 지원, 운영 절차·권한, 관리자·현업 지원, 추가 확인으로 정리하세요. 원문 근거, 담당 역할, 실행 행동, 다음 확인 지표를 연결하세요.\n\n출력: 핵심 발견 3개, 원문 대조표, 실행안 3개, 확인 질문 2개.\n수치는 첨부 결과에서 사용하고 관찰 결과와 제안을 나누어 제시하세요.",
+          "promptSha256": "028092f2b9ab4e19d2ee31a9f5754bc10b1425accf7d5a3ca6386bcdbbac473d"
+        },
+        {
+          "id": "stm-topics",
+          "title": "선택 3 · STM 토픽과 대표 원문",
+          "kind": "prompt",
+          "category": "선택 심화",
+          "optional": true,
+          "targetApp": "Windows ChatGPT · 제공 결과 읽기",
+          "inputs": [
+            {
+              "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/02_교육후기.csv",
+              "label": "02_교육후기.csv",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "02_교육후기.csv"
+            },
+            {
+              "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/02_STM/01_토픽_상위단어.csv",
+              "label": "01_토픽_상위단어.csv",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "01_토픽_상위단어.csv"
+            },
+            {
+              "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/02_STM/04_토픽별대표원문.csv",
+              "label": "04_토픽별대표원문.csv",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "04_토픽별대표원문.csv"
+            },
+            {
+              "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/02_STM/06_K비교_진단.csv",
+              "label": "06_K비교_진단.csv",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "06_K비교_진단.csv"
+            },
+            {
+              "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/02_STM/09_STM_실행요약.json",
+              "label": "09_STM_실행요약.json",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "09_STM_실행요약.json"
+            }
+          ],
+          "attachSteps": [
+            "Windows 파일 탐색기에서 HRDLecture-Kyowon 폴더를 엽니다. 아래 경로와 실제 파일명을 확인합니다.",
+            "ChatGPT 새 대화에서 첨부 메뉴를 열고 필수 파일을 선택합니다. 앞 단계 내 결과가 있으면 그 파일을, 없으면 표시된 제공 예시를 선택합니다.",
+            "첨부된 파일명을 확인한 뒤 요청문을 복사합니다. AI가 읽은 파일과 누락 자료를 먼저 확인하고 결과를 저장합니다."
+          ],
+          "promptSource": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/13_결과검토_프롬프트.md",
+          "promptBlockIndex": 0,
+          "promptText": "이번 요청에서 읽을 파일을 먼저 확인해 주세요. 아래 경로는 클론한 HRDLecture-Kyowon 폴더 기준입니다. 대화에서는 해당 파일을 첨부하고, Codex에서는 같은 경로를 직접 읽어 주세요.\n- 12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/02_교육후기.csv\n- 12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/02_STM/01_토픽_상위단어.csv\n- 12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/02_STM/04_토픽별대표원문.csv\n- 12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/02_STM/06_K비교_진단.csv\n- 12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/02_STM/09_STM_실행요약.json\n먼저 실제로 열어 읽은 파일명과 읽은 범위를 적어 주세요. 필요한 파일을 읽지 못하면 그 파일을 요청하고, 직접 만든 결과와 제공 예시를 섞어 중복 집계하지 마세요.\n\n이번에는 원문 요청의 2번과 5번을 검토하세요. 제공하지 않은 KOTE·공변량 결과를 추정하지 마세요.\n\n교육 후기를 바탕으로 구성한 실습용 문장 600건입니다. 실제 계산이 끝난 자료부터 확인해 파일명과 문서 수를 적어 주세요. 다음 교육의 진행 방식과 교육 후 지원에서 무엇을 바꿀지 제안해 주세요.\n\n1. KOTE는 43개 정서와 ‘없음’의 다중 라벨 결과입니다. sigmoid 점수와 시연 기준 0.4를 확인하고 복합 정서가 나타난 문서 3개를 원문과 대조하세요. 반어·부정·개선 요청의 모호한 판단은 추가 검토로 남기세요.\n2. STM 상위 단어와 대표 원문으로 임시 토픽명을 정하세요. 토픽명, 근거 문서 ID, 대안 해석을 표로 제시하세요.\n3. 사전 AI 경험·직무·근속과 토픽 비중의 관련성을 읽으세요. 비교 방향, 기준 집단, 95% 구간, 다른 공변량의 처리, 실습 자료의 생성 규칙을 확인하세요.\n4. 별도 적합된 content·prevalence 모형의 토픽은 각 모형의 단어와 원문을 기준으로 비교하세요.\n5. K=3·4·5, 다른 초기값, 짧은 문서, 61개 어휘 사전의 영향을 검토하세요. 실행 상태와 누락 자료에 따라 해석 범위를 정하세요.\n6. 개선안을 학습 활동, 초보자 지원, 운영 절차·권한, 관리자·현업 지원, 추가 확인으로 정리하세요. 원문 근거, 담당 역할, 실행 행동, 다음 확인 지표를 연결하세요.\n\n출력: 핵심 발견 3개, 원문 대조표, 실행안 3개, 확인 질문 2개.\n수치는 첨부 결과에서 사용하고 관찰 결과와 제안을 나누어 제시하세요.",
+          "checks": [
+            "본 과정 72건 후기·240팀 자료와 별도 600건 또는 800명 사례를 섞지 않습니다.",
+            "제공 결과의 파일명과 표본을 확인한 범위에서만 해석합니다."
+          ],
+          "outputs": [
+            {
+              "path": "08_실습산출물/05_AX시연/선택심화/stm-topics_내검토.md",
+              "label": "선택한 방법의 근거·해석 조건·확인 질문",
+              "kind": "learner_output"
+            }
+          ],
+          "next": {
+            "stageId": "report",
+            "description": "별도 참고 사례로 표시하고 본 과정 결과와 분리해 보고합니다.",
+            "files": [
+              {
+                "path": "08_실습산출물/05_AX시연/선택심화/stm-topics_내검토.md",
+                "label": "선택한 방법의 근거·해석 조건·확인 질문",
+                "kind": "learner_output"
+              }
+            ]
+          },
+          "screenshotIds": [],
+          "environment": [
+            {
+              "label": "모델 재적합은 별도 선택",
+              "role": "저장된 결과 읽기에는 모델 가중치·R 패키지가 필요하지 않음",
+              "required": false,
+              "kind": "external_state"
+            }
+          ],
+          "promptSourceExcerpt": "교육 후기를 바탕으로 구성한 실습용 문장 600건입니다. 실제 계산이 끝난 자료부터 확인해 파일명과 문서 수를 적어 주세요. 다음 교육의 진행 방식과 교육 후 지원에서 무엇을 바꿀지 제안해 주세요.\n\n1. KOTE는 43개 정서와 ‘없음’의 다중 라벨 결과입니다. sigmoid 점수와 시연 기준 0.4를 확인하고 복합 정서가 나타난 문서 3개를 원문과 대조하세요. 반어·부정·개선 요청의 모호한 판단은 추가 검토로 남기세요.\n2. STM 상위 단어와 대표 원문으로 임시 토픽명을 정하세요. 토픽명, 근거 문서 ID, 대안 해석을 표로 제시하세요.\n3. 사전 AI 경험·직무·근속과 토픽 비중의 관련성을 읽으세요. 비교 방향, 기준 집단, 95% 구간, 다른 공변량의 처리, 실습 자료의 생성 규칙을 확인하세요.\n4. 별도 적합된 content·prevalence 모형의 토픽은 각 모형의 단어와 원문을 기준으로 비교하세요.\n5. K=3·4·5, 다른 초기값, 짧은 문서, 61개 어휘 사전의 영향을 검토하세요. 실행 상태와 누락 자료에 따라 해석 범위를 정하세요.\n6. 개선안을 학습 활동, 초보자 지원, 운영 절차·권한, 관리자·현업 지원, 추가 확인으로 정리하세요. 원문 근거, 담당 역할, 실행 행동, 다음 확인 지표를 연결하세요.\n\n출력: 핵심 발견 3개, 원문 대조표, 실행안 3개, 확인 질문 2개.\n수치는 첨부 결과에서 사용하고 관찰 결과와 제안을 나누어 제시하세요.",
+          "promptSha256": "2c644dd3cbc48df0f38b41ab45d7a34bb4ed2c3f8c8a206eb16121231e94e298"
+        },
+        {
+          "id": "stm-covariates",
+          "title": "선택 4 · 경험과 토픽 비중의 관련성",
+          "kind": "prompt",
+          "category": "선택 심화",
+          "optional": true,
+          "targetApp": "Windows ChatGPT · 제공 결과 읽기",
+          "inputs": [
+            {
+              "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/02_교육후기.csv",
+              "label": "02_교육후기.csv",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "02_교육후기.csv"
+            },
+            {
+              "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/11_변수사전.csv",
+              "label": "11_변수사전.csv",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "11_변수사전.csv"
+            },
+            {
+              "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/02_STM/02_사전경험_토픽비중차이.csv",
+              "label": "02_사전경험_토픽비중차이.csv",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "02_사전경험_토픽비중차이.csv"
+            },
+            {
+              "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/02_STM/03_문서별토픽비중.csv",
+              "label": "03_문서별토픽비중.csv",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "03_문서별토픽비중.csv"
+            },
+            {
+              "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/02_STM/09_STM_실행요약.json",
+              "label": "09_STM_실행요약.json",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "09_STM_실행요약.json"
+            }
+          ],
+          "attachSteps": [
+            "Windows 파일 탐색기에서 HRDLecture-Kyowon 폴더를 엽니다. 아래 경로와 실제 파일명을 확인합니다.",
+            "ChatGPT 새 대화에서 첨부 메뉴를 열고 필수 파일을 선택합니다. 앞 단계 내 결과가 있으면 그 파일을, 없으면 표시된 제공 예시를 선택합니다.",
+            "첨부된 파일명을 확인한 뒤 요청문을 복사합니다. AI가 읽은 파일과 누락 자료를 먼저 확인하고 결과를 저장합니다."
+          ],
+          "promptSource": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/13_결과검토_프롬프트.md",
+          "promptBlockIndex": 0,
+          "promptText": "이번 요청에서 읽을 파일을 먼저 확인해 주세요. 아래 경로는 클론한 HRDLecture-Kyowon 폴더 기준입니다. 대화에서는 해당 파일을 첨부하고, Codex에서는 같은 경로를 직접 읽어 주세요.\n- 12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/02_교육후기.csv\n- 12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/11_변수사전.csv\n- 12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/02_STM/02_사전경험_토픽비중차이.csv\n- 12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/02_STM/03_문서별토픽비중.csv\n- 12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/02_STM/09_STM_실행요약.json\n먼저 실제로 열어 읽은 파일명과 읽은 범위를 적어 주세요. 필요한 파일을 읽지 못하면 그 파일을 요청하고, 직접 만든 결과와 제공 예시를 섞어 중복 집계하지 마세요.\n\n이번에는 원문 요청의 3번과 5번을 검토하세요. 기준집단·비교방향·구간을 결과 표에서 확인하세요.\n\n교육 후기를 바탕으로 구성한 실습용 문장 600건입니다. 실제 계산이 끝난 자료부터 확인해 파일명과 문서 수를 적어 주세요. 다음 교육의 진행 방식과 교육 후 지원에서 무엇을 바꿀지 제안해 주세요.\n\n1. KOTE는 43개 정서와 ‘없음’의 다중 라벨 결과입니다. sigmoid 점수와 시연 기준 0.4를 확인하고 복합 정서가 나타난 문서 3개를 원문과 대조하세요. 반어·부정·개선 요청의 모호한 판단은 추가 검토로 남기세요.\n2. STM 상위 단어와 대표 원문으로 임시 토픽명을 정하세요. 토픽명, 근거 문서 ID, 대안 해석을 표로 제시하세요.\n3. 사전 AI 경험·직무·근속과 토픽 비중의 관련성을 읽으세요. 비교 방향, 기준 집단, 95% 구간, 다른 공변량의 처리, 실습 자료의 생성 규칙을 확인하세요.\n4. 별도 적합된 content·prevalence 모형의 토픽은 각 모형의 단어와 원문을 기준으로 비교하세요.\n5. K=3·4·5, 다른 초기값, 짧은 문서, 61개 어휘 사전의 영향을 검토하세요. 실행 상태와 누락 자료에 따라 해석 범위를 정하세요.\n6. 개선안을 학습 활동, 초보자 지원, 운영 절차·권한, 관리자·현업 지원, 추가 확인으로 정리하세요. 원문 근거, 담당 역할, 실행 행동, 다음 확인 지표를 연결하세요.\n\n출력: 핵심 발견 3개, 원문 대조표, 실행안 3개, 확인 질문 2개.\n수치는 첨부 결과에서 사용하고 관찰 결과와 제안을 나누어 제시하세요.",
+          "checks": [
+            "본 과정 72건 후기·240팀 자료와 별도 600건 또는 800명 사례를 섞지 않습니다.",
+            "제공 결과의 파일명과 표본을 확인한 범위에서만 해석합니다."
+          ],
+          "outputs": [
+            {
+              "path": "08_실습산출물/05_AX시연/선택심화/stm-covariates_내검토.md",
+              "label": "선택한 방법의 근거·해석 조건·확인 질문",
+              "kind": "learner_output"
+            }
+          ],
+          "next": {
+            "stageId": "report",
+            "description": "별도 참고 사례로 표시하고 본 과정 결과와 분리해 보고합니다.",
+            "files": [
+              {
+                "path": "08_실습산출물/05_AX시연/선택심화/stm-covariates_내검토.md",
+                "label": "선택한 방법의 근거·해석 조건·확인 질문",
+                "kind": "learner_output"
+              }
+            ]
+          },
+          "screenshotIds": [],
+          "environment": [
+            {
+              "label": "모델 재적합은 별도 선택",
+              "role": "저장된 결과 읽기에는 모델 가중치·R 패키지가 필요하지 않음",
+              "required": false,
+              "kind": "external_state"
+            }
+          ],
+          "promptSourceExcerpt": "교육 후기를 바탕으로 구성한 실습용 문장 600건입니다. 실제 계산이 끝난 자료부터 확인해 파일명과 문서 수를 적어 주세요. 다음 교육의 진행 방식과 교육 후 지원에서 무엇을 바꿀지 제안해 주세요.\n\n1. KOTE는 43개 정서와 ‘없음’의 다중 라벨 결과입니다. sigmoid 점수와 시연 기준 0.4를 확인하고 복합 정서가 나타난 문서 3개를 원문과 대조하세요. 반어·부정·개선 요청의 모호한 판단은 추가 검토로 남기세요.\n2. STM 상위 단어와 대표 원문으로 임시 토픽명을 정하세요. 토픽명, 근거 문서 ID, 대안 해석을 표로 제시하세요.\n3. 사전 AI 경험·직무·근속과 토픽 비중의 관련성을 읽으세요. 비교 방향, 기준 집단, 95% 구간, 다른 공변량의 처리, 실습 자료의 생성 규칙을 확인하세요.\n4. 별도 적합된 content·prevalence 모형의 토픽은 각 모형의 단어와 원문을 기준으로 비교하세요.\n5. K=3·4·5, 다른 초기값, 짧은 문서, 61개 어휘 사전의 영향을 검토하세요. 실행 상태와 누락 자료에 따라 해석 범위를 정하세요.\n6. 개선안을 학습 활동, 초보자 지원, 운영 절차·권한, 관리자·현업 지원, 추가 확인으로 정리하세요. 원문 근거, 담당 역할, 실행 행동, 다음 확인 지표를 연결하세요.\n\n출력: 핵심 발견 3개, 원문 대조표, 실행안 3개, 확인 질문 2개.\n수치는 첨부 결과에서 사용하고 관찰 결과와 제안을 나누어 제시하세요.",
+          "promptSha256": "15d3a89f6e4a620f59429dd8d0e904776619d1db7131f07088ae913479954b5c"
+        },
+        {
+          "id": "stm-content",
+          "title": "선택 5 · 별도 모형의 표현 차이",
+          "kind": "prompt",
+          "category": "선택 심화",
+          "optional": true,
+          "targetApp": "Windows ChatGPT · 제공 결과 읽기",
+          "inputs": [
+            {
+              "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/02_교육후기.csv",
+              "label": "02_교육후기.csv",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "02_교육후기.csv"
+            },
+            {
+              "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/02_STM/05_직무별표현_별도모형.csv",
+              "label": "05_직무별표현_별도모형.csv",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "05_직무별표현_별도모형.csv"
+            },
+            {
+              "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/02_STM/04_토픽별대표원문.csv",
+              "label": "04_토픽별대표원문.csv",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "04_토픽별대표원문.csv"
+            },
+            {
+              "path": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/02_STM/09_STM_실행요약.json",
+              "label": "09_STM_실행요약.json",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "09_STM_실행요약.json"
+            }
+          ],
+          "attachSteps": [
+            "Windows 파일 탐색기에서 HRDLecture-Kyowon 폴더를 엽니다. 아래 경로와 실제 파일명을 확인합니다.",
+            "ChatGPT 새 대화에서 첨부 메뉴를 열고 필수 파일을 선택합니다. 앞 단계 내 결과가 있으면 그 파일을, 없으면 표시된 제공 예시를 선택합니다.",
+            "첨부된 파일명을 확인한 뒤 요청문을 복사합니다. AI가 읽은 파일과 누락 자료를 먼저 확인하고 결과를 저장합니다."
+          ],
+          "promptSource": "12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/13_결과검토_프롬프트.md",
+          "promptBlockIndex": 0,
+          "promptText": "이번 요청에서 읽을 파일을 먼저 확인해 주세요. 아래 경로는 클론한 HRDLecture-Kyowon 폴더 기준입니다. 대화에서는 해당 파일을 첨부하고, Codex에서는 같은 경로를 직접 읽어 주세요.\n- 12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/02_교육후기.csv\n- 12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/02_STM/05_직무별표현_별도모형.csv\n- 12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/02_STM/04_토픽별대표원문.csv\n- 12_시연/06_교육결과분석/06_확장사례/01_후기600건_실행본/07_실행결과/02_STM/09_STM_실행요약.json\n먼저 실제로 열어 읽은 파일명과 읽은 범위를 적어 주세요. 필요한 파일을 읽지 못하면 그 파일을 요청하고, 직접 만든 결과와 제공 예시를 섞어 중복 집계하지 마세요.\n\n이번에는 원문 요청의 4번과 5번을 검토하세요. 별도 적합된 모형의 토픽 번호를 같은 주제로 단정하지 마세요.\n\n교육 후기를 바탕으로 구성한 실습용 문장 600건입니다. 실제 계산이 끝난 자료부터 확인해 파일명과 문서 수를 적어 주세요. 다음 교육의 진행 방식과 교육 후 지원에서 무엇을 바꿀지 제안해 주세요.\n\n1. KOTE는 43개 정서와 ‘없음’의 다중 라벨 결과입니다. sigmoid 점수와 시연 기준 0.4를 확인하고 복합 정서가 나타난 문서 3개를 원문과 대조하세요. 반어·부정·개선 요청의 모호한 판단은 추가 검토로 남기세요.\n2. STM 상위 단어와 대표 원문으로 임시 토픽명을 정하세요. 토픽명, 근거 문서 ID, 대안 해석을 표로 제시하세요.\n3. 사전 AI 경험·직무·근속과 토픽 비중의 관련성을 읽으세요. 비교 방향, 기준 집단, 95% 구간, 다른 공변량의 처리, 실습 자료의 생성 규칙을 확인하세요.\n4. 별도 적합된 content·prevalence 모형의 토픽은 각 모형의 단어와 원문을 기준으로 비교하세요.\n5. K=3·4·5, 다른 초기값, 짧은 문서, 61개 어휘 사전의 영향을 검토하세요. 실행 상태와 누락 자료에 따라 해석 범위를 정하세요.\n6. 개선안을 학습 활동, 초보자 지원, 운영 절차·권한, 관리자·현업 지원, 추가 확인으로 정리하세요. 원문 근거, 담당 역할, 실행 행동, 다음 확인 지표를 연결하세요.\n\n출력: 핵심 발견 3개, 원문 대조표, 실행안 3개, 확인 질문 2개.\n수치는 첨부 결과에서 사용하고 관찰 결과와 제안을 나누어 제시하세요.",
+          "checks": [
+            "본 과정 72건 후기·240팀 자료와 별도 600건 또는 800명 사례를 섞지 않습니다.",
+            "제공 결과의 파일명과 표본을 확인한 범위에서만 해석합니다."
+          ],
+          "outputs": [
+            {
+              "path": "08_실습산출물/05_AX시연/선택심화/stm-content_내검토.md",
+              "label": "선택한 방법의 근거·해석 조건·확인 질문",
+              "kind": "learner_output"
+            }
+          ],
+          "next": {
+            "stageId": "report",
+            "description": "별도 참고 사례로 표시하고 본 과정 결과와 분리해 보고합니다.",
+            "files": [
+              {
+                "path": "08_실습산출물/05_AX시연/선택심화/stm-content_내검토.md",
+                "label": "선택한 방법의 근거·해석 조건·확인 질문",
+                "kind": "learner_output"
+              }
+            ]
+          },
+          "screenshotIds": [],
+          "environment": [
+            {
+              "label": "모델 재적합은 별도 선택",
+              "role": "저장된 결과 읽기에는 모델 가중치·R 패키지가 필요하지 않음",
+              "required": false,
+              "kind": "external_state"
+            }
+          ],
+          "promptSourceExcerpt": "교육 후기를 바탕으로 구성한 실습용 문장 600건입니다. 실제 계산이 끝난 자료부터 확인해 파일명과 문서 수를 적어 주세요. 다음 교육의 진행 방식과 교육 후 지원에서 무엇을 바꿀지 제안해 주세요.\n\n1. KOTE는 43개 정서와 ‘없음’의 다중 라벨 결과입니다. sigmoid 점수와 시연 기준 0.4를 확인하고 복합 정서가 나타난 문서 3개를 원문과 대조하세요. 반어·부정·개선 요청의 모호한 판단은 추가 검토로 남기세요.\n2. STM 상위 단어와 대표 원문으로 임시 토픽명을 정하세요. 토픽명, 근거 문서 ID, 대안 해석을 표로 제시하세요.\n3. 사전 AI 경험·직무·근속과 토픽 비중의 관련성을 읽으세요. 비교 방향, 기준 집단, 95% 구간, 다른 공변량의 처리, 실습 자료의 생성 규칙을 확인하세요.\n4. 별도 적합된 content·prevalence 모형의 토픽은 각 모형의 단어와 원문을 기준으로 비교하세요.\n5. K=3·4·5, 다른 초기값, 짧은 문서, 61개 어휘 사전의 영향을 검토하세요. 실행 상태와 누락 자료에 따라 해석 범위를 정하세요.\n6. 개선안을 학습 활동, 초보자 지원, 운영 절차·권한, 관리자·현업 지원, 추가 확인으로 정리하세요. 원문 근거, 담당 역할, 실행 행동, 다음 확인 지표를 연결하세요.\n\n출력: 핵심 발견 3개, 원문 대조표, 실행안 3개, 확인 질문 2개.\n수치는 첨부 결과에서 사용하고 관찰 결과와 제안을 나누어 제시하세요.",
+          "promptSha256": "ad8b6fcb868b883000b48fde3b6867bf1df1988264b1c904bff501ed97b6685f"
+        }
+      ]
+    },
+    "report": {
+      "title": "결과보고",
+      "practices": [
+        {
+          "id": "report",
+          "title": "최종 결과보고 요청문",
+          "kind": "prompt",
+          "targetApp": "Windows ChatGPT 앱 또는 웹",
+          "inputs": [
+            {
+              "path": "08_실습산출물/05_AX시연/02_교육요구분석_내결과.md",
+              "label": "02_교육요구분석_내결과.md",
+              "role": "내 요구분석 보고서",
+              "required": true,
+              "kind": "learner_output",
+              "fallbackPath": "12_시연/07_결과보고/02_준비자료/01_교육요구분석_보고서.md",
+              "filename": "02_교육요구분석_내결과.md"
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/03_교육과정설계_내결과.md",
+              "label": "03_교육과정설계_내결과.md",
+              "role": "내 과정 설계안",
+              "required": true,
+              "kind": "learner_output",
+              "fallbackPath": "12_시연/07_결과보고/02_준비자료/02_교육과정_설계안.md",
+              "filename": "03_교육과정설계_내결과.md"
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/05_교육운영_내기록요약.md",
+              "label": "05_교육운영_내기록요약.md",
+              "role": "내 운영 요약",
+              "required": true,
+              "kind": "learner_output",
+              "fallbackPath": "12_시연/07_결과보고/02_준비자료/03_교육운영_요약.json",
+              "filename": "05_교육운영_내기록요약.md"
+            },
+            {
+              "path": "12_시연/07_결과보고/02_준비자료/05_개선안_작성기준.md",
+              "label": "05_개선안_작성기준.md",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "05_개선안_작성기준.md"
+            },
+            {
+              "path": "12_시연/07_결과보고/02_준비자료/07_후기프로파일_분석요약.json",
+              "label": "07_후기프로파일_분석요약.json",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "07_후기프로파일_분석요약.json"
+            },
+            {
+              "path": "12_시연/07_결과보고/02_준비자료/08_후기별_모델결과.csv",
+              "label": "08_후기별_모델결과.csv",
+              "role": "첨부해 읽을 원자료",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "08_후기별_모델결과.csv"
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/06_평가개선_내메모.md",
+              "label": "06_평가개선_내메모.md",
+              "role": "앞 단계에서 판단한 다음 기수 개선안",
+              "required": true,
+              "kind": "learner_output",
+              "fallbackPath": "12_시연/06_교육결과분석/04_완성자료/02_질문별_결과해설.md",
+              "filename": "06_평가개선_내메모.md"
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/06_reaction_<실행ID>/01_평가요약.json",
+              "label": "내 reaction 실행 요약",
+              "kind": "learner_output",
+              "required": false,
+              "role": "reaction을 실행했다면 실제 폴더의 파일을 첨부합니다. 미실행한 경우에만 제공 예시를 사용합니다.",
+              "fallbackPath": "12_시연/07_결과보고/02_준비자료/04_평가요약.json"
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/06_reaction_<실행ID>/04_반응_원문검토.csv",
+              "label": "내 반응 원문 검토 사본",
+              "kind": "learner_output",
+              "required": false,
+              "role": "사람이 분류를 고친 사본이 있으면 이 파일을 우선 첨부합니다. 없으면 같은 실행 폴더의 초안을 사용합니다."
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/06_reaction_<실행ID>/04_반응_원문검토초안.csv",
+              "label": "내 reaction 검토 초안",
+              "kind": "learner_output",
+              "required": false,
+              "role": "검토 사본이 없을 때 첨부합니다. reaction을 미실행한 경우에만 제공 초안을 사용합니다.",
+              "fallbackPath": "12_시연/07_결과보고/02_준비자료/06_반응_원문검토초안.csv"
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/06_reaction_<실행ID>/14_실제실행기록.json",
+              "label": "내 reaction 실행 기록",
+              "kind": "learner_output",
+              "required": false,
+              "role": "직접 실행한 경우에 첨부합니다. 검토 사본의 수정 이력은 해석 메모에서 따로 확인합니다."
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/06_quant_<실행ID>/01_평가요약.json",
+              "label": "내 quant 실행 요약",
+              "kind": "learner_output",
+              "required": false,
+              "role": "quant를 실행했다면 실제 폴더의 파일을 첨부합니다. 미실행한 경우에만 제공 예시를 사용합니다.",
+              "fallbackPath": "12_시연/07_결과보고/02_준비자료/04_평가요약.json"
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/06_quant_<실행ID>/08_질문별_변화차이.csv",
+              "label": "내 quant 변화 차이",
+              "kind": "learner_output",
+              "required": false,
+              "role": "quant를 실행했다면 실제 폴더의 파일을 첨부합니다. 미실행한 경우에만 제공 예시를 사용합니다.",
+              "fallbackPath": "12_시연/06_교육결과분석/04_완성자료/08_질문별_변화차이.csv"
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/06_quant_<실행ID>/14_실제실행기록.json",
+              "label": "내 quant 실행 기록",
+              "kind": "learner_output",
+              "required": false,
+              "role": "직접 실행한 경우에 첨부해 모드·실행 시각·출력 해시를 확인합니다."
+            }
+          ],
+          "attachSteps": [
+            "검토한 내 요구분석·설계·운영 기록과 06_평가개선_내메모.md를 먼저 엽니다. 내 결과가 없는 항목만 제공 예시로 대체합니다.",
+            "개선 메모가 가리키는 실제 reaction·quant 폴더에서 근거 JSON·CSV·실행기록을 선택합니다. 반응 검토 사본이 있으면 초안보다 우선합니다.",
+            "같은 파일명의 결과를 폴더명·execution_mode/mode로 구분하고, 첨부용 이름을 바꿨다면 원본 경로와 대응을 기록합니다. 요청문을 붙여넣어 보고서를 작성합니다."
+          ],
+          "promptKey": "report",
+          "promptSource": "12_시연/07_결과보고/03_AI요청문.md",
+          "promptBlockIndex": 0,
+          "checks": [
+            "개선안마다 근거 파일·담당 역할·시점·확인 지표를 붙입니다.",
+            "원본과 제공 예시, 직접 실행한 결과를 구분합니다."
+          ],
+          "outputs": [
+            {
+              "path": "08_실습산출물/05_AX시연/07_최종결과보고서_내결과.md",
+              "label": "판단과 조건이 연결된 최종보고서",
+              "kind": "learner_output",
+              "fallbackPath": "12_시연/07_결과보고/04_완성자료/01_최종결과보고서.md"
+            }
+          ],
+          "next": {
+            "stageId": "report",
+            "description": "완성한 최종보고서의 수치와 근거를 대조해 저장합니다. 이 보고서를 차기 활동지 개정 요청에 첨부합니다.",
+            "files": [
+              {
+                "path": "08_실습산출물/05_AX시연/07_최종결과보고서_내결과.md",
+                "label": "판단과 조건이 연결된 최종보고서",
+                "kind": "learner_output",
+                "fallbackPath": "12_시연/07_결과보고/04_완성자료/01_최종결과보고서.md"
+              }
+            ],
+            "practiceId": "redesign"
+          },
+          "screenshotIds": [
+            "07_Windows_워드_최종결과보고서.png"
+          ],
+          "promptSha256": "9791da7d839dd43f6aa63fa90851fbca7be6e4580a14631c83728ae19c23643c",
+          "screenshotSteps": {
+            "07_Windows_워드_최종결과보고서.png": 4
+          }
+        },
+        {
+          "id": "redesign",
+          "title": "최종보고서로 차기 활동지 개정",
+          "kind": "prompt",
+          "targetApp": "Windows ChatGPT 앱 또는 웹",
+          "inputs": [
+            {
+              "path": "08_실습산출물/05_AX시연/07_최종결과보고서_내결과.md",
+              "label": "07_최종결과보고서_내결과.md",
+              "role": "최종보고서에서 고른 개선안",
+              "required": true,
+              "kind": "learner_output",
+              "fallbackPath": "12_시연/07_결과보고/04_완성자료/01_최종결과보고서.md",
+              "filename": "07_최종결과보고서_내결과.md"
+            },
+            {
+              "path": "08_실습산출물/05_AX시연/03_교육과정설계_내결과.md",
+              "label": "03_교육과정설계_내결과.md",
+              "role": "설계 의도와 시간 배분",
+              "required": true,
+              "kind": "learner_output",
+              "fallbackPath": "12_시연/03_교육과정설계/04_완성자료/01_교육과정_설계안.md",
+              "filename": "03_교육과정설계_내결과.md"
+            },
+            {
+              "path": "12_시연/03_교육과정설계/04_완성자료/02_대표학습구간_활동지.md",
+              "label": "02_대표학습구간_활동지.md",
+              "role": "개정 전 문장과 30분 구성",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "02_대표학습구간_활동지.md"
+            }
+          ],
+          "attachSteps": [
+            "Windows 파일 탐색기에서 HRDLecture-Kyowon 폴더를 엽니다. 아래 경로와 실제 파일명을 확인합니다.",
+            "ChatGPT 새 대화에서 첨부 메뉴를 열고 필수 파일을 선택합니다. 앞 단계 내 결과가 있으면 그 파일을, 없으면 표시된 제공 예시를 선택합니다.",
+            "첨부된 파일명을 확인한 뒤 요청문을 복사합니다. AI가 읽은 파일과 누락 자료를 먼저 확인하고 결과를 저장합니다."
+          ],
+          "promptKey": "redesign",
+          "promptSource": "12_시연/07_결과보고/03_AI요청문.md",
+          "promptBlockIndex": 1,
+          "checks": [
+            "개선안마다 근거 파일·담당 역할·시점·확인 지표를 붙입니다.",
+            "원본과 제공 예시, 직접 실행한 결과를 구분합니다."
+          ],
+          "outputs": [
+            {
+              "path": "08_실습산출물/05_AX시연/08_차기활동지_내개정안.md",
+              "label": "다음 기수에서 사용할 30분 활동지",
+              "kind": "learner_output"
+            }
+          ],
+          "next": {
+            "stageId": "content",
+            "description": "개정한 지시문을 08_차기활동지_내개정안.md에 저장하세요. 다음 기수 자료를 만들 때 설계안과 함께 붙입니다.",
+            "files": [
+              {
+                "path": "08_실습산출물/05_AX시연/08_차기활동지_내개정안.md",
+                "label": "다음 기수에서 사용할 30분 활동지",
+                "kind": "learner_output"
+              }
+            ]
+          },
+          "screenshotIds": [],
+          "promptSha256": "4d53c1738d1a7a37a2eea0d7802ad5b0c0e39ca6a8fedd7d073705575125441f"
+        },
+        {
+          "id": "daily-intel",
+          "title": "현대제철 데일리 인텔리전스 초안",
+          "kind": "prompt",
+          "targetApp": "Windows ChatGPT 또는 Codex",
+          "inputs": [
+            {
+              "path": "12_시연/00_강의안내/22_동향수집_설정양식.csv",
+              "label": "22_동향수집_설정양식.csv",
+              "role": "해당 요청 행의 키워드·기간·수신 여부를 직접 작성한 설정",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "22_동향수집_설정양식.csv"
+            }
+          ],
+          "attachSteps": [
+            "Windows 파일 탐색기에서 HRDLecture-Kyowon 폴더를 엽니다. 아래 경로와 실제 파일명을 확인합니다.",
+            "ChatGPT 새 대화에서 첨부 메뉴를 열고 필수 파일을 선택합니다. 앞 단계 내 결과가 있으면 그 파일을, 없으면 표시된 제공 예시를 선택합니다.",
+            "첨부된 파일명을 확인한 뒤 요청문을 복사합니다. AI가 읽은 파일과 누락 자료를 먼저 확인하고 결과를 저장합니다."
+          ],
+          "promptKey": "daily-intel",
+          "promptSource": "12_시연/00_강의안내/21_실무활용팁.md",
+          "promptBlockIndex": 0,
+          "checks": [
+            "개선안마다 근거 파일·담당 역할·시점·확인 지표를 붙입니다.",
+            "원본과 제공 예시, 직접 실행한 결과를 구분합니다."
+          ],
+          "outputs": [
+            {
+              "path": "_learner/업무동향/daily-intel_내검토.md",
+              "label": "설정한 범위의 동향·도구 검토 초안",
+              "kind": "learner_output"
+            }
+          ],
+          "next": {
+            "stageId": "report",
+            "description": "사실·출처·시점을 검토한 뒤 실제 업무 적용 범위를 정합니다.",
+            "files": [
+              {
+                "path": "_learner/업무동향/daily-intel_내검토.md",
+                "label": "설정한 범위의 동향·도구 검토 초안",
+                "kind": "learner_output"
+              }
+            ]
+          },
+          "screenshotIds": [],
+          "category": "업무 적용 선택",
+          "environment": [
+            {
+              "label": "현재 웹 검색 또는 연결 도구",
+              "role": "검색 대상·기간을 설정한 뒤 접근 가능한 공개자료만 사용",
+              "required": true,
+              "kind": "external_state"
+            }
+          ],
+          "promptSha256": "8b86b4a9f52ea2dea2b86c73c5e7ecdab127c14826d642247b4da6091c55b7a7"
+        },
+        {
+          "id": "ai-od",
+          "title": "AI·OD 동향분석 메일 초안",
+          "kind": "prompt",
+          "targetApp": "Windows ChatGPT 또는 Codex",
+          "inputs": [
+            {
+              "path": "12_시연/00_강의안내/22_동향수집_설정양식.csv",
+              "label": "22_동향수집_설정양식.csv",
+              "role": "해당 요청 행의 키워드·기간·수신 여부를 직접 작성한 설정",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "22_동향수집_설정양식.csv"
+            }
+          ],
+          "attachSteps": [
+            "Windows 파일 탐색기에서 HRDLecture-Kyowon 폴더를 엽니다. 아래 경로와 실제 파일명을 확인합니다.",
+            "ChatGPT 새 대화에서 첨부 메뉴를 열고 필수 파일을 선택합니다. 앞 단계 내 결과가 있으면 그 파일을, 없으면 표시된 제공 예시를 선택합니다.",
+            "첨부된 파일명을 확인한 뒤 요청문을 복사합니다. AI가 읽은 파일과 누락 자료를 먼저 확인하고 결과를 저장합니다."
+          ],
+          "promptKey": "ai-od",
+          "promptSource": "12_시연/00_강의안내/21_실무활용팁.md",
+          "promptBlockIndex": 1,
+          "checks": [
+            "개선안마다 근거 파일·담당 역할·시점·확인 지표를 붙입니다.",
+            "원본과 제공 예시, 직접 실행한 결과를 구분합니다."
+          ],
+          "outputs": [
+            {
+              "path": "_learner/업무동향/ai-od_내검토.md",
+              "label": "설정한 범위의 동향·도구 검토 초안",
+              "kind": "learner_output"
+            }
+          ],
+          "next": {
+            "stageId": "report",
+            "description": "사실·출처·시점을 검토한 뒤 실제 업무 적용 범위를 정합니다.",
+            "files": [
+              {
+                "path": "_learner/업무동향/ai-od_내검토.md",
+                "label": "설정한 범위의 동향·도구 검토 초안",
+                "kind": "learner_output"
+              }
+            ]
+          },
+          "screenshotIds": [],
+          "category": "업무 적용 선택",
+          "environment": [
+            {
+              "label": "현재 웹 검색 또는 연결 도구",
+              "role": "검색 대상·기간을 설정한 뒤 접근 가능한 공개자료만 사용",
+              "required": true,
+              "kind": "external_state"
+            }
+          ],
+          "promptSha256": "6bce1cc1626a9a1ebccf8c5b83be79a0449063811c4212f2b2f1c8231b0c197b"
+        },
+        {
+          "id": "github-trending",
+          "title": "생성형 AI 관련 GitHub Trending 점검",
+          "kind": "prompt",
+          "targetApp": "Windows ChatGPT 또는 Codex",
+          "inputs": [
+            {
+              "path": "12_시연/00_강의안내/22_동향수집_설정양식.csv",
+              "label": "22_동향수집_설정양식.csv",
+              "role": "해당 요청 행의 키워드·기간·수신 여부를 직접 작성한 설정",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "22_동향수집_설정양식.csv"
+            }
+          ],
+          "attachSteps": [
+            "Windows 파일 탐색기에서 HRDLecture-Kyowon 폴더를 엽니다. 아래 경로와 실제 파일명을 확인합니다.",
+            "ChatGPT 새 대화에서 첨부 메뉴를 열고 필수 파일을 선택합니다. 앞 단계 내 결과가 있으면 그 파일을, 없으면 표시된 제공 예시를 선택합니다.",
+            "첨부된 파일명을 확인한 뒤 요청문을 복사합니다. AI가 읽은 파일과 누락 자료를 먼저 확인하고 결과를 저장합니다."
+          ],
+          "promptKey": "github-trending",
+          "promptSource": "12_시연/00_강의안내/21_실무활용팁.md",
+          "promptBlockIndex": 2,
+          "checks": [
+            "개선안마다 근거 파일·담당 역할·시점·확인 지표를 붙입니다.",
+            "원본과 제공 예시, 직접 실행한 결과를 구분합니다."
+          ],
+          "outputs": [
+            {
+              "path": "_learner/업무동향/github-trending_내검토.md",
+              "label": "설정한 범위의 동향·도구 검토 초안",
+              "kind": "learner_output"
+            }
+          ],
+          "next": {
+            "stageId": "report",
+            "description": "사실·출처·시점을 검토한 뒤 실제 업무 적용 범위를 정합니다.",
+            "files": [
+              {
+                "path": "_learner/업무동향/github-trending_내검토.md",
+                "label": "설정한 범위의 동향·도구 검토 초안",
+                "kind": "learner_output"
+              }
+            ]
+          },
+          "screenshotIds": [],
+          "category": "업무 적용 선택",
+          "environment": [
+            {
+              "label": "현재 웹 검색 또는 연결 도구",
+              "role": "검색 대상·기간을 설정한 뒤 접근 가능한 공개자료만 사용",
+              "required": true,
+              "kind": "external_state"
+            }
+          ],
+          "promptSha256": "0321ac6f32d0a7e29ab411aa4c9f95936bb6bec342a6448d38905f9c28f8724c"
+        },
+        {
+          "id": "x-watch",
+          "title": "X의 동향과 원출처 대조",
+          "kind": "prompt",
+          "targetApp": "Windows ChatGPT 또는 Codex",
+          "inputs": [
+            {
+              "path": "12_시연/00_강의안내/22_동향수집_설정양식.csv",
+              "label": "22_동향수집_설정양식.csv",
+              "role": "해당 요청 행의 키워드·기간·수신 여부를 직접 작성한 설정",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "22_동향수집_설정양식.csv"
+            }
+          ],
+          "attachSteps": [
+            "Windows 파일 탐색기에서 HRDLecture-Kyowon 폴더를 엽니다. 아래 경로와 실제 파일명을 확인합니다.",
+            "ChatGPT 새 대화에서 첨부 메뉴를 열고 필수 파일을 선택합니다. 앞 단계 내 결과가 있으면 그 파일을, 없으면 표시된 제공 예시를 선택합니다.",
+            "첨부된 파일명을 확인한 뒤 요청문을 복사합니다. AI가 읽은 파일과 누락 자료를 먼저 확인하고 결과를 저장합니다."
+          ],
+          "promptKey": "x-watch",
+          "promptSource": "12_시연/00_강의안내/21_실무활용팁.md",
+          "promptBlockIndex": 3,
+          "checks": [
+            "개선안마다 근거 파일·담당 역할·시점·확인 지표를 붙입니다.",
+            "원본과 제공 예시, 직접 실행한 결과를 구분합니다."
+          ],
+          "outputs": [
+            {
+              "path": "_learner/업무동향/x-watch_내검토.md",
+              "label": "설정한 범위의 동향·도구 검토 초안",
+              "kind": "learner_output"
+            }
+          ],
+          "next": {
+            "stageId": "report",
+            "description": "사실·출처·시점을 검토한 뒤 실제 업무 적용 범위를 정합니다.",
+            "files": [
+              {
+                "path": "_learner/업무동향/x-watch_내검토.md",
+                "label": "설정한 범위의 동향·도구 검토 초안",
+                "kind": "learner_output"
+              }
+            ]
+          },
+          "screenshotIds": [],
+          "category": "업무 적용 선택",
+          "environment": [
+            {
+              "label": "현재 웹 검색 또는 연결 도구",
+              "role": "검색 대상·기간을 설정한 뒤 접근 가능한 공개자료만 사용",
+              "required": true,
+              "kind": "external_state"
+            }
+          ],
+          "promptSha256": "c82fd821787632f76d3917b35e595b1653f15e87044e58e9d503cf74f50ce77b"
+        },
+        {
+          "id": "skill-search",
+          "title": "GitHub 도구·스킬 검색과 AI 연결",
+          "kind": "prompt",
+          "targetApp": "Windows ChatGPT 또는 Codex",
+          "inputs": [
+            {
+              "path": "12_시연/00_강의안내/22_동향수집_설정양식.csv",
+              "label": "22_동향수집_설정양식.csv",
+              "role": "해당 요청 행의 키워드·기간·수신 여부를 직접 작성한 설정",
+              "required": true,
+              "kind": "clone_file",
+              "filename": "22_동향수집_설정양식.csv"
+            }
+          ],
+          "attachSteps": [
+            "Windows 파일 탐색기에서 HRDLecture-Kyowon 폴더를 엽니다. 아래 경로와 실제 파일명을 확인합니다.",
+            "ChatGPT 새 대화에서 첨부 메뉴를 열고 필수 파일을 선택합니다. 앞 단계 내 결과가 있으면 그 파일을, 없으면 표시된 제공 예시를 선택합니다.",
+            "첨부된 파일명을 확인한 뒤 요청문을 복사합니다. AI가 읽은 파일과 누락 자료를 먼저 확인하고 결과를 저장합니다."
+          ],
+          "promptKey": "skill-search",
+          "promptSource": "12_시연/00_강의안내/21_실무활용팁.md",
+          "promptBlockIndex": 4,
+          "checks": [
+            "개선안마다 근거 파일·담당 역할·시점·확인 지표를 붙입니다.",
+            "원본과 제공 예시, 직접 실행한 결과를 구분합니다."
+          ],
+          "outputs": [
+            {
+              "path": "_learner/업무동향/skill-search_내검토.md",
+              "label": "설정한 범위의 동향·도구 검토 초안",
+              "kind": "learner_output"
+            }
+          ],
+          "next": {
+            "stageId": "report",
+            "description": "사실·출처·시점을 검토한 뒤 실제 업무 적용 범위를 정합니다.",
+            "files": [
+              {
+                "path": "_learner/업무동향/skill-search_내검토.md",
+                "label": "설정한 범위의 동향·도구 검토 초안",
+                "kind": "learner_output"
+              }
+            ]
+          },
+          "screenshotIds": [],
+          "category": "업무 적용 선택",
+          "environment": [
+            {
+              "label": "현재 웹 검색 또는 연결 도구",
+              "role": "검색 대상·기간을 설정한 뒤 접근 가능한 공개자료만 사용",
+              "required": true,
+              "kind": "external_state"
+            }
+          ],
+          "promptSha256": "699b345beb93f408b39b47213676da566abd37addc82ea7ebe3505d7b949c862"
+        }
+      ]
+    }
+  }
+}

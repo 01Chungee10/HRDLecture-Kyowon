@@ -4,6 +4,8 @@ const scriptURL=document.currentScript&&document.currentScript.src;
 const repoBase=new URL('../../',scriptURL||location.href);
 const flow=window.AX_DEMO_FLOW;
 const lecture=window.HRD_UNIFIED_LECTURE;
+const practiceSequence=(flow?.stages||[]).flatMap(stage=>(lecture?.practiceFlow?.stages?.[stage.id]?.practices||[]).map(practice=>({practice,stageId:stage.id,stageTitle:stage.title})));
+const practicePositions=new Map(practiceSequence.map(({practice},index)=>[practice.id,index]));
 const $=id=>document.getElementById(id);
 const published=repoBase.protocol!=='file:'&&repoBase.pathname.endsWith('/materials/');
 const pageURL=new URL(location.href);pageURL.hash='';
@@ -44,14 +46,15 @@ function fileList(values){
 }
 function requestParts(prompt){const parts=Array.isArray(prompt?.sections)&&prompt.sections.length?prompt.sections:prompt?.text?[{label:'기본 요청',text:prompt.text}]:[];return parts.filter(p=>p&&typeof p.text==='string'&&p.text.trim());}
 function cleanLabel(label){return String(label||'요청문').replace(/^강사 시연 · /,'').replace(/^참여자 복습 · /,'');}
-function copyPanel(stage){
- const prompts=requestParts(stage.prompt).map(p=>({...p,label:cleanLabel(p.label),target:p.text.startsWith('$literature-review')?'Codex 입력창':stage.id==='start'||p.label.includes('Enterprise')?'ChatGPT Enterprise':'ChatGPT Enterprise · Codex 입력창',source:stage.prompt.path}));
+function copyPanel(stage,linked=[]){
+ const coveredPrompts=new Set(linked.map(p=>(p.promptText||lecture.prompts[p.promptKey]?.text||'').trim()));
+ const prompts=requestParts(stage.prompt).filter(p=>!coveredPrompts.has(p.text.trim())).map(p=>({...p,label:cleanLabel(p.label),target:p.text.startsWith('$literature-review')?'Codex 입력창':stage.id==='start'||p.label.includes('Enterprise')?'ChatGPT Enterprise':'ChatGPT Enterprise · Codex 입력창',source:stage.prompt.path}));
  const snippets=(stage.id==='start'?[]:stage.snippets||[]).map(p=>({...p,source:p.source||stage.reproduce}));
  const windows=snippets.filter(p=>p.kind!=='python'&&(!p.target.includes('macOS')||p.target.includes('PowerShell'))).map(p=>({...p,target:p.target.includes('PowerShell')?'Windows PowerShell':p.target}));
  const python=snippets.filter(p=>p.kind==='python');
  const choices=[...prompts,...windows,...python];if(!choices.length)return null;
  const panel=el('section',null,'copy-panel');panel.setAttribute('aria-labelledby','copy-heading-'+stage.id);
- const heading=el('h4','요청문과 실행 명령');heading.id='copy-heading-'+stage.id;
+ const heading=el('h4',prompts.length?'다른 요청문과 실행 명령':'실행 명령과 Python 코드');heading.id='copy-heading-'+stage.id;
  const label=el('label','복사할 내용');label.htmlFor='demo-source-'+stage.id;
  const select=el('select');select.id=label.htmlFor;select.dataset.demoSource=stage.id;
  for(const [name,entries] of [['AI 요청문',prompts],['Windows 실행',windows],['Python 코드',python]]){
@@ -65,16 +68,105 @@ function copyPanel(stage){
  panel.addEventListener('click',event=>{if(event.target.closest('button[data-action="copy-choice"]')){const c=choices[Number(select.value)]||choices[0];void copyText(c.text,c.target);}});
  toolbar.append(select,copy);panel.append(heading,label,toolbar,hint,code,source);update();return panel;
 }
-function renderScreenshots(stage){
- const shots=(stage.screenshots||[]).filter(s=>validPath(s.path));if(!shots.length)return null;
+function screenshotFigure(shot){
+ const figure=el('figure'),a=el('a'),img=el('img');
+ a.href=resourceURL(shot.path);a.target='_blank';a.rel='noopener noreferrer';a.setAttribute('aria-label',shot.alt+' 원본 크기로 열기');
+ img.width=shot.width;img.height=shot.height;img.alt=shot.alt;img.loading='lazy';img.decoding='async';img.src=a.href;a.append(img);
+ figure.append(a,el('figcaption',shot.caption));return figure;
+}
+function renderScreenshots(stage,usedPaths=new Set()){
+ const shots=(stage.screenshots||[]).filter(s=>validPath(s.path)&&!usedPaths.has(s.path));if(!shots.length)return null;
  const section=el('section',null,'operation-screens');section.id=stage.id+'-screenshots';
- section.append(el('h4','앱에서 입력하고 파일을 고르는 화면'));
- for(const shot of shots){
-  const figure=el('figure'),a=el('a'),img=el('img');
-  a.href=resourceURL(shot.path);a.target='_blank';a.rel='noopener noreferrer';a.setAttribute('aria-label',shot.alt+' 원본 크기로 열기');
-  img.width=shot.width;img.height=shot.height;img.alt=shot.alt;img.loading='lazy';img.decoding='async';img.src=a.href;a.append(img);
-  figure.append(a,el('figcaption',shot.caption));section.append(figure);
- }return section;
+ section.append(el('h4','앱에서 확인할 화면'));
+ shots.forEach(shot=>section.append(screenshotFigure(shot)));return section;
+}
+function renderBriefing(){
+ const media=lecture.briefing;if(!media||!validPath(media.video)||!validPath(media.poster))return null;
+ const section=el('section',null,'lecture-briefing');section.id='lecture-briefing';section.tabIndex=-1;section.setAttribute('aria-labelledby','lecture-briefing-title');
+ const heading=el('h3','강의 흐름을 영상으로 먼저 살펴봅니다');heading.id='lecture-briefing-title';
+ section.append(el('p','5분 30초 · 무음 자막 검토본','lesson-label'),heading,el('p','자료를 읽고, 요청하고, 결과를 검토하는 흐름을 짧게 살펴봅니다. 영상의 문서와 화면은 강의 내용을 설명하는 연출입니다. 음성 없이 자막으로 내용을 확인합니다.'));
+ const video=el('video');video.controls=true;video.playsInline=true;video.preload='metadata';video.poster=resourceURL(media.poster);video.setAttribute('aria-label','강의 브리핑 · 5분 30초 무음 자막 검토본');
+ const source=el('source');source.src=resourceURL(media.video);source.type='video/mp4';video.append(source);
+ if(validPath(media.captions)){const captions=el('track');captions.kind='captions';captions.src=resourceURL(media.captions);captions.srclang='ko';captions.label='한국어 자막';video.append(captions);}
+ const fallback=el('a','브리핑 영상 파일 열기');fallback.href=source.src;video.append(fallback);section.append(video);
+ const links=el('div',null,'briefing-links'),open=el('a','영상만 크게 열기');open.href=source.src;open.target='_blank';open.rel='noopener noreferrer';links.append(open);
+ if(validPath(media.guide)){const guide=el('a','브리핑 대본 읽기');guide.href=viewURL(media.guide);guide.target='_blank';guide.rel='noopener noreferrer';links.append(guide);}
+ section.append(links);return section;
+}
+function projectSkillURL(file){
+ const path=file.path;if(file.projectSkill!==true||typeof path!=='string'||!/^\.agents\/skills\/(literature-review|script-to-motion)\/(?:[^/]+\/)*[^/]+\.md$/.test(path)||path.split('/').some(part=>part==='.'||part==='..'))return '';
+ const expected='https://github.com/01chungee10/HRDLecture-Kyowon/blob/main/'+path;return file.href===expected?expected:'';
+}
+function practiceFiles(values){
+ const list=el('ul',null,'practice-files');
+ for(const value of values||[]){
+  const f=typeof value==='string'?{path:value,label:value,kind:'learner_output'}:value;if(!f)continue;
+  const kind=f.kind||'clone_file',filename=f.filename||f.path?.split('/').pop()||f.label||'참조 자료',item=el('li'),head=el('div',null,'practice-file-head');
+  const skillHref=projectSkillURL(f);
+  if(kind==='clone_file'&&(validPath(f.path)||skillHref)){
+   const a=el('a',filename);a.href=skillHref||viewURL(f.path);a.target='_blank';a.rel='noopener noreferrer';head.append(a);
+   if(validPath(f.path)&&!/\.html$/i.test(f.path)){const download=el('a','내려받기','file-download');download.href=resourceURL(f.path);download.download=filename;download.setAttribute('aria-label',filename+' 내려받기');head.append(download);}
+  }else head.append(el('strong',filename));
+  const labels={clone_file:'제공 파일',learner_output:'내 실습 결과',external_state:'앱에서 준비'};
+  head.append(el('span',labels[kind]||'참조 자료','practice-file-kind'));item.append(head);
+  const detail=[f.label&&f.label!==filename?f.label:'',f.role||f.description||'',f.required===false?'선택 자료':''].filter(Boolean).join(' · ');if(detail)item.append(el('p',detail,'practice-file-note'));
+  if(f.path&&f.path!==filename)item.append(el('code',f.path,'practice-output-path'));
+  if(validPath(f.fallbackPath)){const fallback=el('p',null,'practice-fallback');fallback.append(document.createTextNode('내 결과가 없을 때 제공 예시: '));const a=el('a',f.fallbackPath.split('/').pop());a.href=viewURL(f.fallbackPath);a.target='_blank';a.rel='noopener noreferrer';fallback.append(a);item.append(fallback);}
+  list.append(item);
+ }return list;
+}
+function practicePrompt(practice){
+ const prompt=practice.promptText||lecture.prompts[practice.promptKey]?.text||'';
+ return [practice.promptPrefix,prompt].filter(Boolean).join('\n\n');
+}
+function practiceStep(number,title){
+ const step=el('section',null,'practice-step'),heading=el('h5');heading.append(el('span',String(number),'practice-step-number'),document.createTextNode(title));step.append(heading);return step;
+}
+function renderPracticeScreenshots(practice,stage,usedPaths,step){
+ const shotKeys=new Set((practice.screenshotIds||[]).filter(key=>(practice.screenshotSteps?.[key]||2)===step));
+ const shots=(stage.screenshots||[]).filter(shot=>validPath(shot.path)&&[shot.id,shot.filename,shot.path].some(key=>shotKeys.has(key))&&!usedPaths.has(shot.path));
+ if(!shots.length)return null;const pictures=el('div',null,'operation-screens practice-captures');
+ shots.forEach(shot=>{pictures.append(screenshotFigure(shot));usedPaths.add(shot.path);});return pictures;
+}
+function practiceOrderLabel(practice){const position=practicePositions.get(practice.id);return '실습 '+String(position+1).padStart(2,'0')+' / '+practiceSequence.length;}
+function renderPracticeSequence(practice,stage){
+ const position=practicePositions.get(practice.id),previous=practiceSequence[position-1],next=practiceSequence[position+1];
+ const nav=el('nav',null,'practice-sequence-nav');nav.setAttribute('aria-label','실습 진행 순서');
+ if(previous){const back=el('a','이전 순서 · '+previous.practice.title,'practice-sequence-previous');back.href='#practice-'+previous.practice.id;nav.append(back);}
+ if(next){const sameStage=next.stageId===stage.id,forward=el('a',(sameStage?'다음 순서 · ':'다음 단계 · ')+(sameStage?next.practice.title:next.stageTitle),'practice-sequence-next');forward.href='#'+(sameStage?'practice-'+next.practice.id:next.stageId);forward.dataset.sequenceNext=next.practice.id;nav.append(forward);}
+ else nav.append(el('p','마지막 실습입니다. 저장한 내 결과를 확인하고 필요한 자료를 정리합니다.','practice-sequence-end'));
+ return nav;
+}
+function renderLinkedPractice(practice,stage,usedPaths){
+ const article=el('article',null,'linked-practice');article.id='practice-'+practice.id;article.tabIndex=-1;article.dataset.practice=practice.id;
+ const heading=el('h4',practice.title);heading.id=article.id+'-title';article.setAttribute('aria-labelledby',heading.id);
+ const progress=el('div',null,'practice-progress');progress.append(el('p',practiceOrderLabel(practice),'practice-order'));
+ if(practice.optional)progress.append(el('p','선택 실습','lesson-label'));article.append(progress);
+ const app=el('p',null,'practice-app');app.append(el('strong','지금 열 앱 · '),document.createTextNode(practice.targetApp||lecture.prompts[practice.promptKey]?.target||'AI 대화'));
+ article.append(heading,app);
+ if(practice.description)article.append(el('p',practice.description));
+ const command=practice.kind==='command',python=practice.kind==='python',workflow=practice.kind==='workflow',prepare=practiceStep(1,'참조 파일을 열고 준비합니다');
+ if(practice.inputs?.length)prepare.append(practiceFiles(practice.inputs));else prepare.append(el('p',practice.prepareNote||'이 단계에서 사용할 앱과 강의 폴더를 엽니다.'));
+ const preparedScreens=renderPracticeScreenshots(practice,stage,usedPaths,1);if(preparedScreens)prepare.append(preparedScreens);article.append(prepare);
+ const attach=practiceStep(2,practice.fileMode==='workspace'?'Codex에서 작업 폴더와 참조 경로를 확인합니다':command||python?'작업 폴더와 실행 환경을 확인합니다':'앱에서 파일을 선택하거나 첨부합니다');
+ if(practice.environment?.length)attach.append(practiceFiles(practice.environment));
+ const actions=el('ol',null,'practice-attach-steps');(practice.attachSteps||[]).forEach(text=>actions.append(el('li',text)));if(actions.children.length)attach.append(actions);
+ const attachedScreens=renderPracticeScreenshots(practice,stage,usedPaths,2);if(attachedScreens)attach.append(attachedScreens);article.append(attach);
+ const prompt=practiceStep(3,command?'실행할 명령을 복사합니다':python?'실행할 Python 코드를 복사합니다':workflow?'실습 페이지에서 명단과 본문을 준비합니다':'파일명이 포함된 요청문을 복사합니다'),text=practicePrompt(practice),target=practice.targetApp||lecture.prompts[practice.promptKey]?.target||'입력창';
+ if(text){const code=el('pre',text,'prompt-text');code.tabIndex=0;code.id=article.id+'-prompt';
+  const copy=button(null,command?'명령 복사':python?'코드 복사':'요청문 복사','copy-practice',true);copy.dataset.practiceKey=practice.id;copy.setAttribute('aria-describedby',article.id+'-destination');
+  const destination=el('p','붙여넣을 곳 · '+target,'copy-destination');destination.id=article.id+'-destination';prompt.append(destination,code,copy);
+ }
+ if(workflow){const instructions=el('ul');(practice.instructions||[]).forEach(value=>instructions.append(el('li',value)));prompt.append(instructions);const source=practice.inputs?.find(input=>validPath(input.path));if(source){const link=el('a','명단과 메일 본문 실습 열기');link.href=viewURL(source.path);link.target='_blank';link.rel='noopener noreferrer';prompt.append(link);}}
+ if(validPath(practice.promptSource)){const source=el('a',command||python?'실행 안내 원문':'요청문 원문과 사용법','source-link');source.href=viewURL(practice.promptSource);source.target='_blank';source.rel='noopener noreferrer';prompt.append(source);}
+ const promptScreens=renderPracticeScreenshots(practice,stage,usedPaths,3);if(promptScreens)prompt.append(promptScreens);article.append(prompt);
+ const check=practiceStep(4,'결과를 확인하고 다음 실습에 넘깁니다');
+ if(practice.checks?.length){const list=el('ul',null,'practice-checks');practice.checks.forEach(text=>list.append(el('li',text)));check.append(list);}
+ if(practice.outputs?.length){check.append(el('p','저장하거나 비교할 결과','practice-subheading'),practiceFiles(practice.outputs));}
+ const resultScreens=renderPracticeScreenshots(practice,stage,usedPaths,4);if(resultScreens)check.append(resultScreens);
+ if(practice.next){const next=el('div',null,'practice-next');if(practice.next.description)next.append(el('p',practice.next.description));if(practice.next.files?.length)next.append(practiceFiles(practice.next.files));
+  const targetId=practice.next.practiceId?'practice-'+practice.next.practiceId:practice.next.stageId;if(targetId){const link=el('a',practice.next.practiceId?'이 결과를 쓰는 실습':'이 결과를 쓰는 단계');link.href='#'+targetId;next.append(link);}check.append(next);
+ }article.append(check,renderPracticeSequence(practice,stage));return article;
 }
 function renderLesson(lesson){
  const article=el('article',null,'lesson'+(lesson.optional?' optional-lesson':'')+(lesson.id==='break'?' break-lesson':''));
@@ -98,6 +190,7 @@ function windowsSetup(){
  section.append(commandRow('1','강의 자료 내려받기','git clone https://github.com/01Chungee10/HRDLecture-Kyowon.git','처음 한 번만 내려받습니다. Git이 설치되어 있어야 합니다.'),
  commandRow('2','강의 폴더로 이동','cd HRDLecture-Kyowon','방금 내려받은 폴더에서 다음 명령을 실행합니다.'),
  commandRow('3','통합 강의 화면 열기','.\\00_Start_Windows.cmd','로컬 서버와 브라우저가 열립니다. 강의 중에는 실행 창을 열어 둡니다.'));
+ section.append(el('p','각 실습의 ‘지금 열 앱’을 따라 ChatGPT·Codex 등으로 전환합니다. 결과를 저장한 뒤 이 페이지로 돌아와 다음 순서로 내려갑니다.','setup-note'));
  section.append(el('h4','코드를 실행할 때'),commandRow('4','VS Code에서 강의 폴더 열기','code .','VS Code의 파일 → 폴더 열기에서 HRDLecture-Kyowon를 선택해도 됩니다.'),commandRow('5','Codex 시작','codex.cmd','VS Code에서 터미널 → 새 터미널을 열고 실행합니다. 처음 사용한다면 안내에 따라 본인 계정으로 로그인합니다.'));
  const tools=el('div',null,'setup-links'),guide=el('a','Windows 준비와 실행 안내');guide.href=viewURL('00_강의안내/12_Windows_시연안내.md');guide.target='_blank';guide.rel='noopener noreferrer';
  const publicLink=el('a','배포 주소 열기');publicLink.href='https://01chungee10.github.io/HRDLecture/';publicLink.target='_blank';publicLink.rel='noopener noreferrer';
@@ -128,9 +221,9 @@ function renderStage(stage){
  else {if(stage.goal)section.append(el('p',stage.goal,'stage-goal'));for(const t of Array.isArray(stage.task)?stage.task:[stage.task])if(t)section.append(el('p',t,'stage-description'));}
  if(stage.id==='start'){
   const links=el('nav',null,'workshop-links');links.setAttribute('aria-label','강의 자료와 참여');
-  for(const [label,href] of [['Windows에서 시작','#windows-start'],['강의 브리핑',viewURL('12_시연/00_강의안내/19_강의브리핑/index.html')],['질문 남기기','https://01chungee10.github.io/Board/kyowon.html']]){
+  for(const [label,href] of [['Windows에서 시작','#windows-start'],['강의 브리핑','#lecture-briefing'],['질문 남기기','https://01chungee10.github.io/Board/kyowon.html']]){
    const a=el('a',label);a.href=href;if(!href.startsWith('#')){a.target='_blank';a.rel='noopener noreferrer';}links.append(a);
-  }section.append(links);
+  }section.append(links);const briefing=renderBriefing();if(briefing)section.append(briefing);
  }
  const lessons=lecture.lessons.filter(l=>l.stage===stage.id);
  if(stage.id==='research')section.append(researchContext());
@@ -138,9 +231,14 @@ function renderStage(stage){
  const practice=el('section',null,'practice-block');practice.id=stage.id+'-practice';practice.append(el('p','파일을 열고 직접 진행합니다','practice-label'),el('h3',stage.id==='start'?'시연 준비':'직접 시연하기'));
  const steps=el('ol',null,'action-steps');(stageActions[stage.id]||[]).forEach(t=>steps.append(el('li',t)));practice.append(steps);
  if(stage.id==='start')practice.append(windowsSetup());
- if(stage.inputs?.length){const material=el('section',null,'material-block');material.append(el('h4','첨부하거나 열 자료'),fileList(stage.inputs));practice.append(material);}
- const panel=copyPanel(stage);if(panel)practice.append(panel);
- const shots=renderScreenshots(stage);if(shots)practice.append(shots);
+ const linked=lecture.practiceFlow?.stages?.[stage.id]?.practices||[],usedPaths=new Set();
+ if(linked.length){
+  const index=el('nav',null,'practice-index');index.setAttribute('aria-label',(stage.navTitle||stage.title)+' 실습');const links=el('ul');
+  linked.forEach(item=>{const li=el('li'),a=el('a',String(practicePositions.get(item.id)+1).padStart(2,'0')+' · '+item.title);a.href='#practice-'+item.id;li.append(a);links.append(li);});index.append(links);practice.append(index);
+  linked.forEach(item=>practice.append(renderLinkedPractice(item,stage,usedPaths)));
+ }else if(stage.inputs?.length){const material=el('section',null,'material-block');material.append(el('h4','첨부하거나 열 자료'),fileList(stage.inputs));practice.append(material);}
+ const panel=copyPanel(stage,linked);if(panel)practice.append(panel);
+ const shots=renderScreenshots(stage,usedPaths);if(shots)practice.append(shots);else if(stage.screenshots?.length){const firstCapture=practice.querySelector('.practice-captures');if(firstCapture)firstCapture.id=stage.id+'-screenshots';}
  const results=(stage.results||[]).filter(r=>!asFile(r)?.path?.includes('11_시연강의/01_발표/01_시연슬라이드.html'));
  if(results.length){const zone=el('section',null,'result-zone');zone.append(el('h4','준비된 결과 열기'));
   results.forEach((value,index)=>{const f=asFile(value);if(!f||!validPath(f.path))return;const row=el('div',null,'result-row'),a=el('a',f.label||'결과 보기','result-link');a.href=viewURL(f.path);a.target='_blank';a.rel='noopener noreferrer';if(/\.(pptx|docx|xlsx)$/i.test(f.path))a.download=f.filename||f.path.split('/').pop();if(f.description)a.title=f.description;row.append(a,el('span',stateNames[f.status]||f.status||'준비 자료','status-tag'));zone.append(row);});practice.append(zone);
@@ -181,6 +279,7 @@ document.addEventListener('click',event=>{
   if(target.dataset.close){const d=$(target.dataset.close);if(typeof d.close==='function')d.close();else d.removeAttribute('open');return;}
   if(target.dataset.copyKey){void copyPrompt(target.dataset.copyKey,target);return;}
   if(target.dataset.prompt){showPrompt(target.dataset.prompt,target);return;}
+  if(target.dataset.action==='copy-practice'){const practice=Object.values(lecture.practiceFlow?.stages||{}).flatMap(stage=>stage.practices||[]).find(item=>item.id===target.dataset.practiceKey);if(practice)void copyText(practicePrompt(practice),practice.targetApp||lecture.prompts[practice.promptKey]?.target||'입력창');return;}
   if(target.dataset.action==='copy-value'){void copyText(target.dataset.copyValue,target.dataset.destination||'입력창');return;}
   if(target.id==='copy-prompt'){void copyPrompt($('prompt-dialog').dataset.key,target);return;}
   if(target.id==='select-prompt'){$('prompt-text').focus();$('prompt-text').select();$('prompt-status').textContent='선택한 본문을 Ctrl+C로 복사합니다.';return;}
@@ -221,5 +320,5 @@ window.addEventListener('scroll',schedule,{passive:true});window.addEventListene
 if(window.ResizeObserver)new ResizeObserver(measure).observe(document.querySelector('.toc-shell'));
 window.addEventListener('hashchange',()=>{const target=targetAtHash(location.hash);if(target)scrollToTarget(target,false);});
 measure();if(location.hash){const target=targetAtHash(location.hash);if(target)requestAnimationFrame(()=>target.scrollIntoView({block:'start'}));}
-window.AX_DEMO_UI=Object.freeze({repoBase:repoBase.href,resourceURL,viewURL,resolveOriginal,stageIds:stages.map(s=>s.id),lessonIds:lecture.lessons.map(l=>l.id),layout:'unified-vertical-scroll'});
+window.AX_DEMO_UI=Object.freeze({repoBase:repoBase.href,resourceURL,viewURL,resolveOriginal,stageIds:stages.map(s=>s.id),lessonIds:lecture.lessons.map(l=>l.id),practiceIds:stages.flatMap(s=>(lecture.practiceFlow?.stages?.[s.id]?.practices||[]).map(p=>p.id)),layout:'unified-vertical-scroll'});
 })();

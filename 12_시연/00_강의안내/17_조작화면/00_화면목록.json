@@ -21,6 +21,36 @@
       "platform": "Windows 11",
       "capture_date": "2026-12-09",
       "sha256": "52131f3a5ac8d549a4fc7261bac625553a85641ba8dbee8daa4c4c5e9efb6aff"
+    },
+    {
+      "filename": "10_챗GPT_자료첨부메뉴.png",
+      "alt": "Windows ChatGPT의 컴퓨터 파일 업로드 메뉴",
+      "caption": "Windows 실제 화면 · ChatGPT 작성창의 더하기를 누르고 사진 및 파일 추가에서 컴퓨터의 실습 자료를 선택합니다.",
+      "width": 1384,
+      "height": 824,
+      "platform": "Windows 11",
+      "capture_date": "2026-12-09",
+      "sha256": "fd97fa782544c8e223737bcacd00e13341ddbd505d95372f24ba76fc0c819086"
+    },
+    {
+      "filename": "11_윈도우_교육동향자료선택.png",
+      "alt": "Windows 열기 창에서 선택한 교육동향 조사 자료 다섯 개",
+      "caption": "Windows 실제 화면 · 교육동향 조사 준비자료에서 ILO·OECD 발췌문, 고용노동부 보도자료, 출처카드, 조사질문을 함께 선택했습니다. 열기를 누르기 전의 실제 다중 선택 상태입니다.",
+      "width": 1070,
+      "height": 824,
+      "platform": "Windows 11",
+      "capture_date": "2026-12-09",
+      "sha256": "8c37b96cf12b719da8eaec2b04079ea1e3aa5a02a13bcc83de11346990d525c7"
+    },
+    {
+      "filename": "12_챗GPT_교육동향_파일첨부와요청문.png",
+      "alt": "교육동향 자료 다섯 개와 정확한 파일 경로를 적은 ChatGPT 요청문",
+      "caption": "Windows 실제 화면 · 자료 5개의 첨부를 확인하고 같은 파일명과 저장할 결과 이름을 요청문에 적었습니다. 읽은 범위와 누락 자료를 먼저 확인하도록 요청한 전송 전 화면입니다.",
+      "width": 1384,
+      "height": 819,
+      "platform": "Windows 11",
+      "capture_date": "2026-12-09",
+      "sha256": "06f9593449088b33aae0b2bcc21275dbc7cd125232056f21ae97bcd5ffbc6a02"
     }
   ],
   "needs": [
@@ -33,6 +63,26 @@
       "platform": "Windows 11",
       "capture_date": "2026-12-09",
       "sha256": "3adf2c00ba23f33009906ce4a2b9a8ddc1217b7271ca2b8e5843e10284e7a7dd"
+    },
+    {
+      "filename": "13_챗GPT_요구분석_자료와요청문.png",
+      "alt": "여섯 가지 요구분석 자료와 근거 검토 요청문을 준비한 ChatGPT",
+      "caption": "Windows 실제 화면 · DOCX·HWPX·XLSX·PPTX·PDF·이미지 6개를 첨부하고 파일 경로를 적었습니다. 전송 전이며 HWPX의 내용 판독은 확인하지 않았습니다. 선택한 PNG 이미지는 앱에서 WebP로 표시됩니다.",
+      "width": 1384,
+      "height": 819,
+      "platform": "Windows 11",
+      "capture_date": "2026-12-09",
+      "sha256": "5913d280547705e1117c08283a7ec1d663d39cf493df0402fc4f4dc56d4623f6"
+    },
+    {
+      "filename": "16_엑셀_설문과업무기록_근거확인.png",
+      "alt": "Windows Excel에서 한글 열명과 설문 응답을 확인하는 화면",
+      "caption": "Windows 실제 화면 · 120개 응답이 담긴 01_설문과업무기록.xlsx의 설문 시트에서 응답자번호·후보과제번호·요구격차·주요장애요인과 앞부분의 값을 확인합니다.",
+      "width": 1440,
+      "height": 784,
+      "platform": "Windows 11",
+      "capture_date": "2026-12-09",
+      "sha256": "4e4d281089e91c696ea62f2619d913d4a92406b34e73d88f9d40098e7f439d8a"
     }
   ],
   "design": [
@@ -67,6 +117,16 @@
       "platform": "Windows 11",
       "capture_date": "2026-12-09",
       "sha256": "e1ffb3b847854fc6ee5795044e06239c4b8cff36220983fafbad7640dd0dc1b8"
+    },
+    {
+      "filename": "14_챗GPT_콘텐츠제작_자료와요청문.png",
+      "alt": "교육자료 구성과 설계안 등 네 파일을 참조하는 ChatGPT 요청문",
+      "caption": "Windows 실제 화면 · 교육자료 구성 JSON, 설계안, 팀 기초자료, 빈 활동지 4개를 첨부했습니다. 직접 만든 설계를 우선 사용하고 PPTX·HTML 결과를 만들도록 적은 요청문의 전송 전 상태입니다.",
+      "width": 1384,
+      "height": 819,
+      "platform": "Windows 11",
+      "capture_date": "2026-12-09",
+      "sha256": "1a67abcdc4e8a4480648ff20b6e905638213b841ac878af7263be3a9be97cc0f"
     }
   ],
   "operations": [
@@ -101,6 +161,26 @@
       "platform": "Windows 11",
       "capture_date": "2026-12-09",
       "sha256": "e5cee64466e0c8f6ab0966e92f0a031d8d245a2016cdfc1bfe4e4ecca7074c07"
+    },
+    {
+      "filename": "15_VS코드_후기군집_파일참조.png",
+      "alt": "Windows VS Code의 후기 군집 Python 코드와 입력 CSV·벡터 JSON 경로",
+      "caption": "Windows 실제 화면 · 실제 실습 폴더의 09_임베딩군집_스니펫.py에서 02_교육후_설문.csv, 05_문장별모델값.json과 결과 저장 폴더를 확인합니다. 입력 원문과 벡터의 순서를 검사하는 코드도 대조합니다.",
+      "width": 1440,
+      "height": 794,
+      "platform": "Windows 11",
+      "capture_date": "2026-12-09",
+      "sha256": "e4d8d8e2f7a86df534f08150e03f8bc001b662c3ce9dbf6eedb2d15d00efad56"
+    },
+    {
+      "filename": "17_윈도우_후기군집_결과확인.png",
+      "alt": "Windows Edge에서 직접 계산한 후기 군집과 대표 문장·응답 번호",
+      "caption": "Windows 실제 화면 · Edge에서 설문 CSV와 저장된 E5 벡터로 Python을 실행했습니다. 방금 실행한 결과에서 G1 3문장·15건, G2 12문장·53건과 대표 문장의 응답 번호를 확인합니다.",
+      "width": 1440,
+      "height": 824,
+      "platform": "Windows 11",
+      "capture_date": "2026-12-09",
+      "sha256": "028dc290a76499da8fea7dffdaa63d6ff9bb54a0c2870c068217a2e1876a85fd"
     }
   ],
   "report": [

@@ -22,6 +22,8 @@ SERVER_REL = "09_실습가이드/05_로컬실행.py"
 IDENTITY_PATH = "/__kyowon_workshop__/identity"
 IDENTITY_KIND = "kyowon-hrd-local-server-v1"
 SKILL_ROOT = ".agents/skills/literature-review/"
+VIDEO_SKILL_ROOT = ".agents/skills/script-to-motion/"
+VIDEO_SKILL_REVISION = "b791213792c13de1dbbbf180deffc2e8adf0d0c9"
 SKILL_FILES = (
     "SKILL.md", "LICENSE.md", "UPSTREAM.json",
     "assets/review_template.md",
@@ -43,7 +45,13 @@ REQUIRED_FILES = (
     "12_시연/00_강의안내/08_시연화면.css",
     "12_시연/00_강의안내/09_시연앱.js",
     "12_시연/00_강의안내/18_통합강의본문.js",
-) + tuple(SKILL_ROOT + name for name in SKILL_FILES)
+    "12_시연/00_강의안내/23_파일과프롬프트_연결.json",
+    "12_시연/00_강의안내/19_강의브리핑/media/briefing-review.mp4",
+    "12_시연/00_강의안내/19_강의브리핑/media/briefing-poster.jpg",
+    "12_시연/00_강의안내/19_강의브리핑/media/briefing.ko.vtt",
+) + tuple(SKILL_ROOT + name for name in SKILL_FILES) + tuple(
+    VIDEO_SKILL_ROOT + name for name in ("SKILL.md", "LICENSE", "UPSTREAM.json")
+)
 
 
 def digest(path):
@@ -69,7 +77,7 @@ def relative_path(value):
 def verify(root, manifest_path):
     result = {
         "result": "FAIL", "source_revision": None,
-        "checked_files": 0, "skill_files": 0, "issues": [],
+        "checked_files": 0, "skill_files": 0, "video_skill_files": 0, "issues": [],
     }
     issues = result["issues"]
     try:
@@ -92,6 +100,7 @@ def verify(root, manifest_path):
         issues.append({"kind": "MANIFEST", "message": "files must be a non-empty list."})
         return result
     seen, casefolded = set(), set()
+    actual_hashes = {}
     for entry in entries:
         if not isinstance(entry, dict):
             issues.append({"kind": "MANIFEST", "message": "Each file entry must be an object."})
@@ -127,8 +136,11 @@ def verify(root, manifest_path):
             issues.append({"kind": "UNREADABLE", "path": name, "message": str(error)})
             continue
         result["checked_files"] += 1
+        actual_hashes[name] = actual_hash
         if name.startswith(SKILL_ROOT):
             result["skill_files"] += 1
+        if name.startswith(VIDEO_SKILL_ROOT):
+            result["video_skill_files"] += 1
         if actual_size != expected_size or actual_hash != expected_hash:
             issues.append({
                 "kind": "CHANGED", "path": name,
@@ -138,6 +150,23 @@ def verify(root, manifest_path):
     for name in REQUIRED_FILES:
         if name not in seen:
             issues.append({"kind": "MANIFEST_MISSING_REQUIRED_FILE", "path": name})
+    provenance_name = VIDEO_SKILL_ROOT + "UPSTREAM.json"
+    if provenance_name in actual_hashes:
+        try:
+            provenance = json.loads((root / provenance_name).read_text(encoding="utf-8-sig"))
+            originals = provenance["files"]
+            if provenance.get("revision") != VIDEO_SKILL_REVISION or not isinstance(originals, list) or len(originals) != 99:
+                raise ValueError("Expected the pinned 99-file script-to-motion source.")
+            original_names = set()
+            for original in originals:
+                name = VIDEO_SKILL_ROOT + relative_path(original["path"]).as_posix()
+                if name in original_names:
+                    raise ValueError("Duplicate upstream skill file.")
+                original_names.add(name)
+                if name not in seen or actual_hashes.get(name) != original["sha256"]:
+                    issues.append({"kind": "VIDEO_SKILL_ORIGINAL", "path": name})
+        except (OSError, ValueError, KeyError, TypeError) as error:
+            issues.append({"kind": "VIDEO_SKILL_PROVENANCE", "path": provenance_name, "message": str(error)})
     result["result"] = "PASS" if not issues else "FAIL"
     return result
 
@@ -148,6 +177,7 @@ def show(result, as_json=False):
         return
     if result["result"] == "PASS":
         print("PASS: {checked_files} files checked; {skill_files} literature-review skill files.".format(**result))
+        print("Script-to-motion: {video_skill_files} bundled files; 99 pinned originals checked.".format(**result))
         print("Source revision: " + result["source_revision"])
         print("Files are ready. Programs, account sign-in and API permissions are separate.")
     else:
